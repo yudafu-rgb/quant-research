@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-11-28_1347.json",
- "published_at_toronto": "2026-11-28 08:52",
+ "report": "run_2026-11-28_2146.json",
+ "published_at_toronto": "2026-11-28 16:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -11,53 +11,53 @@
    "longs": [
     {
      "label": "BTW (Bitway)",
-     "entry_price": 1.5163086209828747,
+     "entry_price": 1.2701303495725356,
      "entry_ts": "2026-11-28",
-     "score": 82.1,
+     "score": 76.6,
      "tier": "B",
-     "reason": "分数82.1（第1名）；看涨信号：Breakout on volume；RSI 66.4；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数76.6（第2名）；看涨信号：Breakout on volume；RSI 61.3；周线向下；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "UNI (Uniswap)",
-     "entry_price": 4.642899550196613,
+     "label": "variational-x (trending)",
+     "entry_price": 0.012734397036502552,
      "entry_ts": "2026-11-28",
-     "score": 45.2,
-     "tier": "B",
-     "reason": "分数45.2（第14名）；看涨信号：MACD bullish cross；RSI 33.5；周线向下；市场状态risk-off；Tier-B（未过：regime）"
-    },
-    {
-     "label": "pumpchan (trending)",
-     "entry_price": 0.01579890023166949,
-     "entry_ts": "2026-11-28",
-     "score": 73.1,
+     "score": 77.3,
      "tier": "C",
-     "reason": "分数73.1（第3名）；RSI 50.0；周线向下；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数77.3（第1名）；RSI 50.0；周线向下；市场状态risk-off；Tier-C（未过：signal,regime）"
+    },
+    {
+     "label": "venice-token (trending)",
+     "entry_price": 26.168046638138616,
+     "entry_ts": "2026-11-28",
+     "score": 70.3,
+     "tier": "C",
+     "reason": "分数70.3（第4名）；RSI 57.5；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
+     "label": "M (MemeCore)",
+     "entry_price": 0.6874508732685479,
+     "entry_ts": "2026-11-28",
+     "score": 20.5,
+     "tier": "A",
+     "reason": "分数20.5（第39名）；看跌信号：MACD bearish cross、Breakdown；RSI 36.3；周线向下；市场状态risk-off"
+    },
+    {
      "label": "XLM (Stellar)",
-     "entry_price": 0.12296719985884641,
+     "entry_price": 0.12287620503705363,
      "entry_ts": "2026-11-28",
-     "score": 21.8,
+     "score": 20.6,
      "tier": "A",
-     "reason": "分数21.8（第39名）；看跌信号：Breakdown；RSI 30.8；周线向下；市场状态risk-off"
+     "reason": "分数20.6（第38名）；看跌信号：Breakdown；RSI 30.7；周线向下；市场状态risk-off"
     },
     {
-     "label": "beldex (trending)",
-     "entry_price": 0.0607960064400349,
+     "label": "BTC (Bitcoin)",
+     "entry_price": 59193.15444198871,
      "entry_ts": "2026-11-28",
-     "score": 24.4,
-     "tier": "A",
-     "reason": "分数24.4（第37名）；看跌信号：Breakdown；RSI 31.0；周线向下；市场状态risk-off"
-    },
-    {
-     "label": "official-trump (trending)",
-     "entry_price": 0.7491762327317562,
-     "entry_ts": "2026-11-28",
-     "score": 25.0,
+     "score": 17.5,
      "tier": "C",
-     "reason": "分数25.0（第36名）；看跌信号：Breakdown；RSI 22.6；周线向下；市场状态risk-off；Tier-C（未过：rsi）"
+     "reason": "分数17.5（第42名）；RSI 25.8；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
     }
    ]
   },
