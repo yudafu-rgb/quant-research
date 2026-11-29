@@ -1,74 +1,74 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-11-29 09:00",
+ "data_asof": "2026-11-29 13:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
    "label": "zylo-ecosystem (trending)",
-   "entry_price": 0.024422882270031865,
-   "entry_ts": "2026-11-29T09:00:00",
-   "score": 78.6,
+   "entry_price": 0.024657006660921344,
+   "entry_ts": "2026-11-29T13:00:00",
+   "score": 76.6,
    "tier": "C",
-   "reason": "小时线分数78.6（第1名）；RSI(14h) 43.6；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数76.6（第3名）；RSI(14h) 56.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "BTW (Bitway)",
-   "entry_price": 1.3629938614449006,
-   "entry_ts": "2026-11-29T09:00:00",
-   "score": 67.4,
+   "label": "pons (trending)",
+   "entry_price": 0.11156035294992483,
+   "entry_ts": "2026-11-29T13:00:00",
+   "score": 65.6,
    "tier": "C",
-   "reason": "小时线分数67.4（第3名）；RSI(14h) 60.0；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数65.6（第5名）；RSI(14h) 66.6；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "FIGR_HELOC (Figure Heloc)",
-   "entry_price": 1.0623757578927295,
-   "entry_ts": "2026-11-29T08:00:00",
-   "score": 60.7,
+   "label": "kinetiq (trending)",
+   "entry_price": 0.2201486035172927,
+   "entry_ts": "2026-11-29T13:00:00",
+   "score": 65.4,
    "tier": "C",
-   "reason": "小时线分数60.7（第4名）；RSI(14h) 76.1；日线向上；市场状态risk-off；Tier-C（未过：rsi,signal,regime）"
+   "reason": "小时线分数65.4（第6名）；RSI(14h) 77.1；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：rsi,signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "akedo (trending)",
-   "entry_price": 0.0009103325581995642,
-   "entry_ts": "2026-11-29T09:00:00",
-   "score": 16.5,
-   "tier": "A",
-   "reason": "小时线分数16.5（第38名）；看跌信号：Breakdown；RSI(14h) 33.2；日线向下；市场状态risk-off；🔥trending关注度加成+2分"
-  },
-  {
    "label": "world-liberty-financial (trending)",
-   "entry_price": 0.016744511173150366,
-   "entry_ts": "2026-11-29T09:00:00",
-   "score": 18.5,
+   "entry_price": 0.016290810785391692,
+   "entry_ts": "2026-11-29T13:00:00",
+   "score": 17.3,
    "tier": "C",
-   "reason": "小时线分数18.5（第37名）；RSI(14h) 33.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal）"
+   "reason": "小时线分数17.3（第41名）；RSI(14h) 32.3；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal）"
   },
   {
    "label": "M (MemeCore)",
-   "entry_price": 0.7334538707033333,
-   "entry_ts": "2026-11-29T09:00:00",
-   "score": 30.2,
+   "entry_price": 0.7302103458132826,
+   "entry_ts": "2026-11-29T13:00:00",
+   "score": 30.7,
    "tier": "C",
-   "reason": "小时线分数30.2（第36名）；RSI(14h) 44.3；日线向下；市场状态risk-off；Tier-C（未过：signal）"
+   "reason": "小时线分数30.7（第40名）；RSI(14h) 45.1；日线向下；市场状态risk-off；Tier-C（未过：signal）"
+  },
+  {
+   "label": "pearl-2 (trending)",
+   "entry_price": 1.738825277977015,
+   "entry_ts": "2026-11-29T13:00:00",
+   "score": 34.8,
+   "tier": "C",
+   "reason": "小时线分数34.8（第39名）；RSI(14h) 60.1；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-11-29_1017.json",
- "published_at_toronto": "2026-11-29 10:21",
+ "report": "intraday_run_2026-11-29_1416.json",
+ "published_at_toronto": "2026-11-29 14:21",
  "winrate": {
   "long": {
-   "n": 959,
-   "win_rate": 39.9,
+   "n": 962,
+   "win_rate": 40.0,
    "avg_ret": -0.75,
    "insufficient": false
   },
   "short": {
-   "n": 1014,
-   "win_rate": 57.9,
-   "avg_ret": 0.74,
+   "n": 1018,
+   "win_rate": 58.0,
+   "avg_ret": 0.69,
    "insufficient": false
   }
  }
