@@ -1,73 +1,73 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-11-29 01:00",
+ "data_asof": "2026-11-29 05:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "lighter (trending)",
-   "entry_price": 2.59498237375176,
-   "entry_ts": "2026-11-29T01:00:00",
-   "score": 60.3,
-   "tier": "B",
-   "reason": "小时线分数60.3（第9名）；看涨信号：MACD bullish cross；RSI(14h) 55.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-B（未过：regime）"
+   "label": "zylo-ecosystem (trending)",
+   "entry_price": 0.024575844236735582,
+   "entry_ts": "2026-11-29T05:00:00",
+   "score": 80.3,
+   "tier": "C",
+   "reason": "小时线分数80.3（第1名）；RSI(14h) 54.6；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "fetch-ai (trending)",
-   "entry_price": 0.12322019405919146,
-   "entry_ts": "2026-11-29T01:00:00",
-   "score": 66.3,
+   "label": "BTW (Bitway)",
+   "entry_price": 1.3286467579894456,
+   "entry_ts": "2026-11-29T05:00:00",
+   "score": 66.0,
    "tier": "C",
-   "reason": "小时线分数66.3（第1名）；RSI(14h) 50.4；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块AI（24h -2.1%）；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数66.0（第3名）；RSI(14h) 56.5；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "FIGR_HELOC (Figure Heloc)",
-   "entry_price": 1.062469902054118,
-   "entry_ts": "2026-11-29T00:00:00",
-   "score": 60.3,
+   "label": "LEO (LEO Token)",
+   "entry_price": 9.105741855988091,
+   "entry_ts": "2026-11-29T05:00:00",
+   "score": 68.0,
    "tier": "C",
-   "reason": "小时线分数60.3（第8名）；RSI(14h) 76.3；日线向上；市场状态risk-off；Tier-C（未过：rsi,signal,regime）"
+   "reason": "小时线分数68.0（第2名）；RSI(14h) 48.8；日线向下；市场状态risk-off；板块CEX-token（24h -0.5%）；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
+   "label": "CRO (Cronos)",
+   "entry_price": 0.03860147994962564,
+   "entry_ts": "2026-11-29T05:00:00",
+   "score": 37.1,
+   "tier": "A",
+   "reason": "小时线分数37.1（第28名）；看跌信号：MACD bearish cross、Breakdown；RSI(14h) 34.1；日线向下；市场状态risk-off；板块CEX-token（24h -0.5%）"
+  },
+  {
    "label": "pearl-2 (trending)",
-   "entry_price": 1.6766768976745976,
-   "entry_ts": "2026-11-29T01:00:00",
-   "score": 30.1,
+   "entry_price": 1.6191222628564022,
+   "entry_ts": "2026-11-29T05:00:00",
+   "score": 23.7,
    "tier": "A",
-   "reason": "小时线分数30.1（第37名）；看跌信号：MACD bearish cross；RSI(14h) 41.8；日线向下；市场状态risk-off；🔥trending关注度加成+2分"
+   "reason": "小时线分数23.7（第35名）；看跌信号：Breakdown；RSI(14h) 31.8；日线向下；市场状态risk-off；🔥trending关注度加成+2分"
   },
   {
-   "label": "evaa-protocol (trending)",
-   "entry_price": 1.5129461822768768,
-   "entry_ts": "2026-11-29T01:00:00",
-   "score": 24.4,
+   "label": "CC (Canton)",
+   "entry_price": 0.0715856229524759,
+   "entry_ts": "2026-11-29T05:00:00",
+   "score": 28.0,
    "tier": "A",
-   "reason": "小时线分数24.4（第41名）；看跌信号：Breakdown；RSI(14h) 30.2；日线向上；市场状态risk-off；🔥trending关注度加成+2分"
-  },
-  {
-   "label": "world-liberty-financial (trending)",
-   "entry_price": 0.017201494007470206,
-   "entry_ts": "2026-11-29T01:00:00",
-   "score": 19.0,
-   "tier": "C",
-   "reason": "小时线分数19.0（第42名）；RSI(14h) 32.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal）"
+   "reason": "小时线分数28.0（第34名）；看跌信号：Breakdown；RSI(14h) 30.8；日线向下；市场状态risk-off；🔥trending关注度加成+2分"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-11-29_0216.json",
- "published_at_toronto": "2026-11-29 02:20",
+ "report": "intraday_run_2026-11-29_0617.json",
+ "published_at_toronto": "2026-11-29 06:20",
  "winrate": {
   "long": {
-   "n": 955,
-   "win_rate": 39.9,
-   "avg_ret": -0.74,
+   "n": 956,
+   "win_rate": 40.0,
+   "avg_ret": -0.73,
    "insufficient": false
   },
   "short": {
-   "n": 1006,
-   "win_rate": 57.9,
+   "n": 1009,
+   "win_rate": 58.0,
    "avg_ret": 0.72,
    "insufficient": false
   }
