@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-11-29_1347.json",
- "published_at_toronto": "2026-11-29 08:52",
+ "report": "run_2026-11-29_2146.json",
+ "published_at_toronto": "2026-11-29 16:53",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,54 +10,54 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "kinetiq (trending)",
-     "entry_price": 0.2022048094381109,
+     "label": "evaa-protocol (trending)",
+     "entry_price": 7.572104510961217,
      "entry_ts": "2026-11-29",
-     "score": 56.6,
+     "score": 79.8,
      "tier": "B",
-     "reason": "分数56.6（第9名）；看涨信号：MACD bullish cross；RSI 41.1；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数79.8（第1名）；看涨信号：MACD bullish cross、Breakout on volume；RSI 67.3；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+    },
+    {
+     "label": "kinetiq (trending)",
+     "entry_price": 0.24157401338208828,
+     "entry_ts": "2026-11-29",
+     "score": 73.3,
+     "tier": "B",
+     "reason": "分数73.3（第5名）；看涨信号：MACD bullish cross；RSI 47.3；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
      "label": "HYPE (Hyperliquid)",
-     "entry_price": 63.44677271446333,
+     "entry_price": 63.87792941558553,
      "entry_ts": "2026-11-29",
-     "score": 42.2,
+     "score": 44.4,
      "tier": "B",
-     "reason": "分数42.2（第15名）；看涨信号：MACD bullish cross；RSI 38.9；周线向上；市场状态risk-off；Tier-B（未过：regime）"
-    },
-    {
-     "label": "BTW (Bitway)",
-     "entry_price": 1.359392241989264,
-     "entry_ts": "2026-11-29",
-     "score": 78.2,
-     "tier": "C",
-     "reason": "分数78.2（第1名）；RSI 63.6；周线向下；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数44.4（第15名）；看涨信号：MACD bullish cross；RSI 39.9；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     }
    ],
    "shorts": [
     {
-     "label": "XLM (Stellar)",
-     "entry_price": 0.12277135883851993,
+     "label": "XMR (Monero)",
+     "entry_price": 402.1155051459549,
      "entry_ts": "2026-11-29",
      "score": 18.9,
      "tier": "A",
-     "reason": "分数18.9（第43名）；看跌信号：Breakdown；RSI 30.5；周线向下；市场状态risk-off"
-    },
-    {
-     "label": "CC (Canton)",
-     "entry_price": 0.07304148221793408,
-     "entry_ts": "2026-11-29",
-     "score": 28.9,
-     "tier": "A",
-     "reason": "分数28.9（第33名）；看跌信号：Breakdown；RSI 35.1；周线向下；市场状态risk-off"
+     "reason": "分数18.9（第45名）；看跌信号：Breakdown；RSI 30.2；周线向下；市场状态risk-off"
     },
     {
      "label": "M (MemeCore)",
-     "entry_price": 0.7348400352008619,
+     "entry_price": 0.739493046442488,
      "entry_ts": "2026-11-29",
-     "score": 32.1,
+     "score": 31.0,
      "tier": "C",
-     "reason": "分数32.1（第29名）；看跌信号：MACD bearish cross、Breakdown；RSI 39.5；周线向下；市场状态risk-off；Tier-C（未过：score）"
+     "reason": "分数31.0（第30名）；看跌信号：MACD bearish cross、Breakdown；RSI 39.9；周线向下；市场状态risk-off；Tier-C（未过：score）"
+    },
+    {
+     "label": "TRX (TRON)",
+     "entry_price": 0.29823341805425607,
+     "entry_ts": "2026-11-29",
+     "score": 36.9,
+     "tier": "C",
+     "reason": "分数36.9（第23名）；看跌信号：MACD bearish cross、Breakdown；RSI 33.9；周线向下；市场状态risk-off；Tier-C（未过：score）"
     }
    ]
   },
@@ -122,9 +122,9 @@
  },
  "winrate": {
   "crypto_long": {
-   "n": 420,
-   "win_rate": 23.1,
-   "avg_ret": -8.35,
+   "n": 422,
+   "win_rate": 23.5,
+   "avg_ret": -7.85,
    "insufficient": false
   },
   "crypto_short": {
