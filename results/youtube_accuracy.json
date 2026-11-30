@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29 21:11",
+  "generated_at": "2026-11-30 09:30",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
-    "claims": 31,
+    "claims": 34,
     "hits": 11,
-    "misses": 11,
-    "pending": 9
+    "misses": 12,
+    "pending": 11
   },
   "channels": {
     "Benjamin Cowen": {
@@ -65,6 +65,14 @@
       "accuracy_pct": null,
       "display": "待验证（1）"
     },
+    "Sheldon the Sniper": {
+      "hits": 0,
+      "misses": 0,
+      "pending": 1,
+      "resolved": 0,
+      "accuracy_pct": null,
+      "display": "待验证（1）"
+    },
     "TraderChenge": {
       "hits": 0,
       "misses": 1,
@@ -75,11 +83,11 @@
     },
     "TraderChenge Telegram（BTC）": {
       "hits": 1,
-      "misses": 1,
+      "misses": 2,
       "pending": 1,
-      "resolved": 2,
-      "accuracy_pct": 50,
-      "display": "50%（1/2）"
+      "resolved": 3,
+      "accuracy_pct": 33,
+      "display": "33%（1/3）"
     },
     "「鳄鱼」比特币实盘战神": {
       "hits": 1,
@@ -92,7 +100,7 @@
     "区块先生": {
       "hits": 1,
       "misses": 0,
-      "pending": 0,
+      "pending": 1,
       "resolved": 1,
       "accuracy_pct": 100,
       "display": "100%（1/1）"
