@@ -1,74 +1,74 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-11-30 01:00",
+ "data_asof": "2026-11-30 05:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "fight-2 (trending)",
-   "entry_price": 0.01113822327102094,
-   "entry_ts": "2026-11-30T01:00:00",
-   "score": 87.2,
-   "tier": "C",
-   "reason": "小时线分数87.2（第1名）；RSI(14h) 56.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "label": "DOGE (Dogecoin)",
+   "entry_price": 0.05841,
+   "entry_ts": "2026-11-30T05:00:00",
+   "score": 62.1,
+   "tier": "B",
+   "reason": "小时线分数62.1（第8名）；看涨信号：MACD bullish cross；RSI(14h) 62.4；日线向下；市场状态risk-off；板块Meme（24h +5.5%）；Tier-B（未过：regime）"
   },
   {
-   "label": "euler (trending)",
-   "entry_price": 1.0175101248334895,
-   "entry_ts": "2026-11-30T01:00:00",
-   "score": 67.4,
+   "label": "fight-2 (trending)",
+   "entry_price": 0.014370264209936624,
+   "entry_ts": "2026-11-30T05:00:00",
+   "score": 78.9,
    "tier": "C",
-   "reason": "小时线分数67.4（第6名）；RSI(14h) 75.2；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：rsi,signal,regime）"
+   "reason": "小时线分数78.9（第1名）；RSI(14h) 64.2；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
    "label": "lighter (trending)",
-   "entry_price": 2.8525642039464487,
-   "entry_ts": "2026-11-30T01:00:00",
-   "score": 70.3,
+   "entry_price": 2.791554130725178,
+   "entry_ts": "2026-11-30T05:00:00",
+   "score": 70.2,
    "tier": "C",
-   "reason": "小时线分数70.3（第4名）；RSI(14h) 64.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数70.2（第5名）；RSI(14h) 51.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
+   "label": "CRO (Cronos)",
+   "entry_price": 0.03895836876169113,
+   "entry_ts": "2026-11-30T05:00:00",
+   "score": 34.2,
+   "tier": "A",
+   "reason": "小时线分数34.2（第40名）；看跌信号：MACD bearish cross；RSI(14h) 41.0；日线向下；市场状态risk-off；板块CEX-token（24h +1.5%）"
+  },
+  {
+   "label": "injective-protocol (trending)",
+   "entry_price": 5.848169993193526,
+   "entry_ts": "2026-11-30T05:00:00",
+   "score": 34.7,
+   "tier": "A",
+   "reason": "小时线分数34.7（第38名）；看跌信号：Breakdown；RSI(14h) 30.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块DeFi（24h +0.1%）"
+  },
+  {
    "label": "world-liberty-financial (trending)",
-   "entry_price": 0.013651818204246687,
-   "entry_ts": "2026-11-30T01:00:00",
-   "score": 11.2,
+   "entry_price": 0.013784763003727711,
+   "entry_ts": "2026-11-30T05:00:00",
+   "score": 18.3,
    "tier": "C",
-   "reason": "小时线分数11.2（第42名）；RSI(14h) 25.5；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：rsi,signal）"
-  },
-  {
-   "label": "official-trump (trending)",
-   "entry_price": 0.7059841462898339,
-   "entry_ts": "2026-11-30T01:00:00",
-   "score": 25.3,
-   "tier": "C",
-   "reason": "小时线分数25.3（第41名）；RSI(14h) 41.0；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal）"
-  },
-  {
-   "label": "AVAX (Avalanche)",
-   "entry_price": 6.447,
-   "entry_ts": "2026-11-30T01:00:00",
-   "score": 31.0,
-   "tier": "C",
-   "reason": "小时线分数31.0（第40名）；RSI(14h) 51.8；日线向下；市场状态risk-off；板块L1（24h +0.9%）；Tier-C（未过：signal）"
+   "reason": "小时线分数18.3（第42名）；RSI(14h) 32.1；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-11-30_0216.json",
- "published_at_toronto": "2026-11-30 02:20",
+ "report": "intraday_run_2026-11-30_0617.json",
+ "published_at_toronto": "2026-11-30 06:21",
  "winrate": {
   "long": {
-   "n": 968,
-   "win_rate": 40.4,
-   "avg_ret": -0.71,
+   "n": 970,
+   "win_rate": 40.5,
+   "avg_ret": -0.68,
    "insufficient": false
   },
   "short": {
-   "n": 1024,
-   "win_rate": 57.8,
-   "avg_ret": 0.03,
+   "n": 1026,
+   "win_rate": 57.7,
+   "avg_ret": 0.02,
    "insufficient": false
   }
  }
