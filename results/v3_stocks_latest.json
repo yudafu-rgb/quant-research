@@ -1,24 +1,74 @@
 {
- "regime": "unknown",
- "data_asof": "n/a",
- "skipped": true,
- "skip_reason": "周末（Sunday），美股休市",
- "longs": [],
- "shorts": [],
+ "regime": "risk-off",
+ "data_asof": "2026-11-30 10:30",
+ "skipped": false,
+ "skip_reason": null,
+ "longs": [
+  {
+   "label": "EW",
+   "entry_price": 105.6050033569336,
+   "entry_ts": "2026-11-30T10:30:00",
+   "score": 71.0,
+   "tier": "C",
+   "reason": "小时线分数71.0（第3名）；RSI(14h) 49.4；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+  },
+  {
+   "label": "CMG",
+   "entry_price": 37.1349983215332,
+   "entry_ts": "2026-11-30T10:30:00",
+   "score": 70.8,
+   "tier": "C",
+   "reason": "小时线分数70.8（第5名）；RSI(14h) 52.4；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+  },
+  {
+   "label": "AON",
+   "entry_price": 344.42999267578125,
+   "entry_ts": "2026-11-30T10:30:00",
+   "score": 70.0,
+   "tier": "C",
+   "reason": "小时线分数70.0（第6名）；RSI(14h) 53.1；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+  }
+ ],
+ "shorts": [
+  {
+   "label": "CAT",
+   "entry_price": 576.7949829101562,
+   "entry_ts": "2026-11-30T10:30:00",
+   "score": 28.4,
+   "tier": "A",
+   "reason": "小时线分数28.4（第446名）；看跌信号：RSI overbought；RSI(14h) 70.3；日线向下；市场状态risk-off"
+  },
+  {
+   "label": "FFIV",
+   "entry_price": 333.6600036621094,
+   "entry_ts": "2026-11-30T10:30:00",
+   "score": 29.4,
+   "tier": "A",
+   "reason": "小时线分数29.4（第437名）；看跌信号：RSI overbought；RSI(14h) 70.4；日线向下；市场状态risk-off"
+  },
+  {
+   "label": "NWS",
+   "entry_price": 28.485000610351562,
+   "entry_ts": "2026-11-30T10:30:00",
+   "score": 27.9,
+   "tier": "A",
+   "reason": "小时线分数27.9（第456名）；看跌信号：MACD bearish cross；RSI(14h) 44.4；日线向下；市场状态risk-off"
+  }
+ ],
  "kind": "v3-stocks",
- "report": "intraday_run_2026-11-29_1536.json",
- "published_at_toronto": "2026-11-29 15:38",
+ "report": "intraday_run_2026-11-30_1037.json",
+ "published_at_toronto": "2026-11-30 10:41",
  "winrate": {
   "long": {
-   "n": 362,
-   "win_rate": 47.8,
-   "avg_ret": -0.22,
+   "n": 371,
+   "win_rate": 46.9,
+   "avg_ret": -0.23,
    "insufficient": false
   },
   "short": {
-   "n": 363,
-   "win_rate": 52.1,
-   "avg_ret": 0.33,
+   "n": 372,
+   "win_rate": 51.1,
+   "avg_ret": 0.13,
    "insufficient": false
   }
  }
