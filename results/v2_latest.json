@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-11-30_0547.json",
- "published_at_toronto": "2026-11-30 00:52",
+ "report": "run_2026-11-30_1347.json",
+ "published_at_toronto": "2026-11-30 08:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,54 +10,54 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "evaa-protocol (trending)",
-     "entry_price": 12.132519133183408,
+     "label": "BTW (Bitway)",
+     "entry_price": 1.5997514108261703,
      "entry_ts": "2026-11-30",
-     "score": 79.7,
+     "score": 80.1,
+     "tier": "B",
+     "reason": "分数80.1（第1名）；看涨信号：Breakout on volume；RSI 68.8；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+    },
+    {
+     "label": "evaa-protocol (trending)",
+     "entry_price": 11.71082787575952,
+     "entry_ts": "2026-11-30",
+     "score": 79.2,
      "tier": "C",
-     "reason": "分数79.7（第2名）；看涨信号：MACD bullish cross、Breakout on volume；RSI 76.0；周线向上；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi,regime）"
+     "reason": "分数79.2（第2名）；看涨信号：MACD bullish cross、Breakout on volume；RSI 75.4；周线向上；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi,regime）"
     },
     {
      "label": "kinetiq (trending)",
-     "entry_price": 0.24428666788199088,
+     "entry_price": 0.23133443119126929,
      "entry_ts": "2026-11-30",
-     "score": 76.5,
+     "score": 70.8,
      "tier": "C",
-     "reason": "分数76.5（第3名）；RSI 48.1；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
-    },
-    {
-     "label": "FIGR_HELOC (Figure Heloc)",
-     "entry_price": 1.0624395193584955,
-     "entry_ts": "2026-11-30",
-     "score": 65.6,
-     "tier": "C",
-     "reason": "分数65.6（第5名）；RSI 54.7；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数70.8（第4名）；RSI 46.1；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
      "label": "XMR (Monero)",
-     "entry_price": 406.64495193855294,
+     "entry_price": 377.0606537697498,
      "entry_ts": "2026-11-30",
-     "score": 21.3,
+     "score": 13.6,
      "tier": "A",
-     "reason": "分数21.3（第43名）；看跌信号：Breakdown；RSI 33.3；周线向下；市场状态risk-off"
+     "reason": "分数13.6（第47名）；看跌信号：Breakdown；RSI 30.4；周线向下；市场状态risk-off"
     },
     {
-     "label": "pudgy-penguins (trending)",
-     "entry_price": 0.004344968652651136,
+     "label": "XLM (Stellar)",
+     "entry_price": 0.12270671666853544,
      "entry_ts": "2026-11-30",
-     "score": 22.7,
-     "tier": "C",
-     "reason": "分数22.7（第42名）；RSI 29.7；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
+     "score": 21.2,
+     "tier": "A",
+     "reason": "分数21.2（第44名）；看跌信号：Breakdown；RSI 30.5；周线向下；市场状态risk-off"
     },
     {
      "label": "BTC (Bitcoin)",
-     "entry_price": 60064.0495281933,
+     "entry_price": 59222.981782445044,
      "entry_ts": "2026-11-30",
-     "score": 22.8,
+     "score": 21.3,
      "tier": "C",
-     "reason": "分数22.8（第41名）；RSI 29.5；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
+     "reason": "分数21.3（第43名）；RSI 25.7；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
     }
    ]
   },
@@ -122,15 +122,15 @@
  },
  "winrate": {
   "crypto_long": {
-   "n": 426,
-   "win_rate": 23.5,
-   "avg_ret": -7.58,
+   "n": 427,
+   "win_rate": 23.7,
+   "avg_ret": -7.56,
    "insufficient": false
   },
   "crypto_short": {
-   "n": 455,
-   "win_rate": 81.5,
-   "avg_ret": 5.81,
+   "n": 456,
+   "win_rate": 81.6,
+   "avg_ret": 5.84,
    "insufficient": false
   },
   "stocks_long": {
