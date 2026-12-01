@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30 09:54",
+  "generated_at": "2026-11-30 20:53",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次；方向不明的预测只当情绪、不计分；窗口 0 天的事后复述不计分；数据/事件型账号分口径、不参与观点排名",
   "summary": {
-    "claims": 46,
+    "claims": 47,
     "hits": 14,
-    "misses": 24,
+    "misses": 25,
     "pending": 8
   },
   "summary_view": {
-    "claims": 41,
+    "claims": 42,
     "hits": 13,
-    "misses": 21,
+    "misses": 22,
     "pending": 7
   },
   "summary_data": {
@@ -25,11 +25,11 @@
   "channels": {
     "Michaël van de Poppe（@CryptoMichNL）": {
       "hits": 1,
-      "misses": 6,
-      "pending": 4,
-      "resolved": 7,
-      "accuracy_pct": 14,
-      "display": "14%（1/7）"
+      "misses": 7,
+      "pending": 3,
+      "resolved": 8,
+      "accuracy_pct": 12,
+      "display": "12%（1/8）"
     },
     "Alex Thorn（Galaxy，@intangiblecoins）": {
       "hits": 0,
@@ -42,7 +42,7 @@
     "Ted Pillows（@TedPillows）": {
       "hits": 5,
       "misses": 2,
-      "pending": 1,
+      "pending": 2,
       "resolved": 7,
       "accuracy_pct": 71,
       "display": "71%（5/7）"
@@ -134,6 +134,15 @@
     },
     {
       "channel": "Ted Pillows（@TedPillows）",
+      "target_price": "BTC $61,000（支撑$57,500–$58,000守住后反弹至$61,000–$62,000）",
+      "target_date": "2026-12-07",
+      "outcome": "pending",
+      "checked_at": null,
+      "scored": true,
+      "exclude_reason": ""
+    },
+    {
+      "channel": "Ted Pillows（@TedPillows）",
       "target_price": "BTC $65,000（收复$61,500–$62,000阻力区后推向）",
       "target_date": "2026-12-03",
       "outcome": "pending",
@@ -172,8 +181,8 @@
       "channel": "Michaël van de Poppe（@CryptoMichNL）",
       "target_price": "BTC $64,000（11月收$64,000–$65,000）",
       "target_date": "2026-11-30",
-      "outcome": "pending",
-      "checked_at": "2026-11-27 20:58",
+      "outcome": "missed",
+      "checked_at": "2026-11-30 20:30",
       "scored": true,
       "exclude_reason": ""
     },
