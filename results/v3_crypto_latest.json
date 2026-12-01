@@ -1,74 +1,74 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-01 05:00",
+ "data_asof": "2026-12-01 09:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
+   "label": "montra (trending)",
+   "entry_price": 0.04093039060753229,
+   "entry_ts": "2026-12-01T09:00:00",
+   "score": 77.8,
+   "tier": "C",
+   "reason": "小时线分数77.8（第1名）；RSI(14h) 69.7；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+  },
+  {
    "label": "BTW (Bitway)",
-   "entry_price": 1.9713515857097368,
-   "entry_ts": "2026-12-01T05:00:00",
-   "score": 68.4,
+   "entry_price": 2.087251781944233,
+   "entry_ts": "2026-12-01T09:00:00",
+   "score": 70.0,
    "tier": "C",
-   "reason": "小时线分数68.4（第4名）；RSI(14h) 54.8；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数70.0（第6名）；RSI(14h) 58.6；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "evaa-protocol (trending)",
-   "entry_price": 13.426019797810874,
-   "entry_ts": "2026-12-01T05:00:00",
-   "score": 67.7,
+   "label": "NEAR (NEAR Protocol)",
+   "entry_price": 3.247,
+   "entry_ts": "2026-12-01T09:00:00",
+   "score": 71.8,
    "tier": "C",
-   "reason": "小时线分数67.7（第5名）；RSI(14h) 51.2；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
-  },
-  {
-   "label": "lighter (trending)",
-   "entry_price": 2.9180070126708877,
-   "entry_ts": "2026-12-01T05:00:00",
-   "score": 72.1,
-   "tier": "C",
-   "reason": "小时线分数72.1（第2名）；RSI(14h) 58.4；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数71.8（第3名）；RSI(14h) 60.8；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +3.8%）；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "CC (Canton)",
-   "entry_price": 0.07754017793043207,
-   "entry_ts": "2026-12-01T05:00:00",
-   "score": 37.9,
+   "label": "RAIN (Rain)",
+   "entry_price": 0.0023045429959107676,
+   "entry_ts": "2026-12-01T09:00:00",
+   "score": 20.9,
    "tier": "A",
-   "reason": "小时线分数37.9（第30名）；看跌信号：RSI overbought；RSI(14h) 71.3；日线向下；市场状态risk-off"
-  },
-  {
-   "label": "QNT (Quant)",
-   "entry_price": 146.41,
-   "entry_ts": "2026-12-01T05:00:00",
-   "score": 38.5,
-   "tier": "A",
-   "reason": "小时线分数38.5（第28名）；看跌信号：RSI overbought；RSI(14h) 71.3；日线向下；市场状态risk-off"
+   "reason": "小时线分数20.9（第41名）；看跌信号：Death cross；RSI(14h) 39.9；日线向下；市场状态risk-off"
   },
   {
    "label": "M (MemeCore)",
-   "entry_price": 0.7162963814625667,
-   "entry_ts": "2026-12-01T05:00:00",
+   "entry_price": 0.7126793658675202,
+   "entry_ts": "2026-12-01T09:00:00",
    "score": 24.3,
    "tier": "A",
-   "reason": "小时线分数24.3（第41名）；看跌信号：Breakdown；RSI(14h) 37.8；日线向下；市场状态risk-off"
+   "reason": "小时线分数24.3（第40名）；看跌信号：Breakdown；RSI(14h) 36.5；日线向下；市场状态risk-off"
+  },
+  {
+   "label": "TRX (TRON)",
+   "entry_price": 0.2899,
+   "entry_ts": "2026-12-01T09:00:00",
+   "score": 28.5,
+   "tier": "C",
+   "reason": "小时线分数28.5（第39名）；RSI(14h) 40.2；日线向下；市场状态risk-off；板块L1（24h +3.8%）；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-01_0622.json",
- "published_at_toronto": "2026-12-01 06:23",
+ "report": "intraday_run_2026-12-01_1016.json",
+ "published_at_toronto": "2026-12-01 10:21",
  "winrate": {
   "long": {
-   "n": 986,
-   "win_rate": 41.4,
-   "avg_ret": -0.57,
+   "n": 988,
+   "win_rate": 41.5,
+   "avg_ret": -0.52,
    "insufficient": false
   },
   "short": {
-   "n": 1042,
-   "win_rate": 57.6,
-   "avg_ret": 0.04,
+   "n": 1045,
+   "win_rate": 57.5,
+   "avg_ret": 0.02,
    "insufficient": false
   }
  }
