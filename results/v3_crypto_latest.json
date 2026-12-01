@@ -1,74 +1,74 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-11-30 21:00",
+ "data_asof": "2026-12-01 01:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "SOL (Solana)",
-   "entry_price": 73.65,
-   "entry_ts": "2026-11-30T21:00:00",
-   "score": 60.2,
-   "tier": "B",
-   "reason": "小时线分数60.2（第10名）；看涨信号：Breakout on volume；RSI(14h) 68.0；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +2.3%）；Tier-B（未过：regime）"
-  },
-  {
-   "label": "montra (trending)",
-   "entry_price": 0.031137805615576757,
-   "entry_ts": "2026-11-30T21:00:00",
-   "score": 73.9,
+   "label": "river (trending)",
+   "entry_price": 1.1807406359157562,
+   "entry_ts": "2026-12-01T01:00:00",
+   "score": 72.0,
    "tier": "C",
-   "reason": "小时线分数73.9（第2名）；RSI(14h) 61.9；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数72.0（第2名）；RSI(14h) 70.0；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：rsi,signal,regime）"
   },
   {
    "label": "evaa-protocol (trending)",
-   "entry_price": 14.860561136648714,
-   "entry_ts": "2026-11-30T21:00:00",
-   "score": 68.7,
+   "entry_price": 11.350412405280604,
+   "entry_ts": "2026-12-01T01:00:00",
+   "score": 63.6,
    "tier": "C",
-   "reason": "小时线分数68.7（第5名）；RSI(14h) 58.2；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数63.6（第3名）；RSI(14h) 43.4；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+  },
+  {
+   "label": "HYPE (Hyperliquid)",
+   "entry_price": 68.94,
+   "entry_ts": "2026-12-01T01:00:00",
+   "score": 60.6,
+   "tier": "C",
+   "reason": "小时线分数60.6（第5名）；RSI(14h) 64.0；日线向下；市场状态risk-off；板块PerpDEX（24h +2.6%）；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
    "label": "RAIN (Rain)",
-   "entry_price": 0.0025697282311887937,
-   "entry_ts": "2026-11-30T21:00:00",
-   "score": 24.3,
+   "entry_price": 0.0024847736531576517,
+   "entry_ts": "2026-12-01T01:00:00",
+   "score": 20.9,
    "tier": "C",
-   "reason": "小时线分数24.3（第41名）；RSI(14h) 46.5；日线向下；市场状态risk-off；Tier-C（未过：signal）"
+   "reason": "小时线分数20.9（第41名）；RSI(14h) 44.0；日线向下；市场状态risk-off；Tier-C（未过：signal）"
+  },
+  {
+   "label": "TAO (Bittensor)",
+   "entry_price": 184.7,
+   "entry_ts": "2026-12-01T01:00:00",
+   "score": 29.6,
+   "tier": "C",
+   "reason": "小时线分数29.6（第40名）；RSI(14h) 55.0；日线向下；市场状态risk-off；板块AI（24h -0.7%）；Tier-C（未过：signal）"
   },
   {
    "label": "M (MemeCore)",
-   "entry_price": 0.7252107726628891,
-   "entry_ts": "2026-11-30T21:00:00",
-   "score": 27.9,
+   "entry_price": 0.7292853627791911,
+   "entry_ts": "2026-12-01T01:00:00",
+   "score": 30.5,
    "tier": "C",
-   "reason": "小时线分数27.9（第40名）；RSI(14h) 41.1；日线向下；市场状态risk-off；Tier-C（未过：signal）"
-  },
-  {
-   "label": "world-liberty-financial (trending)",
-   "entry_price": 0.013864948426827707,
-   "entry_ts": "2026-11-30T21:00:00",
-   "score": 33.0,
-   "tier": "C",
-   "reason": "小时线分数33.0（第38名）；RSI(14h) 50.3；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal）"
+   "reason": "小时线分数30.5（第38名）；RSI(14h) 46.0；日线向下；市场状态risk-off；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-11-30_2219.json",
- "published_at_toronto": "2026-11-30 22:21",
+ "report": "intraday_run_2026-12-01_0216.json",
+ "published_at_toronto": "2026-12-01 02:20",
  "winrate": {
   "long": {
-   "n": 979,
+   "n": 980,
    "win_rate": 41.0,
-   "avg_ret": -0.61,
+   "avg_ret": -0.6,
    "insufficient": false
   },
   "short": {
-   "n": 1034,
-   "win_rate": 57.6,
-   "avg_ret": 0.06,
+   "n": 1040,
+   "win_rate": 57.5,
+   "avg_ret": 0.04,
    "insufficient": false
   }
  }
