@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30 21:16",
+  "generated_at": "2026-12-01 09:07",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
-    "claims": 34,
+    "claims": 35,
     "hits": 11,
-    "misses": 12,
+    "misses": 13,
     "pending": 11
   },
   "channels": {
@@ -65,14 +65,6 @@
       "accuracy_pct": null,
       "display": "待验证（1）"
     },
-    "Sheldon the Sniper": {
-      "hits": 0,
-      "misses": 0,
-      "pending": 1,
-      "resolved": 0,
-      "accuracy_pct": null,
-      "display": "待验证（1）"
-    },
     "TraderChenge": {
       "hits": 0,
       "misses": 1,
@@ -92,7 +84,7 @@
     "「鳄鱼」比特币实盘战神": {
       "hits": 1,
       "misses": 1,
-      "pending": 0,
+      "pending": 1,
       "resolved": 2,
       "accuracy_pct": 50,
       "display": "50%（1/2）"
@@ -131,11 +123,11 @@
     },
     "比特币米娅老师 Telegram（BTC/ETH）": {
       "hits": 0,
-      "misses": 5,
+      "misses": 6,
       "pending": 1,
-      "resolved": 5,
+      "resolved": 6,
       "accuracy_pct": 0,
-      "display": "0%（0/5）"
+      "display": "0%（0/6）"
     }
   }
 }
