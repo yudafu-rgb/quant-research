@@ -1,74 +1,74 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-01 09:00",
+ "data_asof": "2026-12-01 13:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "montra (trending)",
-   "entry_price": 0.04093039060753229,
-   "entry_ts": "2026-12-01T09:00:00",
-   "score": 77.8,
-   "tier": "C",
-   "reason": "小时线分数77.8（第1名）；RSI(14h) 69.7；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
-  },
-  {
    "label": "BTW (Bitway)",
-   "entry_price": 2.087251781944233,
-   "entry_ts": "2026-12-01T09:00:00",
-   "score": 70.0,
+   "entry_price": 2.118707966643194,
+   "entry_ts": "2026-12-01T13:00:00",
+   "score": 76.7,
    "tier": "C",
-   "reason": "小时线分数70.0（第6名）；RSI(14h) 58.6；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数76.7（第2名）；RSI(14h) 54.3；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "NEAR (NEAR Protocol)",
-   "entry_price": 3.247,
-   "entry_ts": "2026-12-01T09:00:00",
-   "score": 71.8,
+   "label": "evaa-protocol (trending)",
+   "entry_price": 15.099198814017923,
+   "entry_ts": "2026-12-01T13:00:00",
+   "score": 68.8,
    "tier": "C",
-   "reason": "小时线分数71.8（第3名）；RSI(14h) 60.8；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +3.8%）；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数68.8（第4名）；RSI(14h) 56.5；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+  },
+  {
+   "label": "LEO (LEO Token)",
+   "entry_price": 9.34064424377288,
+   "entry_ts": "2026-12-01T13:00:00",
+   "score": 66.4,
+   "tier": "C",
+   "reason": "小时线分数66.4（第7名）；RSI(14h) 70.7；日线向上；市场状态risk-off；板块CEX-token（24h +1.2%）；Tier-C（未过：rsi,signal,regime）"
   }
  ],
  "shorts": [
   {
    "label": "RAIN (Rain)",
-   "entry_price": 0.0023045429959107676,
-   "entry_ts": "2026-12-01T09:00:00",
-   "score": 20.9,
+   "entry_price": 0.002237186416286506,
+   "entry_ts": "2026-12-01T13:00:00",
+   "score": 20.1,
    "tier": "A",
-   "reason": "小时线分数20.9（第41名）；看跌信号：Death cross；RSI(14h) 39.9；日线向下；市场状态risk-off"
+   "reason": "小时线分数20.1（第40名）；看跌信号：Breakdown；RSI(14h) 37.4；日线向下；市场状态risk-off"
   },
   {
-   "label": "M (MemeCore)",
-   "entry_price": 0.7126793658675202,
-   "entry_ts": "2026-12-01T09:00:00",
-   "score": 24.3,
+   "label": "CRO (Cronos)",
+   "entry_price": 0.038035735667033756,
+   "entry_ts": "2026-12-01T13:00:00",
+   "score": 28.6,
    "tier": "A",
-   "reason": "小时线分数24.3（第40名）；看跌信号：Breakdown；RSI(14h) 36.5；日线向下；市场状态risk-off"
+   "reason": "小时线分数28.6（第38名）；看跌信号：Breakdown；RSI(14h) 34.5；日线向下；市场状态risk-off；板块CEX-token（24h +1.2%）"
   },
   {
    "label": "TRX (TRON)",
-   "entry_price": 0.2899,
-   "entry_ts": "2026-12-01T09:00:00",
-   "score": 28.5,
+   "entry_price": 0.289,
+   "entry_ts": "2026-12-01T13:00:00",
+   "score": 24.7,
    "tier": "C",
-   "reason": "小时线分数28.5（第39名）；RSI(14h) 40.2；日线向下；市场状态risk-off；板块L1（24h +3.8%）；Tier-C（未过：signal）"
+   "reason": "小时线分数24.7（第39名）；RSI(14h) 36.9；日线向下；市场状态risk-off；板块L1（24h +4.0%）；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-01_1016.json",
- "published_at_toronto": "2026-12-01 10:21",
+ "report": "intraday_run_2026-12-01_1416.json",
+ "published_at_toronto": "2026-12-01 14:21",
  "winrate": {
   "long": {
-   "n": 988,
+   "n": 990,
    "win_rate": 41.5,
-   "avg_ret": -0.52,
+   "avg_ret": -0.5,
    "insufficient": false
   },
   "short": {
-   "n": 1045,
-   "win_rate": 57.5,
-   "avg_ret": 0.02,
+   "n": 1048,
+   "win_rate": 57.3,
+   "avg_ret": 0.0,
    "insufficient": false
   }
  }
