@@ -1,72 +1,72 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-02 13:00",
+ "data_asof": "2026-12-02 17:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "ritual (trending)",
-   "entry_price": 0.23381458104296277,
-   "entry_ts": "2026-12-02T13:00:00",
-   "score": 84.3,
-   "tier": "C",
-   "reason": "小时线分数84.3（第1名）；RSI(14h) 59.7；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "label": "evaa-protocol (trending)",
+   "entry_price": 18.740511841014325,
+   "entry_ts": "2026-12-02T17:00:00",
+   "score": 69.4,
+   "tier": "B",
+   "reason": "小时线分数69.4（第3名）；看涨信号：MACD bullish cross；RSI(14h) 60.0；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-B（未过：regime）"
   },
   {
    "label": "memecoin-2 (trending)",
-   "entry_price": 0.000585733558881372,
-   "entry_ts": "2026-12-02T13:00:00",
-   "score": 79.1,
+   "entry_price": 0.000586525278842374,
+   "entry_ts": "2026-12-02T17:00:00",
+   "score": 75.1,
    "tier": "C",
-   "reason": "小时线分数79.1（第2名）；RSI(14h) 62.3；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数75.1（第2名）；RSI(14h) 60.7；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "evaa-protocol (trending)",
-   "entry_price": 14.452074105732763,
-   "entry_ts": "2026-12-02T13:00:00",
-   "score": 66.2,
+   "label": "ritual (trending)",
+   "entry_price": 0.26113550855252954,
+   "entry_ts": "2026-12-02T17:00:00",
+   "score": 75.3,
    "tier": "C",
-   "reason": "小时线分数66.2（第5名）；RSI(14h) 43.4；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数75.3（第1名）；RSI(14h) 62.3；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "ADA (Cardano)",
-   "entry_price": 0.1462,
-   "entry_ts": "2026-12-02T13:00:00",
-   "score": 33.7,
-   "tier": "A",
-   "reason": "小时线分数33.7（第31名）；看跌信号：Breakdown；RSI(14h) 35.7；日线向下；市场状态risk-off；板块L1（24h -2.2%）"
-  },
-  {
    "label": "pearl-2 (trending)",
-   "entry_price": 1.6411314974774587,
-   "entry_ts": "2026-12-02T13:00:00",
-   "score": 34.4,
+   "entry_price": 1.6061548678444926,
+   "entry_ts": "2026-12-02T17:00:00",
+   "score": 27.9,
    "tier": "A",
-   "reason": "小时线分数34.4（第30名）；看跌信号：Breakdown；RSI(14h) 40.4；日线向下；市场状态risk-off；🔥trending关注度加成+2分"
+   "reason": "小时线分数27.9（第41名）；看跌信号：Breakdown；RSI(14h) 30.3；日线向下；市场状态risk-off；🔥trending关注度加成+2分"
   },
   {
-   "label": "world-liberty-financial (trending)",
-   "entry_price": 0.01322752308855204,
-   "entry_ts": "2026-12-02T13:00:00",
-   "score": 15.6,
+   "label": "GRAM (Gram (prev. Toncoin))",
+   "entry_price": 0.935,
+   "entry_ts": "2026-12-02T17:00:00",
+   "score": 23.6,
    "tier": "C",
-   "reason": "小时线分数15.6（第45名）；RSI(14h) 39.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal）"
+   "reason": "小时线分数23.6（第43名）；RSI(14h) 33.4；日线向下；市场状态risk-off；Tier-C（未过：signal）"
+  },
+  {
+   "label": "LTC (Litecoin)",
+   "entry_price": 41.93,
+   "entry_ts": "2026-12-02T17:00:00",
+   "score": 24.2,
+   "tier": "C",
+   "reason": "小时线分数24.2（第42名）；RSI(14h) 33.3；日线向下；市场状态risk-off；板块L1（24h -0.6%）；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-02_1416.json",
- "published_at_toronto": "2026-12-02 14:21",
+ "report": "intraday_run_2026-12-02_1816.json",
+ "published_at_toronto": "2026-12-02 18:21",
  "winrate": {
   "long": {
-   "n": 1012,
+   "n": 1015,
    "win_rate": 41.7,
    "avg_ret": -0.35,
    "insufficient": false
   },
   "short": {
-   "n": 1066,
+   "n": 1069,
    "win_rate": 57.2,
    "avg_ret": 0.03,
    "insufficient": false
