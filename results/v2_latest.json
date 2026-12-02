@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-02_0547.json",
- "published_at_toronto": "2026-12-02 00:52",
+ "report": "run_2026-12-02_1346.json",
+ "published_at_toronto": "2026-12-02 08:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,54 +10,54 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "ritual (trending)",
-     "entry_price": 0.08725976851015475,
+     "label": "super-inu-2 (trending)",
+     "entry_price": 0.016086953210811602,
      "entry_ts": "2026-12-02",
-     "score": 77.5,
+     "score": 76.6,
      "tier": "C",
-     "reason": "分数77.5（第2名）；看涨信号：MACD bullish cross、Breakout on volume；RSI 78.0；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi,regime）"
+     "reason": "分数76.6（第2名）；看涨信号：Breakout on volume；RSI 71.3；周线向下；市场状态risk-off；Tier-C（未过：rsi,regime）"
     },
     {
-     "label": "LEO (LEO Token)",
-     "entry_price": 9.346054464123025,
+     "label": "derive (trending)",
+     "entry_price": 0.40695015047392086,
      "entry_ts": "2026-12-02",
-     "score": 69.7,
+     "score": 72.1,
      "tier": "C",
-     "reason": "分数69.7（第5名）；RSI 60.7；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数72.1（第6名）；RSI 60.1；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     },
     {
-     "label": "NEAR (NEAR Protocol)",
-     "entry_price": 3.1117799088747784,
+     "label": "QNT (Quant)",
+     "entry_price": 151.00324080599498,
      "entry_ts": "2026-12-02",
-     "score": 68.7,
+     "score": 67.7,
      "tier": "C",
-     "reason": "分数68.7（第6名）；RSI 43.4；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数67.7（第8名）；RSI 46.1；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "ETH (Ethereum)",
-     "entry_price": 1670.9217814342055,
+     "label": "XMR (Monero)",
+     "entry_price": 388.0562872421447,
      "entry_ts": "2026-12-02",
-     "score": 27.7,
+     "score": 13.6,
      "tier": "A",
-     "reason": "分数27.7（第38名）；看跌信号：Death cross；RSI 30.7；周线向下；市场状态risk-off"
+     "reason": "分数13.6（第47名）；看跌信号：Breakdown；RSI 31.2；周线向下；市场状态risk-off"
     },
     {
-     "label": "monad (trending)",
-     "entry_price": 0.008596692793023063,
+     "label": "ETH (Ethereum)",
+     "entry_price": 1678.5178738173827,
      "entry_ts": "2026-12-02",
-     "score": 11.8,
-     "tier": "C",
-     "reason": "分数11.8（第46名）；看跌信号：Breakdown；RSI 23.8；周线向下；市场状态risk-off；Tier-C（未过：rsi）"
+     "score": 28.0,
+     "tier": "A",
+     "reason": "分数28.0（第40名）；看跌信号：Death cross；RSI 31.8；周线向下；市场状态risk-off"
     },
     {
      "label": "CRO (Cronos)",
-     "entry_price": 0.03782006394604859,
+     "entry_price": 0.03776537545223098,
      "entry_ts": "2026-12-02",
-     "score": 21.2,
+     "score": 21.9,
      "tier": "C",
-     "reason": "分数21.2（第43名）；看跌信号：Breakdown；RSI 26.3；周线向下；市场状态risk-off；Tier-C（未过：rsi）"
+     "reason": "分数21.9（第44名）；看跌信号：Breakdown；RSI 26.2；周线向下；市场状态risk-off；Tier-C（未过：rsi）"
     }
    ]
   },
@@ -122,15 +122,15 @@
  },
  "winrate": {
   "crypto_long": {
-   "n": 445,
+   "n": 446,
    "win_rate": 24.9,
-   "avg_ret": -7.09,
+   "avg_ret": -7.1,
    "insufficient": false
   },
   "crypto_short": {
-   "n": 474,
-   "win_rate": 79.3,
-   "avg_ret": 5.63,
+   "n": 476,
+   "win_rate": 79.4,
+   "avg_ret": 5.64,
    "insufficient": false
   },
   "stocks_long": {
