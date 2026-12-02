@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-01 09:52",
+  "generated_at": "2026-12-01 20:41",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次；方向不明的预测只当情绪、不计分；窗口 0 天的事后复述不计分；数据/事件型账号分口径、不参与观点排名",
   "summary": {
     "claims": 47,
     "hits": 15,
-    "misses": 25,
-    "pending": 7
+    "misses": 26,
+    "pending": 6
   },
   "summary_view": {
     "claims": 42,
     "hits": 14,
-    "misses": 22,
-    "pending": 6
+    "misses": 23,
+    "pending": 5
   },
   "summary_data": {
     "claims": 5,
@@ -25,11 +25,11 @@
   "channels": {
     "Michaël van de Poppe（@CryptoMichNL）": {
       "hits": 1,
-      "misses": 7,
-      "pending": 3,
-      "resolved": 8,
-      "accuracy_pct": 12,
-      "display": "12%（1/8）"
+      "misses": 8,
+      "pending": 2,
+      "resolved": 9,
+      "accuracy_pct": 11,
+      "display": "11%（1/9）"
     },
     "Alex Thorn（Galaxy，@intangiblecoins）": {
       "hits": 0,
@@ -172,8 +172,8 @@
       "channel": "Michaël van de Poppe（@CryptoMichNL）",
       "target_price": "ETH $1,900（缓解反弹至$1,900–$2,000）",
       "target_date": "2026-12-01",
-      "outcome": "pending",
-      "checked_at": "2026-11-26 20:50",
+      "outcome": "missed",
+      "checked_at": "2026-12-01 20:30",
       "scored": true,
       "exclude_reason": ""
     },
