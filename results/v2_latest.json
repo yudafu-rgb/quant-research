@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-03_1346.json",
- "published_at_toronto": "2026-12-03 08:52",
+ "report": "run_2026-12-03_2146.json",
+ "published_at_toronto": "2026-12-03 16:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,112 +10,112 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "quantus (trending)",
-     "entry_price": 67.32726627095686,
+     "label": "NEAR (NEAR Protocol)",
+     "entry_price": 3.4730260236498136,
      "entry_ts": "2026-12-03",
-     "score": 77.5,
+     "score": 79.2,
      "tier": "B",
-     "reason": "分数77.5（第3名）；看涨信号：Breakout on volume；RSI 65.3；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数79.2（第1名）；看涨信号：Breakout on volume；RSI 54.5；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "starknet (trending)",
-     "entry_price": 0.038266965309693174,
+     "label": "algorand (trending)",
+     "entry_price": 0.09581486912159294,
      "entry_ts": "2026-12-03",
-     "score": 64.9,
+     "score": 70.5,
      "tier": "B",
-     "reason": "分数64.9（第8名）；看涨信号：Breakout on volume；RSI 56.4；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数70.5（第5名）；看涨信号：Breakout on volume；RSI 63.9；周线向下；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "quantum-resistant-ledger (trending)",
-     "entry_price": 1.790167573260758,
+     "label": "ZEC (Zcash)",
+     "entry_price": 935.3609907023758,
      "entry_ts": "2026-12-03",
-     "score": 77.5,
+     "score": 75.7,
      "tier": "C",
-     "reason": "分数77.5（第4名）；看涨信号：Breakout on volume；RSI 77.7；周线向上；市场状态risk-off；Tier-C（未过：rsi,regime）"
+     "reason": "分数75.7（第3名）；RSI 52.8；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "CC (Canton)",
-     "entry_price": 0.07012496439060091,
-     "entry_ts": "2026-12-03",
-     "score": 33.5,
-     "tier": "A",
-     "reason": "分数33.5（第36名）；看跌信号：Breakdown；RSI 32.2；周线向下；市场状态risk-off"
-    },
-    {
      "label": "GRAM (Gram (prev. Toncoin))",
-     "entry_price": 0.8716281115524577,
+     "entry_price": 0.8800301481904245,
      "entry_ts": "2026-12-03",
-     "score": 36.6,
+     "score": 36.9,
      "tier": "A",
-     "reason": "分数36.6（第32名）；看跌信号：Breakdown；RSI 30.4；周线向下；市场状态risk-off"
+     "reason": "分数36.9（第36名）；看跌信号：Breakdown；RSI 31.0；周线向下；市场状态risk-off"
     },
     {
-     "label": "SHIB (Shiba Inu)",
-     "entry_price": 3.4263132886253564e-06,
+     "label": "CC (Canton)",
+     "entry_price": 0.07311192893015989,
      "entry_ts": "2026-12-03",
-     "score": 37.1,
+     "score": 38.0,
      "tier": "A",
-     "reason": "分数37.1（第31名）；看跌信号：Breakdown；RSI 30.7；周线向下；市场状态risk-off"
+     "reason": "分数38.0（第35名）；看跌信号：Breakdown；RSI 35.4；周线向下；市场状态risk-off"
+    },
+    {
+     "label": "M (MemeCore)",
+     "entry_price": 0.6668072814013608,
+     "entry_ts": "2026-12-03",
+     "score": 39.9,
+     "tier": "A",
+     "reason": "分数39.9（第31名）；看跌信号：Breakdown；RSI 36.4；周线向下；市场状态risk-off"
     }
    ]
   },
   "stocks": {
    "regime": "risk-on",
-   "data_asof": "2026-12-02 00:00",
+   "data_asof": "2026-12-03 00:00",
    "skipped": false,
    "skip_reason": null,
    "longs": [
     {
-     "label": "ADP",
-     "entry_price": 317.1600036621094,
-     "entry_ts": "2026-12-02",
-     "score": 77.0,
+     "label": "ECL",
+     "entry_price": 312.29998779296875,
+     "entry_ts": "2026-12-03",
+     "score": 69.1,
      "tier": "A",
-     "reason": "分数77.0（第7名）；看涨信号：MACD bullish cross；RSI 63.0；周线向上；市场状态risk-on"
+     "reason": "分数69.1（第70名）；看涨信号：MACD bullish cross；RSI 60.7；周线向上；市场状态risk-on"
     },
     {
-     "label": "CME",
-     "entry_price": 323.6300048828125,
-     "entry_ts": "2026-12-02",
-     "score": 76.3,
+     "label": "WEC",
+     "entry_price": 119.33000183105469,
+     "entry_ts": "2026-12-03",
+     "score": 68.5,
      "tier": "A",
-     "reason": "分数76.3（第10名）；看涨信号：MACD bullish cross；RSI 69.0；周线向上；市场状态risk-on"
+     "reason": "分数68.5（第83名）；看涨信号：Golden cross；RSI 65.2；周线向上；市场状态risk-on"
     },
     {
-     "label": "MA",
-     "entry_price": 672.1900024414062,
-     "entry_ts": "2026-12-02",
-     "score": 75.3,
+     "label": "TSLA",
+     "entry_price": 424.760009765625,
+     "entry_ts": "2026-12-03",
+     "score": 68.4,
      "tier": "A",
-     "reason": "分数75.3（第15名）；看涨信号：MACD bullish cross；RSI 63.7；周线向上；市场状态risk-on"
+     "reason": "分数68.4（第85名）；看涨信号：Golden cross；RSI 62.7；周线向上；市场状态risk-on"
     }
    ],
    "shorts": [
     {
-     "label": "IP",
-     "entry_price": 31.299999237060547,
-     "entry_ts": "2026-12-02",
-     "score": 27.1,
+     "label": "DXCM",
+     "entry_price": 71.54000091552734,
+     "entry_ts": "2026-12-03",
+     "score": 32.3,
      "tier": "B",
-     "reason": "分数27.1（第416名）；看跌信号：MACD bearish cross；RSI 44.0；周线向下；市场状态risk-on；Tier-B（未过：regime）"
-    },
-    {
-     "label": "ROST",
-     "entry_price": 207.6199951171875,
-     "entry_ts": "2026-12-02",
-     "score": 20.3,
-     "tier": "B",
-     "reason": "分数20.3（第441名）；看跌信号：Breakdown；RSI 36.2；周线向下；市场状态risk-on；Tier-B（未过：regime）"
+     "reason": "分数32.3（第384名）；看跌信号：MACD bearish cross、Breakdown；RSI 33.2；周线向下；市场状态risk-on；Tier-B（未过：regime）"
     },
     {
      "label": "LVS",
-     "entry_price": 36.380001068115234,
-     "entry_ts": "2026-12-02",
-     "score": 20.5,
+     "entry_price": 35.59000015258789,
+     "entry_ts": "2026-12-03",
+     "score": 20.2,
      "tier": "B",
-     "reason": "分数20.5（第440名）；看跌信号：Breakdown；RSI 37.3；周线向下；市场状态risk-on；Tier-B（未过：regime）"
+     "reason": "分数20.2（第441名）；看跌信号：Breakdown；RSI 34.6；周线向下；市场状态risk-on；Tier-B（未过：regime）"
+    },
+    {
+     "label": "NVR",
+     "entry_price": 5646.669921875,
+     "entry_ts": "2026-12-03",
+     "score": 28.7,
+     "tier": "B",
+     "reason": "分数28.7（第406名）；看跌信号：MACD bearish cross；RSI 42.9；周线向下；市场状态risk-on；Tier-B（未过：regime）"
     }
    ]
   }
