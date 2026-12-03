@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-02 09:40",
+  "generated_at": "2026-12-02 20:41",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次；方向不明的预测只当情绪、不计分；窗口 0 天的事后复述不计分；数据/事件型账号分口径、不参与观点排名",
   "summary": {
     "claims": 48,
     "hits": 15,
-    "misses": 26,
-    "pending": 7
+    "misses": 28,
+    "pending": 5
   },
   "summary_view": {
     "claims": 42,
     "hits": 14,
-    "misses": 23,
-    "pending": 5
+    "misses": 24,
+    "pending": 4
   },
   "summary_data": {
     "claims": 6,
     "hits": 1,
-    "misses": 3,
-    "pending": 2
+    "misses": 4,
+    "pending": 1
   },
   "sentiment_only": 1,
   "excluded": 1,
@@ -33,11 +33,11 @@
     },
     "Alex Thorn（Galaxy，@intangiblecoins）": {
       "hits": 0,
-      "misses": 1,
-      "pending": 2,
-      "resolved": 1,
+      "misses": 2,
+      "pending": 1,
+      "resolved": 2,
       "accuracy_pct": 0,
-      "display": "0%（0/1）"
+      "display": "0%（0/2）"
     },
     "Ted Pillows（@TedPillows）": {
       "hits": 6,
@@ -49,11 +49,11 @@
     },
     "Glassnode（@glassnode）": {
       "hits": 0,
-      "misses": 2,
-      "pending": 2,
-      "resolved": 2,
+      "misses": 3,
+      "pending": 1,
+      "resolved": 3,
       "accuracy_pct": 0,
-      "display": "0%（0/2）"
+      "display": "0%（0/3）"
     },
     "Ali Martinez（Ali Charts）": {
       "hits": 1,
@@ -163,8 +163,8 @@
       "channel": "Alex Thorn（Galaxy，@intangiblecoins）",
       "target_price": "BTC $58,525（日收跌破则向更低底部）",
       "target_date": "2026-12-02",
-      "outcome": "pending",
-      "checked_at": "2026-11-25 20:50",
+      "outcome": "missed",
+      "checked_at": "2026-12-02 20:35",
       "scored": true,
       "exclude_reason": ""
     },
@@ -172,8 +172,8 @@
       "channel": "Glassnode（@glassnode）",
       "target_price": "BTC $58,500（日收跌破则下探$53,200）",
       "target_date": "2026-12-02",
-      "outcome": "pending",
-      "checked_at": "2026-11-25 20:50",
+      "outcome": "missed",
+      "checked_at": "2026-12-02 20:35",
       "scored": true,
       "exclude_reason": ""
     },
