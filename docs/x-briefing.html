@@ -107,7 +107,7 @@ details.bg-merge{margin:0 0 14px}
 .verdict{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;background:#fff;padding:12px 16px;margin:14px 0;font-size:17px;line-height:1.65}
 .verdict .badge{font-size:13px}
 .verdict .v-row{display:flex;gap:8px;margin:2px 0}
-.verdict .v-label{flex:0 0 68px;font-weight:700;color:var(--muted);white-space:nowrap}
+.verdict .v-label{flex:0 0 80px;font-weight:700;color:var(--muted);white-space:nowrap}
 .verdict .v-disclaimer{font-size:14px;color:var(--muted);margin-top:6px}
 /* 历史简报：一行一期，点开看全文 */
 .hist-row{border-bottom:1px solid var(--line-soft);padding:10px 0}
@@ -123,20 +123,38 @@ details.bg-merge{margin:0 0 14px}
   .card-foot{flex-direction:column;gap:6px}
   .card-acc{white-space:normal}
 }
+.price-strip{display:flex;flex-wrap:wrap;gap:8px 22px;margin:8px 0 2px;font-size:15px}
+.price-strip b{font-weight:700}
+.ev-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
+@media(max-width:720px){.ev-grid{grid-template-columns:1fr}}
+.ev-card{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--paper)}
+.ev-card h4{margin:0 0 4px;font-size:15px}
+.ev-card p{margin:4px 0;font-size:14.5px}
+.ev-card .sig{font-weight:600}
+.ev-card .lim{color:var(--muted)}
+.scenario-table{width:100%;border-collapse:collapse;font-size:14.5px}
+.scenario-table th,.scenario-table td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.tag{display:inline-block;font-size:12.5px;border:1px solid var(--line);border-radius:20px;padding:1px 8px;margin:0 4px 2px 0;color:var(--muted);white-space:nowrap}
+.chg-group{margin:6px 0}
+.chg-group h4{margin:6px 0 2px;font-size:15px}
+.method-table{width:100%;border-collapse:collapse;font-size:14.5px}
+.method-table th,.method-table td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+@media(max-width:720px){.scenario-table,.method-table,.obj-table,.pm-table,.price-table{display:block;overflow-x:auto}}
 </style>
 </head>
 <body>
 <h1>X BTC/ETH观点简报 · 网页版</h1>
-<nav class="topnav"><a href="#latest">本期结论</a> · <a href="#prices">价格与关键位</a> · <a href="#objective">市场数据</a> · <a href="#accview">账号观点</a> · <a href="#pm">预测市场</a> · <a href="#ledger">预测台账</a> · <a href="#history">历史与来源</a></nav>
+<nav class="topnav"><a href="#latest">今日速读</a> · <a href="#prices">价格与情景</a> · <a href="#evidence">市场证据</a> · <a href="#accview">账号观点与新闻</a> · <a href="#pm">预测市场</a> · <a href="#ledger">预测台账</a> · <a href="#history">历史、来源与方法</a></nav>
 <details class="acc-details" id="about"><summary>说明（点击展开）</summary>
 <p class="note">只读网页版：聊天推送仍由 Muse 定时任务在每天多伦多时间 9:30 和 20:30 运行，本页只展示简报内容，不交易、不下单。<br>
 数据来源：<code>results/x_briefing_history.jsonl</code>（Muse 每次推送后上传）。本页打开时从仓库实时读取，刷新页面即更新。<br>
-首屏只放本期判断卡、价格对照表和价位梯子；还没核实的消息、市场摘要与审计日志默认折叠，点开再看；账号改为卡片（徽章＋一句话＋价位＋窗口），默认只显示短预览，点「展开全文」看完整观点，可用筛选只看新增、补录或背景，本期无新帖的背景账号合并成一行；预测市场改为小表（前值 → 现值，带百分点变化）；预测台账默认折叠，首屏只留一行摘要。<br>
-以下均为 X 帖子观点整理（公开搜索和新闻引用的 X 帖子，X 账号不直连，不声称为 X 官方趋势榜），仅供资讯参考，不构成买卖建议。来源分「原帖」与「新闻转引」：目前几乎全部为新闻转引，原帖链接缺失是本简报可信度的最大短板，转引内容已降权处理。<br>
+结构：先给判断（今日速读），再展示证据与条件（价格与情景、市场证据、账号观点与新闻、预测市场与预测台账），最后集中放口径与方法（历史、来源与方法）。判断是“有条件、有边界的结论”，不是确定预测；每段判断都附失效条件。<br>
+以下均为 X 帖子观点整理（公开搜索和新闻引用的 X 帖子，X 账号不直连，不声称为 X 官方趋势榜），仅供资讯参考，不构成买卖建议。来源分三档：“原帖直链”（直接抓到 X 帖子）、“媒体转引”（新闻引用 X 帖子）、“二次转引”（转引自另一家媒体的转引），并在每张卡片上标注；目前几乎全部为新闻转引，原帖链接缺失是本简报可信度的最大短板，转引内容已降权处理。<br>
 账号分七类：观点型（计入多空统计与预测台账）、事件型（交易所/做市商/公司公告，只当事件源）、数据型（链上与数据商，不当价位来源）、媒体型、宏观/技术背景、情绪型（只当散户情绪温度计）、背景（已降权）。多空统计只统计观点型账号。<br>
 历史预测命中只写可核实到日期和价位的记录，无法核实的写“暂无”。预测台账（见下方）按账号、发帖日、标的、方向、目标价、发帖时价格、目标距离%、窗口天数、规则、结果逐笔记录；命中率须结合目标距离%与窗口天数一起看，样本 n&lt;5 不排名。<br>
-“点评”为 Muse 对每条观点的专业判断（不超过 3 句），只评逻辑、证据和价位合理性，不构成买卖建议；无观点的行显示“—”。每条点评标注证据类型（链上数据 / 技术形态 / 纯叙事），点评里的判断应是可证伪的。</p>
-</details>
+“点评”为 Muse 对每条观点的专业判断（不超过 3 句），只评逻辑、证据和价位合理性，不构成买卖建议；无观点的行显示“—”。每条点评标注证据类型（链上数据 / 技术形态 / 纯叙事），点评里的判断应是可证伪的。<br>
+价格一律取整到美元（如 $59,244）；“现价”一律写作“页面生成时快照价”，并标明交易所（Binance US）、交易对与采样时间；时区写“多伦多时间（ET）”或“UTC”并解释（12 月为 EST，UTC-5）。</p>
+</details></details>
 <p id="status" class="note">正在读取仓库数据……</p>
 <p id="freshness" class="meta"></p>
 <p id="prevlink" class="meta"></p>
@@ -150,6 +168,24 @@ details.bg-merge{margin:0 0 14px}
 <h2>历史简报（最近 12 期）</h2>
 <div id="history"></div>
 
+<section id="methods"><h2>历史、来源与方法</h2>
+<h3>口径</h3>
+<table class="method-table"><thead><tr><th>项目</th><th>口径</th></tr></thead><tbody>
+<tr><td>价格</td><td>Binance US，BTC/USDT 与 ETH/USDT；UTC 日线收盘（00:00–24:00 UTC）；“页面生成时快照价”是页面生成时刻的快照，不是实时保证价；价格取整到美元。</td></tr>
+<tr><td>时区</td><td>多伦多时间（ET）为当地墙钟时间（12 月为 EST，UTC-5）；UTC 日线与多伦多时间是不同窗口，跨日比较须先对齐。</td></tr>
+<tr><td>稳定币供应</td><td>DefiLlama。“较昨日”= 日序列快照相邻两日比较；“较上期”= 本页客观序列上期实时求和比较。两个窗口不同，不得直接相减或互相印证。</td></tr>
+<tr><td>ETF 资金流</td><td>Farside 最终分项为准。早期汇总（如 Lookonchain）可能未完全上报，与最终分项不一致时以 Farside 为准。七日合计 = 最近 7 个交易日之和（不是连续 7 个自然日）。连续流出天数按交易日计。</td></tr>
+<tr><td>预测市场</td><td>Polymarket 公开 Gamma API，每期现查。Yes 价即隐含概率（1¢ = 1%），是市场定价、不是客观概率；均为触及制市场，Binance 现货结算。12 月单月事件与 2026 全年市场是不同的市场，须分开看。</td></tr>
+<tr><td>预测台账</td><td>只计观点型账号；命中定义为原帖发布后 7 天窗口内触及目标价；基准为无漂移随机游走期望（发帖前 30 日波动率估算）；全部账号 n&lt;10，不得排名、不得用于调仓。</td></tr>
+<tr><td>来源链路</td><td>“原帖直链”为直接抓到 X 帖子；“媒体转引”为新闻引用 X 帖子；“二次转引”为转引自另一家媒体的转引（view 文首“转引自A，经B”）。转引内容已降权处理。</td></tr>
+</tbody></table>
+<h3>更新频率</h3>
+<p class="note">每天多伦多时间 9:30 和 20:30 各一期；本页打开时从仓库实时读取 <code>results/x_briefing_history.jsonl</code>，刷新页面即更新。</p>
+<h3>计算规则</h3>
+<p class="note">多空统计只统计观点型账号；本窗口新增观点帖 0 条时不代表账号整体立场或市场多空比例。准确率 = 命中 ÷（命中 + 未命中），待验证不计入分母。恐惧贪婪“极度恐惧”连串自 2026-11-13 起计（11-12 读数 28 不算极度恐惧）。</p>
+<h3>修订记录</h3>
+<p class="note">2026-12-02 改版：从“信息汇总”改为“先给判断，再展示证据与条件”（六段结构：今日速读、价格与情景、市场证据、账号观点与新闻、预测市场与预测台账、历史/来源/方法）；价格取整到美元；“现价”改称“页面生成时快照价”；预测市场按市场 era 区分（12月单月 / 2026全年）；来源链路分三档标注；预测台账附完整方法说明。改版前各期无结构化判断字段，显示“改版前无结构化判断”。</p>
+</section>
 <h2 id="accounts">追踪账号名单（观点型 8 个、事件型 3 个、数据型 6 个、媒体型 1 个、宏观/技术背景 2 个、情绪型 3 个、背景 1 个；@BtcpayServer 已删）</h2>
 <p class="note">多空统计与预测台账只计观点型账号。事件型与数据型不当价位来源；情绪型只当散户情绪温度计；PlanB 已降权为背景。</p>
 <div class="scroll"><table>
@@ -207,8 +243,7 @@ function markNums(s){
 }
 function fmtMoney(n){
   if(n == null || n === "" || isNaN(Number(n))) return "";
-  const v = Number(n);
-  return "$" + v.toLocaleString("en-US", {minimumFractionDigits: (v % 1 === 0 ? 0 : 2), maximumFractionDigits: 2});
+  return "$" + Math.round(Number(n)).toLocaleString("en-US");
 }
 const STANCE = {bullish:["看涨","bull"], bearish:["看空","bear"], neutral:["中性","neu"], range:["区间","neu"], mixed:["分歧","mix"]};
 function stanceBadge(s){ const m = STANCE[s||""]; return m ? '<span class="badge '+m[1]+'">'+m[0]+'</span>' : ""; }
@@ -283,11 +318,11 @@ function priceTable(btc, eth){
     return '<td><span class="num">约 ' + fmtMoney(p.snapshot) + '</span><span class="sub">' + esc(p.snapshot_label || "") + ' · 截至 ' + esc(p.snapshot_time || "") + '</span></td>';
   }
   const upd = (btc && btc.snapshot_time) || (eth && eth.snapshot_time) || "";
-  return '<section id="prices"><h3>价格与关键位</h3><table class="price-table"><colgroup><col style="width:22%"><col style="width:39%"><col style="width:39%"></colgroup><thead><tr><th>指标</th><th>BTC' + (btc && btc.pair ? ' <span class="pair">' + esc(btc.pair) + '</span>' : '') + '</th><th>ETH' + (eth && eth.pair ? ' <span class="pair">' + esc(eth.pair) + '</span>' : '') + '</th></tr></thead><tbody>'
+  return '<section id="prices"><h3>价格与情景</h3><table class="price-table"><colgroup><col style="width:22%"><col style="width:39%"><col style="width:39%"></colgroup><thead><tr><th>指标</th><th>BTC' + (btc && btc.pair ? ' <span class="pair">' + esc(btc.pair) + '</span>' : '') + '</th><th>ETH' + (eth && eth.pair ? ' <span class="pair">' + esc(eth.pair) + '</span>' : '') + '</th></tr></thead><tbody>'
     + '<tr><td>UTC 日线收盘</td>' + cell(btc, "close") + cell(eth, "close") + '</tr>'
-    + '<tr><td>盘中快照</td>' + cell(btc, "snap") + cell(eth, "snap") + '</tr>'
+    + '<tr><td>页面生成时快照价</td>' + cell(btc, "snap") + cell(eth, "snap") + '</tr>'
     + '<tr><td>数据更新时间</td><td colspan="2">' + esc(upd) + (upd.indexOf("多伦多") >= 0 ? "" : "（多伦多时间）") + '</td></tr>'
-    + '</tbody></table></section>';
+    + '</tbody></table><p class="note">价格：Binance US，BTC/USDT 与 ETH/USDT；页面生成时快照价不是实时保证价；价格取整到美元（四舍五入）。时间：多伦多时间（ET）为当地墙钟时间（12 月为 EST，UTC-5）；UTC 日线指 00:00–24:00 UTC。</p></section>';
 }
 /* 价位梯子：档位从当期数据取（PM 最近档 + watch/market 里的关键价位），范围跟现价自动调；太远的档进图外说明 */
 function ladderLevels(last){
@@ -300,8 +335,9 @@ function ladderLevels(last){
     if(Math.abs(p - snap) < 150) return; /* 离现价太近会与现价字重叠 */
     cands.push({p:p, label:label, prio:prio});
   }
-  /* PM BTC 11月：离现价最近的上/下档 */
-  const pmBtc = (last.table_rows || []).find(r=>r.channel === "Polymarket BTC 11月");
+  /* PM BTC 12月（单月市场）：离现价最近的上/下档；旧期 11月行作回退 */
+  const pmBtc = (last.table_rows || []).find(r=>r.channel === "Polymarket BTC 12月")
+    || (last.table_rows || []).find(r=>r.channel === "Polymarket BTC 11月");
   if(pmBtc){
     const parsed = parsePm(pmBtc.view || "");
     let up = null, down = null;
@@ -371,7 +407,7 @@ function ladderLevels(last){
     return m.p < snap ? "support" : "resist";
   }
   let levels = merged.map(m=>({p:m.p, label:m.label, who:m.who, kind:kindOf(m), lo:m.lo, hi:m.hi}));
-  levels.push({p:snap, label:"现价 " + fmtMoney(snap), who:"最新快照" + (last.prices.btc.snapshot_time ? "（" + last.prices.btc.snapshot_time + "）" : ""), cur:true, kind:"cur", lo:snap, hi:snap});
+  levels.push({p:snap, label:"页面生成时快照价 " + fmtMoney(snap), who:"最新快照" + (last.prices.btc.snapshot_time ? "（" + last.prices.btc.snapshot_time + "）" : ""), cur:true, kind:"cur", lo:snap, hi:snap});
   levels.sort((a,b)=>a.p - b.p);
   function minGap(ls){
     let g = Infinity;
@@ -425,7 +461,7 @@ function priceLadderSvg(snapshot, snapTime, last){
   });
   const aria = "价位梯子：" + levels.map(l=>l.label).join("、");
   let svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" style="max-width:900px" role="img" aria-label="' + esc(aria) + '">' + g + '</svg>';
-  svg += '<p class="note">图例：实线＝现价；蓝色＝支撑；橙色＝阻力；虚线＝条件位（条件情景，非预测）；色块＝区间带。来源：本期预测市场档位与 watch / 市场摘要里的关键位；更新 ' + esc(last.run_toronto || "") + '（多伦多）。</p>';
+  svg += '<p class="note">图例：实线＝页面生成时快照价；蓝色＝支撑；橙色＝阻力；虚线＝条件位（条件情景，非预测）；色块＝区间带。来源：本期预测市场档位与 watch / 市场摘要里的关键位；更新 ' + esc(last.run_toronto || "") + '（多伦多）。</p>';
   if(lv.outside && lv.outside.length) svg += '<p class="note">图外关键位：' + lv.outside.map(o=>esc(o)).join("；") + '。</p>';
   return svg;
 }
@@ -441,7 +477,7 @@ function watchFocus(watch){
     while((m = re.exec(seg))) out.push(Number(m[1].replace(/,/g, "")));
     return out;
   }
-  return {hold: clause("守住"), reclaim: clause("收复")};
+  return {hold: clause("守住"), reclaim: clause("收复").concat(clause("站上"))};
 }
 function focusLine(last){
   const parts = [];
@@ -460,45 +496,61 @@ function focusLine(last){
   }
   return parts.join("；");
 }
-/* 首屏本期判断卡：判断（多空比 + 分歧焦点双面）/ 关注（watch 守住与收复位）/ 免责声明，全部从本期数据取 */
-function verdictHtml(last){
+/* 改版前无结构化判断的期（第 59 期及以前）：由本期数据整理的参考判断，仅改版首期使用；按 run_toronto 键取（JSONL 无 seq 字段） */
+const DERIVED_JUDGMENTS = {
+  "2026-12-02 09:30": {
+    market_state: "偏弱震荡",
+    confidence: "中低",
+    confidence_basis: "本窗口无新增观点型帖子；ETF、链上与预测市场信号方向不一致。",
+    watch_up: "BTC 日收复 $60,750，进一步站上 $62,500。",
+    watch_down: "BTC 日收跌破 $59,244；若周收低于 $54,000，风险进一步上升。",
+    scenarios: [
+      {cond: "BTC 日收跌破 $59,244", meaning: "短线弱势延续，可能测试 $58,525–$59,267 区间下沿", invalid: "若当日收盘重新站回 $59,244 以上", src: "Glassnode 链上需求位（2026-12-02）；Alex Thorn（Galaxy）观点位（2026-12-02）", valid: "至 2026-12-02 日收"},
+      {cond: "BTC 日收复 $60,750", meaning: "短线企稳，可能回补至 $62,500 附近", invalid: "若收复后次日再度跌破 $60,750", src: "2026-12-02 盘中高点", valid: "至 2026-12-03 日收"},
+      {cond: "BTC 周收低于 $54,000", meaning: "中线结构转弱，Glassnode 模型周收警戒被击穿", invalid: "若周收重新站上 $54,000", src: "Glassnode 周收模型（2026-12-01）", valid: "至 2026-12-07 周收"},
+      {cond: "ETH 日收站上 $1,800", meaning: "ETH 相对走强，可能测试 $1,900", invalid: "若站上后次日跌破 $1,800", src: "Polymarket 12 月单月市场 $1,800 档（2026-12-02）", valid: "至 2026-12-03 日收"},
+      {cond: "ETH 日收跌破 $1,654", meaning: "ETH 短线转弱，可能测试 $1,600 附近", invalid: "若当日收盘重新站回 $1,654 以上", src: "2026-12-02 盘中低点", valid: "至 2026-12-03 日收"}
+    ]
+  }
+};
+
+/* 今日速读：本期判断 + 置信度 + 关键价格 + 主要因素 + 关键失效条件（全部从本期数据取） */
+function judgmentHtml(last){
+  const j = last.judgment || DERIVED_JUDGMENTS[last.run_toronto];
+  const derived = !last.judgment && !!j;
+  const btc = last.prices && last.prices.btc;
+  const eth = last.prices && last.prices.eth;
   const rows = last.table_rows || [];
-  let bull = 0, bear = 0;
-  rows.forEach(r=>{
-    if(r.role !== "观点型") return;
-    if(r.stance === "bullish") bull++;
-    else if(r.stance === "bearish") bear++;
-  });
-  const diff = bull - bear;
-  let cls = "mix", word = "分歧";
-  if(diff >= 2){ cls = "bull"; word = "偏多"; }
-  else if(diff <= -2){ cls = "bear"; word = "偏空"; }
-  let reason = "";
-  const lede = last.lede || "";
-  const idx = lede.indexOf("本期分歧焦点：");
-  if(idx >= 0){
-    /* 分歧焦点双面都留（Glassnode 与 Ted 各一分句），PM 档位那句归 PM 表 */
-    const clauses = lede.slice(idx + "本期分歧焦点：".length).split("；").filter(c=>c.indexOf("Polymarket") < 0);
-    reason = clauses.slice(0, 2).join("；");
-  } else if(last.market){
-    reason = last.market.split("。")[0];
+  const viewRows = rows.filter(r=>r.category !== "预测市场");
+  const newView = viewRows.filter(r=>r.role === "观点型" && r.status === "新增").length;
+  const bull = viewRows.filter(r=>r.role === "观点型" && r.stance === "bullish").length;
+  const bear = viewRows.filter(r=>r.role === "观点型" && r.stance === "bearish").length;
+  let h = '<section><h3>今日速读</h3>';
+  if(!j){
+    h += '<p class="note">改版前无结构化判断。本期以下内容仍按旧结构展示：价格与情景、市场证据、账号观点与新闻、预测市场与预测台账。</p>';
+  } else {
+    const cls = (j.market_state.indexOf("偏弱") >= 0 || j.market_state.indexOf("走弱") >= 0) ? "bear" : (j.market_state.indexOf("反弹") >= 0 || j.market_state.indexOf("修复") >= 0) ? "bull" : "neu";
+    h += '<div class="verdict"><div class="v-row"><span class="v-label">本期判断</span><span class="badge ' + cls + '">' + esc(j.market_state) + '</span>'
+      + ' <span class="v-label">置信度</span><b>' + esc(j.confidence) + '</b></div>'
+      + '<div class="v-row"><span class="v-label">依据</span><span>' + esc(j.confidence_basis) + '</span></div>'
+      + '<div class="v-row"><span class="v-label">转强观察</span><span>' + esc(j.watch_up) + '</span></div>'
+      + '<div class="v-row"><span class="v-label">转弱观察</span><span>' + esc(j.watch_down) + '</span></div>'
+      + (derived ? '<div class="v-row"><span class="v-label">标注</span><span>参考判断（改版前无结构化字段，由本期数据整理）。</span></div>' : '')
+      + '</div>';
   }
-  if(reason.length > 110){
-    let cut = reason.slice(0, 110);
-    const m = /\$[\d,]*\.?\d*$/.exec(cut); /* 别把 $53,200 截成 $53,2 */
-    if(m){
-      const rest = reason.slice(110).match(/^[\d,.]+/);
-      if(rest) cut += rest[0];
-    }
-    reason = cut + "……";
-  }
-  const focus = focusLine(last);
-  return '<div class="verdict">'
-    + '<div class="v-row"><span class="v-label">本期判断</span><span><span class="badge ' + cls + '">' + word + '</span> 观点型 ' + bull + ' 多 ' + bear + ' 空' + (reason ? '——' + markNums(reason) : '') + '</span></div>'
-    + (focus ? '<div class="v-row"><span class="v-label">关注</span><span>' + markNums(focus) + '</span></div>' : '')
-    + '<div class="v-disclaimer">以上为 X 帖子观点与公开数据汇总，仅供资讯参考，不构成交易建议。</div></div>';
+  h += '<div class="price-strip">'
+    + '<span>BTC 页面生成时快照价 <b>' + (btc && btc.snapshot != null ? fmtMoney(btc.snapshot) : "—") + '</b>（' + esc((btc && btc.snapshot_time) || "") + '，Binance US）</span>'
+    + '<span>BTC ' + esc((btc && btc.close_label) || "日收") + ' <b>' + (btc && btc.close != null ? fmtMoney(btc.close) : "—") + '</b></span>'
+    + '<span>ETH 页面生成时快照价 <b>' + (eth && eth.snapshot != null ? fmtMoney(eth.snapshot) : "—") + '</b></span>'
+    + '<span>ETH ' + esc((eth && eth.close_label) || "日收") + ' <b>' + (eth && eth.close != null ? fmtMoney(eth.close) : "—") + '</b></span>'
+    + '</div>';
+  h += '<div class="v-row"><span class="v-label">新增观点帖</span><span>' + newView + ' 条；不代表账号整体立场或市场多空比例。本窗口观点型多空：' + bull + ' 多 / ' + bear + ' 空。</span></div>';
+  if(last.lede) h += '<p>' + markNums(last.lede) + '</p>';
+  h += '<div class="v-disclaimer">以上为 X 帖子观点与公开数据汇总，仅供资讯参考，不构成交易建议。</div></section>';
+  return h;
 }
-/* 比上一期变了什么：只写变化量——去掉重复收盘价/写稿时快照的句子分句，正文数字不加粗 */
+
+/* 比上一期变了什么：先去重（去掉重复收盘价/写稿时快照的句子分句），再按事实类 / 数字类 / 观点类分组 */
 function dedupeChanges(items){
   if(!items) return [];
   const out = [];
@@ -509,17 +561,58 @@ function dedupeChanges(items){
   });
   return out;
 }
-function trioBlock(title, items){
-  const list = dedupeChanges(items);
-  if(!list.length) return "";
-  return '<section><h3>' + title + '</h3><ul class="trio-list">' + list.map(it=>"<li>" + esc(it) + "</li>").join("") + '</ul></section>';
+function changeGroup(title, items){
+  if(!items || !items.length) return "";
+  return '<div class="chg-group"><h4>' + title + '</h4><ul class="trio-list">' + items.map(it=>"<li>" + markNums(it) + "</li>").join("") + '</ul></div>';
 }
-/* 预测市场显示名：12月行（2026全年市场）直接显示为 2026全年，数据库频道名不动 */
-const PM_NAME = {"Polymarket BTC 12月":"Polymarket BTC 2026全年", "Polymarket ETH 12月":"Polymarket ETH 2026全年"};
-function pmDisplayName(ch){ return PM_NAME[ch] || ch; }
+function changesGroupsHtml(changes){
+  const list = dedupeChanges(changes);
+  if(!list.length) return "";
+  const groups = {fact: [], num: [], view: []};
+  list.forEach(c=>{
+    if(/流出|流入|结算|到期|发布|上线|转出|转入|听证|非农|议息/.test(c)) groups.fact.push(c);
+    else if(/%|\$\d|跌[\d.]+|涨[\d.]+/.test(c)) groups.num.push(c);
+    else if(/观点|看多|看空|看涨|看跌|认为|预计|警告|提示|发帖|帖子|唱多|唱空/.test(c)) groups.view.push(c);
+    else groups.num.push(c);
+  });
+  const parts = [changeGroup("事实类", groups.fact), changeGroup("数字类", groups.num), changeGroup("观点类", groups.view)].filter(Boolean);
+  if(!parts.length) return "";
+  return '<section><h3>比上一期变了什么</h3>' + parts.join("") + '</section>';
+}
+
+/* 情景表：触发条件 / 可能含义 / 失效条件 / 来源与有效期 */
+function scenarioRows(last){
+  const j = last.judgment || DERIVED_JUDGMENTS[last.run_toronto];
+  return j && j.scenarios ? j.scenarios : [];
+}
+function scenarioTableHtml(last){
+  const rows = scenarioRows(last);
+  if(!rows.length) return "";
+  return '<section><h3>情景表</h3><table class="scenario-table"><thead><tr><th>若……（触发条件）</th><th>则需要关注……（可能含义）</th><th>失效条件</th><th>来源与有效期</th></tr></thead><tbody>'
+    + rows.map(r=>"<tr><td>" + esc(r.cond) + "</td><td>" + esc(r.meaning) + "</td><td>" + esc(r.invalid) + "</td><td>" + esc(r.src) + "；" + esc(r.valid) + "</td></tr>").join("")
+    + '</tbody></table><p class="note">情景表不是预测：触发条件未出现时不成立；出现后也只是“需要关注”，不是必然发生。</p></section>';
+}
+
+/* 预测市场显示名：按市场 era 区分——12 月单月事件显示“12月单月”，2026 全年市场显示“2026全年”；数据库频道名不动 */
+function pmEra(ch){
+  if(ch.indexOf("12月") >= 0) return "12月单月";
+  if(ch.indexOf("11月") >= 0) return "11月单月";
+  if(ch.indexOf("2026全年") >= 0 || ch.indexOf("全年") >= 0) return "2026全年";
+  return "";
+}
+function pmDisplayName(ch){
+  const era = pmEra(ch);
+  if(!era) return ch;
+  if(era === "12月单月") return ch.replace(" 12月", "（12月单月）");
+  if(era === "11月单月") return ch.replace(" 11月", "（11月单月）");
+  return ch + "（" + era + "）";
+}
 function pmSettle(ch){
-  if(ch.indexOf("12月") >= 0) return "2026全年市场 · Binance现货结算，2027年1月1日到期";
-  return "11月价格市场 · Binance现货结算，12月1日到期";
+  const era = pmEra(ch);
+  if(era === "12月单月") return "12月单月市场 · Binance现货结算，2026年12月31日到期（Gamma 返回到期时间 2027年1月1日 05:00 UTC）";
+  if(era === "11月单月") return "11月单月市场 · Binance现货结算，已于 2026年12月1日 05:00 UTC 到期";
+  if(era === "2026全年") return "2026全年市场 · Binance现货结算，2027年1月1日到期";
+  return "Binance现货结算";
 }
 /* 解析 PM 行 view 文本里的档位：新格式 ↑/↓ + 百分比（可带「上期」）与旧格式 dip/reach + Yes 价或已结算都认 */
 function parsePm(view){
@@ -574,7 +667,7 @@ function pmMiniTable(pmRows, prevPmRows){
   });
   let h = '<section id="pm"><h3>预测市场报价</h3>';
   h += '<table class="pm-table"><colgroup><col style="width:38%"><col style="width:22%"><col style="width:40%"></colgroup><thead><tr><th>市场</th><th>档位</th><th>概率（前值 → 现值）</th></tr></thead><tbody>' + body + '</tbody></table>';
-  h += "<p class=\"note\">Yes价即隐含概率（1¢=1%），不是现货价格；箭头与百分点表示概率较上一期的变化（百分点，不是价格涨跌）；每市场只显示未结算档位里概率最高的一档下行与一档上行。12月单月事件尚未开出前，12月行用2026全年市场代替。" + (settledNotes.length ? "已结算：" + esc(settledNotes.join("；")) + "。" : "") + "</p></section>";
+  h += "<p class=\"note\">Yes价即隐含概率（1¢=1%），是市场定价、不是客观概率，也不是现货价格；箭头与百分点表示概率较上一期的变化（百分点，不是价格涨跌）；每市场只显示未结算档位里概率最高的一档下行与一档上行。12月单月事件已于 2026年12月1日 05:07 UTC 开出，12月行即单月市场；2026全年市场是另一个市场，不得混用（见方法区）。" + (settledNotes.length ? "已结算：" + esc(settledNotes.join("；")) + "。" : "") + "</p></section>";
   return h;
 }
 const OUTCOME = {hit:"命中", missed:"未命中", pending:"待验证"};
@@ -592,6 +685,29 @@ function accCell(r, acc){
   }
   return "待验证（" + a.pending + "）";
 }
+/* 来源链路三档：view 文首“（转引自A，经B）”为二次转引；“（转引自A）”为媒体转引；其余按 source_type */
+function srcTierLine(r){
+  const v = r.view || "";
+  let tier = "", chain = "";
+  const m2 = v.match(/^（转引自([^）]*?)，经([^）]+?)）/);
+  const m1 = v.match(/^（转引自([^）]+?)）/);
+  if(m2){ tier = "二次转引"; chain = "转引自 " + m2[1] + "，经 " + m2[2]; }
+  else if(m1){ tier = "媒体转引"; chain = "转引自 " + m1[1]; }
+  else if(r.source_type === "原帖") tier = "原帖直链";
+  else if(r.source_type === "API") tier = "API 直取";
+  else if(r.source_type === "新闻转引") tier = "媒体转引";
+  else tier = "来源未注明";
+  let h = '<div class="note">来源档：' + tier;
+  if(chain) h += '（' + esc(chain) + '）';
+  if(tier === "媒体转引" || tier === "二次转引") h += '；转引内容已降权';
+  h += '。</div>';
+  return h;
+}
+function verifyLine(r){
+  if(r.time_unverified) return '<div class="note">核实状态：发布时间未核实。</div>';
+  if(r.orig_date) return '<div class="note">核实状态：原帖日期 ' + esc(r.orig_date) + '。</div>';
+  return "";
+}
 /* 账号卡片：徽章＋一句话＋价位＋窗口 */
 function accCard(r, runDate, acc){
   const st = rowStatus(r);
@@ -599,7 +715,7 @@ function accCard(r, runDate, acc){
   return '<article class="acc-card acc-row" data-status="' + st + '">'
     + '<div class="card-badges">' + roleBadge(r) + srcBadge(r) + (isViewRole(r) || (r.role || "") === "情绪型" ? stanceBadge(r.stance) : "") + statusBadge(r) + '</div>'
     + '<div class="card-head"><span class="card-name">' + esc(r.channel) + '</span><span class="card-cat">' + esc(r.category) + ' · ' + esc(r.focus) + '</span></div>'
-    + '<div class="card-view">' + viewHtml(r) + srcNote(r, runDate) + '</div>'
+    + '<div class="card-view">' + viewHtml(r) + srcNote(r, runDate) + '</div>' + srcTierLine(r) + verifyLine(r)
     + '<div class="card-foot"><span>' + markNums(r.comment || "—") + evTag + '</span><span class="card-acc">历史预测命中：' + accCell(r, acc) + '</span></div>'
     + '</article>';
 }
@@ -660,6 +776,51 @@ function pcRead(v){
   return "多空均衡";
 }
 const OBJ_SOURCE_NOTE = "衍生品数据：Deribit + OKX + Hyperliquid 公开 API（Bybit 因 CloudFront 地域屏蔽暂不接入、Binance 期货地域限制、Coinglass 付费）；期权看跌/看涨比为 Deribit 单一交易所数据；稳定币供应来自 DefiLlama 公开 API；ETF 流量为 Farside 口径新闻引用；清算数据暂无免费直连源，仍用新闻引用并标注。";
+/* 市场证据：四组卡片，每组一句“当前信号”+ 一句“指标局限”（信号从本期 series 行与 objective 文本取） */
+function evidenceSection(last, seriesRows){
+  const o = last.objective || {};
+  const rows = (seriesRows && seriesRows.length) ? seriesRows : null;
+  const cur = (rows && rows[rows.length-1] && rows[rows.length-1].run_toronto === last.run_toronto) ? rows[rows.length-1] : null;
+  const prev = (cur && rows.length > 1) ? rows[rows.length-2] : null;
+  function card(title, signal, limit){
+    return '<div class="ev-card"><h4>' + title + '</h4><p class="sig">当前信号：' + signal + '</p><p class="lim">指标局限：' + limit + '</p></div>';
+  }
+  let spot;
+  if(cur && (cur.etf_btc_daily_usd != null || cur.stablecoin_total_usd != null)){
+    const parts = [];
+    if(cur.etf_btc_daily_usd != null) parts.push("BTC ETF 单日净流 " + fmtYi(cur.etf_btc_daily_usd) + (prev && prev.etf_btc_daily_usd != null ? "（较上期 " + fmtYiDelta(cur.etf_btc_daily_usd, prev.etf_btc_daily_usd) + "）" : ""));
+    if(cur.etf_btc_7d_usd != null) parts.push("7 日合计 " + fmtYi(cur.etf_btc_7d_usd));
+    if(cur.ibit_streak_days != null) parts.push("连续流出第 " + cur.ibit_streak_days + " 个交易日");
+    if(cur.stablecoin_total_usd != null) parts.push("稳定币总供应 " + fmtYi(cur.stablecoin_total_usd) + (prev && prev.stablecoin_total_usd != null ? "（较上期 " + fmtYiDelta(cur.stablecoin_total_usd, prev.stablecoin_total_usd) + "）" : "") + (cur.stablecoin_dod_usd != null ? "；日环比 " + fmtYi(cur.stablecoin_dod_usd) : ""));
+    spot = parts.join("；") + "。";
+  } else if(o.etf || o.stablecoins){
+    spot = [o.etf, o.stablecoins].filter(Boolean).join(" ");
+  } else spot = "本期未提供现货资金流数据。";
+  let der;
+  if(cur && (cur.btc_funding_8h_pct_deribit != null || cur.btc_put_call_oi_deribit != null)){
+    const parts = [];
+    if(cur.btc_funding_8h_pct_deribit != null) parts.push("BTC 永续资金费率（Deribit，8h）" + fmtPct(cur.btc_funding_8h_pct_deribit) + "（" + fundingRead(cur.btc_funding_8h_pct_deribit) + "）");
+    if(cur.btc_perp_oi_usd_deribit != null) parts.push("BTC 未平仓（Deribit）" + fmtYi(cur.btc_perp_oi_usd_deribit) + (prev && prev.btc_perp_oi_usd_deribit != null ? "（较上期 " + fmtYiDelta(cur.btc_perp_oi_usd_deribit, prev.btc_perp_oi_usd_deribit) + "）" : ""));
+    if(cur.btc_put_call_oi_deribit != null) parts.push("BTC 期权看跌/看涨比 " + fmtRatio(cur.btc_put_call_oi_deribit) + "（" + pcRead(cur.btc_put_call_oi_deribit) + "）");
+    der = parts.join("；") + "。";
+  } else if(o.derivatives){
+    der = o.derivatives;
+  } else der = "本期未提供衍生品数据。";
+  const chain = o.divergence ? markNums(o.divergence) : "本期未提供链上摘要；链上观点见账号卡片。";
+  let macro;
+  if(o.macro){
+    const segs = o.macro.split("；").filter(Boolean);
+    macro = segs.slice(0, 2).join("；") + (segs.length > 2 ? "……" : "");
+  } else if(cur && cur.macro_next){
+    macro = markNums(cur.macro_next);
+  } else macro = "本期未提供宏观日历。";
+  return '<section id="evidence"><h3>市场证据</h3><div class="ev-grid">'
+    + card('现货资金流（ETF / 稳定币）', spot, 'ETF 流量是事后分项上报，早期汇总会修正（与最终分项不一致时以 Farside 为准）；七日合计 = 最近 7 个交易日之和，不是连续 7 个自然日；稳定币“较昨日”（日序列快照相邻两日比较）与“较上期”（本页客观序列上期实时求和比较）是不同窗口，不得直接相减。')
+    + card('衍生品（资金费率 / 未平仓 / 期权）', der, '资金费率与未平仓是快照值，盘中变化快；期权看跌/看涨比只反映 Deribit 一个场所，不代表全市场；Hyperliquid 资金费率为 1h 口径，与 Deribit/OKX 的 8h 口径不同。')
+    + card('链上', chain, '链上指标多为估算（如已实现价格、成本分布），不同机构口径不同；单日变化不等于趋势；此处为观点与数据背离摘要，原始链上报告见账号卡片。')
+    + card('宏观日历', macro, '宏观事件预期（如 12 月加息概率）各源口径不一且互相矛盾，引用时须带源并列，不得只取一家；预期值不等于结果。')
+    + '</div><p class="note">以上四组是证据，不是结论；判断见“今日速读”，失效条件见“情景表”。明细与逐项读法见下方“客观数据”一节。</p></section>';
+}
 /* 客观数据：优先用 objective_series 结构化行做小表；series 缺失或与本期对不上时退回原折叠文字块 */
 function objSection(last, seriesRows){
   const o = last.objective;
@@ -753,23 +914,26 @@ function freshnessHtml(runToronto){
     document.getElementById("freshness").innerHTML = freshnessHtml(last.run_toronto);
     if(prev) document.getElementById("prevlink").innerHTML = '上一期：<a href="#history">' + esc(prev.run_toronto) + '</a>';
     let html = "<p class=\"meta\">推送时间（多伦多）：<span class=\"num\">" + esc(last.run_toronto) + "</span></p>";
-    /* 首屏本期判断卡：判断 + 关注 + 免责声明；完整导语与市场摘要合并进下方折叠区 */
-    html += verdictHtml(last);
-    /* 价格对照表（有结构化 prices 时用表，否则退回旧的两栏摘要） */
+    /* ① 今日速读：本期判断 + 置信度 + 关键价格 + 主要因素 + 关键失效条件 */
+    html += judgmentHtml(last);
+    /* ② 价格与情景：快照 / 日收盘 / 更新时间 / 支撑阻力 / 情景表 */
     if(last.prices && (last.prices.btc || last.prices.eth)){
       html += priceTable(last.prices.btc, last.prices.eth);
     }
-    /* 价位梯子：现价动态取最新快照 */
+    /* 价位梯子：页面生成时快照价动态取最新快照 */
     if(last.prices && last.prices.btc && last.prices.btc.snapshot != null){
       html += '<div class="ladder-wrap"><h3>价位梯子</h3>' + priceLadderSvg(last.prices.btc.snapshot, last.prices.btc.snapshot_time, last) + '</div>';
     }
+    html += scenarioTableHtml(last);
     /* 接下来等什么确认：单独置顶醒目 */
     if(last.watch && last.watch.length){
       html += '<section class="watch-box"><h3>接下来等什么确认</h3><ul class="trio-list">' + last.watch.map(it=>"<li>" + markNums(it) + "</li>").join("") + '</ul></section>';
     }
-    /* 比上一期变了什么 */
-    html += trioBlock("比上一期变了什么", last.changes);
-    /* 客观数据小表（series 失败时退回折叠文字块） */
+    /* 比上一期变了什么（分组） */
+    html += changesGroupsHtml(last.changes);
+    /* ③ 市场证据：四组卡片 */
+    html += evidenceSection(last, seriesRows);
+    /* 客观数据明细（原小表，series 失败时退回折叠文字块） */
     html += objSection(last, seriesRows);
     /* 哪些消息还没核实：折叠加计数 */
     if(last.unverified && last.unverified.length){
@@ -783,7 +947,7 @@ function freshnessHtml(runToronto){
     if(accRows.length){
       const cnt = {"新增":0, "补录":0, "背景":0};
       accRows.forEach(r=>{ const st = rowStatus(r); if(cnt[st] !== undefined) cnt[st]++; });
-      html += "<h3 id=\"accview\">账号观点</h3>";
+      html += "<h3 id=\"accview\">账号观点与新闻</h3>";
       html += '<p class="filter-row">'
         + '<button class="filter-btn active" onclick="setFilter(this,\'new\')">新增与补录</button>'
         + '<button class="filter-btn" onclick="setFilter(this,\'all\')">全部</button>'
@@ -799,19 +963,20 @@ function freshnessHtml(runToronto){
         html += '<details class="acc-details acc-row bg-merge" data-status="背景" style="display:none"><summary>本期无新帖（' + bgRows.length + ' 个）：' + esc(shortNames) + '（共 ' + bgRows.length + ' 个，点开展开看全部）</summary>'
           + bgRows.map(r=>{
               let item = '<div class="bg-item"><b>' + esc(r.channel) + '</b> ' + roleBadge(r) + srcBadge(r) + statusBadge(r)
-                + '<div>' + markNums(r.view || "") + '</div>' + srcNote(r, runDate);
+                + '<div>' + markNums(r.view || "") + '</div>' + srcNote(r, runDate) + srcTierLine(r) + verifyLine(r);
               if(r.comment && r.comment !== "—") item += '<div class="note">点评：' + markNums(r.comment) + '</div>';
               if(isViewRole(r)) item += '<div class="note">历史预测命中：' + accCell(r, acc) + '</div>';
               return item + '</div>';
             }).join("")
           + '</details>';
       }
-      html += "<p class=\"note\">历史预测命中只统计观点型账号：“n/n 已判定”为已验证预测的命中数；样本 n&lt;5 时命中率仅供参考，不做排名。来源徽章：原帖为 X 原帖直链，新闻转引为媒体转述（目前几乎全部为转引）。</p>";
+      html += "<p class=\"note\">历史预测命中只统计观点型账号：“n/n 已判定”为已验证预测的命中数；样本 n&lt;5 时命中率仅供参考，不做排名。来源徽章：原帖为 X 原帖直链，新闻转引为媒体转述，二次转引为转引自另一家媒体的转引（目前几乎全部为转引）。</p>";
       /* 可展开的准确率说明：累计数字、判定规则与价格源（逐笔记录见下方预测台账，不再重复） */
       if(accSummary || accRule){
         html += "<details class=\"acc-details\"><summary>历史预测命中说明（点击展开）</summary>";
         if(accSummary) html += "<p>累计 " + accSummary.claims + " 条计分预测：" + accSummary.hits + " 命中 / " + accSummary.misses + " 未命中 / " + accSummary.pending + " 待验证。" + (accSummaryView ? "其中观点型 " + accSummaryView.claims + " 条（" + accSummaryView.hits + "/" + accSummaryView.misses + "/" + accSummaryView.pending + "），数据/事件型 " + (accSummaryData ? accSummaryData.claims : 0) + " 条。" : "") + (accSentiment || accExcluded ? "另有 " + accSentiment + " 条只当情绪、" + accExcluded + " 条剔除。" : "") + "</p>";
         if(accRule) html += "<p>判定规则：" + esc(accRule) + "。</p>";
+        if(last.watch && last.watch.length) html += "<p>验证窗口：" + esc(last.watch[0]) + "</p>";
         if(accSource) html += "<p>价格源：" + esc(accSource) + "。</p>";
         html += "<p>窗口为原帖发布后 7 天：窗口内触及目标价即命中，窗口到期未触及判未命中；支撑位守住算命中、跌破算未命中。逐笔预测记录见下方「预测台账」。</p>";
         if(accMeta) html += "<p class=\"note\">准确率文件更新于 " + esc(accMeta) + "（多伦多）。</p>";
@@ -895,7 +1060,12 @@ function freshnessHtml(runToronto){
         const exStr = ex == null ? "—" : (ex > 0 ? "+" : (ex < 0 ? "−" : "")) + Math.abs(ex) + "pp";
         sumLine = "已判定 " + s.resolved + " 条｜命中率 " + (s.observed_hit_rate_pct == null ? "—" : s.observed_hit_rate_pct + "%") + "｜与基准差 " + exStr.replace("pp", " 个百分点") + "（点击展开，含期望命中率说明）";
       }
-      document.getElementById("ledger").innerHTML = '<details class="acc-details"><summary>' + sumLine + '</summary>' + lh + '</details>';
+      let methodLine = "";
+      if(lj.summary){
+        const s = lj.summary;
+        methodLine = "<p><b>方法：</b>统计对象只计观点型账号（数据/事件型分口径，不参与观点排名）；样本：已判定 " + s.resolved + " 条、待验证 " + s.pending + " 条；命中定义：原帖发布后 7 天窗口内触及目标价，支撑位守住算命中、跌破算未命中；基准：无漂移随机游走期望（发帖前 30 日波动率估算）；样本小（全部账号 n&lt;10），不得排名、不得用于调仓；不同目标价、期限和概率的预测不适合只用单一命中率比较。</p>";
+      }
+      document.getElementById("ledger").innerHTML = '<details class="acc-details"><summary>' + sumLine + '</summary>' + methodLine + lh + '</details>';
     }catch(e){
       document.getElementById("ledger").innerHTML = "<p class=\"note\">台账加载失败，请重试（" + esc(e.message) + "）。</p>";
     }
