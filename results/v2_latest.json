@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-03_0547.json",
- "published_at_toronto": "2026-12-03 00:52",
+ "report": "run_2026-12-03_1346.json",
+ "published_at_toronto": "2026-12-03 08:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,54 +10,54 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "stonk-3 (trending)",
-     "entry_price": 0.06180541970804276,
+     "label": "quantus (trending)",
+     "entry_price": 67.32726627095686,
      "entry_ts": "2026-12-03",
-     "score": 69.1,
+     "score": 77.5,
      "tier": "B",
-     "reason": "分数69.1（第5名）；看涨信号：Breakout on volume；RSI 55.7；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数77.5（第3名）；看涨信号：Breakout on volume；RSI 65.3；周线向下；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "LEO (LEO Token)",
-     "entry_price": 9.34311669592178,
+     "label": "starknet (trending)",
+     "entry_price": 0.038266965309693174,
      "entry_ts": "2026-12-03",
-     "score": 74.4,
-     "tier": "C",
-     "reason": "分数74.4（第2名）；RSI 60.5；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "score": 64.9,
+     "tier": "B",
+     "reason": "分数64.9（第8名）；看涨信号：Breakout on volume；RSI 56.4；周线向下；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "NEAR (NEAR Protocol)",
-     "entry_price": 3.104707940732657,
+     "label": "quantum-resistant-ledger (trending)",
+     "entry_price": 1.790167573260758,
      "entry_ts": "2026-12-03",
-     "score": 72.1,
+     "score": 77.5,
      "tier": "C",
-     "reason": "分数72.1（第3名）；RSI 43.2；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数77.5（第4名）；看涨信号：Breakout on volume；RSI 77.7；周线向上；市场状态risk-off；Tier-C（未过：rsi,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "XMR (Monero)",
-     "entry_price": 382.8357610462238,
+     "label": "CC (Canton)",
+     "entry_price": 0.07012496439060091,
      "entry_ts": "2026-12-03",
-     "score": 14.4,
+     "score": 33.5,
      "tier": "A",
-     "reason": "分数14.4（第45名）；看跌信号：Breakdown；RSI 30.6；周线向下；市场状态risk-off"
+     "reason": "分数33.5（第36名）；看跌信号：Breakdown；RSI 32.2；周线向下；市场状态risk-off"
     },
     {
-     "label": "SOL (Solana)",
-     "entry_price": 68.49333491453238,
+     "label": "GRAM (Gram (prev. Toncoin))",
+     "entry_price": 0.8716281115524577,
      "entry_ts": "2026-12-03",
-     "score": 30.6,
+     "score": 36.6,
      "tier": "A",
-     "reason": "分数30.6（第36名）；看跌信号：Death cross、Breakdown；RSI 31.9；周线向下；市场状态risk-off"
+     "reason": "分数36.6（第32名）；看跌信号：Breakdown；RSI 30.4；周线向下；市场状态risk-off"
     },
     {
-     "label": "XRP (XRP)",
-     "entry_price": 0.9040298419447018,
+     "label": "SHIB (Shiba Inu)",
+     "entry_price": 3.4263132886253564e-06,
      "entry_ts": "2026-12-03",
-     "score": 29.4,
+     "score": 37.1,
      "tier": "A",
-     "reason": "分数29.4（第37名）；看跌信号：Breakdown；RSI 30.3；周线向下；市场状态risk-off"
+     "reason": "分数37.1（第31名）；看跌信号：Breakdown；RSI 30.7；周线向下；市场状态risk-off"
     }
    ]
   },
@@ -105,17 +105,17 @@
      "label": "ROST",
      "entry_price": 207.6199951171875,
      "entry_ts": "2026-12-02",
-     "score": 20.4,
+     "score": 20.3,
      "tier": "B",
-     "reason": "分数20.4（第440名）；看跌信号：Breakdown；RSI 36.2；周线向下；市场状态risk-on；Tier-B（未过：regime）"
+     "reason": "分数20.3（第441名）；看跌信号：Breakdown；RSI 36.2；周线向下；市场状态risk-on；Tier-B（未过：regime）"
     },
     {
      "label": "LVS",
      "entry_price": 36.380001068115234,
      "entry_ts": "2026-12-02",
-     "score": 20.6,
+     "score": 20.5,
      "tier": "B",
-     "reason": "分数20.6（第439名）；看跌信号：Breakdown；RSI 37.3；周线向下；市场状态risk-on；Tier-B（未过：regime）"
+     "reason": "分数20.5（第440名）；看跌信号：Breakdown；RSI 37.3；周线向下；市场状态risk-on；Tier-B（未过：regime）"
     }
    ]
   }
