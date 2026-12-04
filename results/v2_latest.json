@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-04_0548.json",
- "published_at_toronto": "2026-12-04 00:52",
+ "report": "run_2026-12-04_1350.json",
+ "published_at_toronto": "2026-12-04 08:54",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,54 +10,54 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "stable-2 (trending)",
-     "entry_price": 0.028818530614871225,
-     "entry_ts": "2026-12-04",
-     "score": 73.2,
-     "tier": "B",
-     "reason": "分数73.2（第7名）；看涨信号：Breakout on volume；RSI 65.3；周线向上；市场状态risk-off；Tier-B（未过：regime）"
-    },
-    {
      "label": "algorand (trending)",
-     "entry_price": 0.09699396137557752,
+     "entry_price": 0.10174233767992975,
      "entry_ts": "2026-12-04",
-     "score": 72.5,
+     "score": 77.0,
      "tier": "B",
-     "reason": "分数72.5（第8名）；看涨信号：Breakout on volume；RSI 65.3；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数77.0（第5名）；看涨信号：Breakout on volume；RSI 68.7；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
      "label": "NEAR (NEAR Protocol)",
-     "entry_price": 3.2724354324631286,
+     "entry_price": 3.3279233663250514,
      "entry_ts": "2026-12-04",
-     "score": 82.9,
+     "score": 81.7,
      "tier": "C",
-     "reason": "分数82.9（第1名）；RSI 49.1；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数81.7（第1名）；RSI 50.9；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+    },
+    {
+     "label": "derive (trending)",
+     "entry_price": 0.36301783261568893,
+     "entry_ts": "2026-12-04",
+     "score": 78.2,
+     "tier": "C",
+     "reason": "分数78.2（第3名）；RSI 52.4；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "M (MemeCore)",
-     "entry_price": 0.6300905150374838,
+     "label": "LTC (Litecoin)",
+     "entry_price": 39.377842625254935,
      "entry_ts": "2026-12-04",
-     "score": 28.9,
+     "score": 38.9,
      "tier": "A",
-     "reason": "分数28.9（第41名）；看跌信号：Breakdown；RSI 33.6；周线向下；市场状态risk-off"
+     "reason": "分数38.9（第31名）；看跌信号：Death cross、Breakdown；RSI 31.3；周线向下；市场状态risk-off"
     },
     {
-     "label": "SHIB (Shiba Inu)",
-     "entry_price": 3.4572657299712677e-06,
+     "label": "M (MemeCore)",
+     "entry_price": 0.6212590210011493,
      "entry_ts": "2026-12-04",
-     "score": 41.2,
+     "score": 24.6,
      "tier": "A",
-     "reason": "分数41.2（第31名）；看跌信号：Breakdown；RSI 31.1；周线向下；市场状态risk-off"
+     "reason": "分数24.6（第43名）；看跌信号：Breakdown；RSI 33.0；周线向下；市场状态risk-off"
     },
     {
      "label": "CC (Canton)",
-     "entry_price": 0.07088032109142342,
+     "entry_price": 0.07067636849451639,
      "entry_ts": "2026-12-04",
-     "score": 41.7,
+     "score": 37.1,
      "tier": "A",
-     "reason": "分数41.7（第30名）；看跌信号：Breakdown；RSI 33.1；周线向下；市场状态risk-off"
+     "reason": "分数37.1（第35名）；看跌信号：Breakdown；RSI 32.9；周线向下；市场状态risk-off"
     }
    ]
   },
