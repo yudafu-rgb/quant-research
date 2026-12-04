@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 09:36（多伦多）",
+ "generated_at": "2026-12-03 20:47（多伦多）",
  "price_source": "Binance US 日线（UTC）最高/最低价判定；price_at_post 为发帖当日 Binance US 日线收盘价，post_day_low/high 为当日盘中低/高（发帖时刻未核实，小时价无法取）",
  "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标、无价位观点（如“底部已现”）不进台账，只算情绪；同一原帖只计一次；窗口内触及目标价即命中，窗口到期未触及判未命中；支撑位守住算命中、跌破算未命中",
  "method": "期望命中率：发帖前 30 日日收益波动率（sigma），无漂移随机游走、反射原理：触及型期望 = 2(1-Φ(d/(sigma*sqrt(N))))，d 为目标距离%、N 为窗口天数；守住型期望 = 1 - 触及概率。超额命中 = 实际命中率 - 期望命中率。方向不明的预测只当情绪、不计分；触及型与守住型分开统计；数据/事件型账号分口径、不参与观点排名。期望模型为无漂移随机游走；单边行情中，顺势方向的预测期望会被低估（超额被高估），须等涨跌切换后再看超额。标准误：已判定样本较少时标准误很大（n=19、命中率约 42% 时约 ±11pp），超额在 1 个标准误之内时不能解读为比随机游走差，只能说没有证据显示优于随机；守住型期望值单独计算，与触及型不可直接比较。",
@@ -7,31 +7,31 @@
  "summary": {
   "claims": 49,
   "hits": 15,
-  "misses": 28,
-  "pending": 6,
-  "resolved": 43,
-  "observed_hit_rate_pct": 34.9,
-  "expected_hit_rate_pct": 38.4,
-  "excess_pp": -3.5
+  "misses": 29,
+  "pending": 5,
+  "resolved": 44,
+  "observed_hit_rate_pct": 34.1,
+  "expected_hit_rate_pct": 38.2,
+  "excess_pp": -4.1
  },
  "summary_view": {
   "claims": 43,
   "hits": 14,
-  "misses": 24,
-  "pending": 5,
-  "resolved": 38,
-  "observed_hit_rate_pct": 36.8,
-  "expected_hit_rate_pct": 35.9,
-  "excess_pp": 0.9,
+  "misses": 25,
+  "pending": 4,
+  "resolved": 39,
+  "observed_hit_rate_pct": 35.9,
+  "expected_hit_rate_pct": 35.6,
+  "excess_pp": 0.3,
   "touch": {
    "claims": 37,
    "hits": 13,
-   "misses": 19,
-   "pending": 5,
-   "resolved": 32,
-   "observed_hit_rate_pct": 40.6,
-   "expected_hit_rate_pct": 34.5,
-   "excess_pp": 6.1
+   "misses": 20,
+   "pending": 4,
+   "resolved": 33,
+   "observed_hit_rate_pct": 39.4,
+   "expected_hit_rate_pct": 34.3,
+   "excess_pp": 5.1
   },
   "hold": {
    "claims": 6,
@@ -71,6 +71,21 @@
    "hold_claims": 2
   },
   {
+   "account": "Ted Pillows（@TedPillows）",
+   "role": "观点型",
+   "hits": 6,
+   "misses": 3,
+   "pending": 0,
+   "resolved": 9,
+   "hit_rate_pct": 66.7,
+   "expected_hit_rate_pct": 43.5,
+   "excess_pp": 23.2,
+   "avg_distance_pct": 4.9,
+   "avg_window_days": 6.9,
+   "touch_claims": 8,
+   "hold_claims": 1
+  },
+  {
    "account": "Ali Martinez（Ali Charts）",
    "role": "观点型",
    "hits": 1,
@@ -80,23 +95,8 @@
    "hit_rate_pct": 12.5,
    "expected_hit_rate_pct": 32.9,
    "excess_pp": -20.4,
-   "avg_distance_pct": 12.5,
+   "avg_distance_pct": 12.4,
    "avg_window_days": 7.2,
-   "touch_claims": 8,
-   "hold_claims": 1
-  },
-  {
-   "account": "Ted Pillows（@TedPillows）",
-   "role": "观点型",
-   "hits": 6,
-   "misses": 2,
-   "pending": 1,
-   "resolved": 8,
-   "hit_rate_pct": 75.0,
-   "expected_hit_rate_pct": 45.5,
-   "excess_pp": 29.5,
-   "avg_distance_pct": 4.9,
-   "avg_window_days": 6.9,
    "touch_claims": 8,
    "hold_claims": 1
   },
@@ -1147,8 +1147,8 @@
    "distance_pct": 7.3,
    "window_days": 7,
    "rule": "以Binance US日线最高价触及$65,000为准，触及为hit、未触及为missed；窗口7天至12-03（须先收复阻力区为前提条件，台账只验触及价）。",
-   "outcome": "pending",
-   "checked_at": "2026-11-26 20:50",
+   "outcome": "missed",
+   "checked_at": "2026-12-03 20:35",
    "source_run": "2026-11-26 20:30",
    "source_type": "新闻转引",
    "notes_short": "Ted 11-26 X帖（CryptoPotato 11月26日13:45 UTC文章转引；原帖直链与精确时间未核实）：BTC在$61,500–$62,000阻力区挣扎，收复可推向$65,000；被拒则可能跌破$58,000。判定口径：以Binance US日线最高价触及$65,000为准，触及为hit、未触及为missed；窗口7天至12-03（须先收复阻力区为前提条件，台账只验触及价）。",
@@ -1229,10 +1229,10 @@
    "kind": "触及型",
    "target_price": 38000.0,
    "target_text": "BTC $38,000（跌破$52,560对称三角后下看）",
-   "price_at_post": 53504.32,
+   "price_at_post": 52857.92,
    "post_day_low": 50854.82,
    "post_day_high": 59640.77,
-   "distance_pct": -29.0,
+   "distance_pct": -28.1,
    "window_days": 7,
    "rule": "以Binance US日线最低价触及$38,000为准，触及为hit、未触及为missed；窗口7天至12-10。",
    "outcome": "pending",
@@ -1700,6 +1700,12 @@
    "bull": 1,
    "bear": 1,
    "other": 5
+  },
+  {
+   "run_toronto": "2026-12-03 20:30",
+   "bull": 0,
+   "bear": 1,
+   "other": 6
   }
  ]
 }
