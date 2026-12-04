@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-04_1350.json",
- "published_at_toronto": "2026-12-04 08:54",
+ "report": "run_2026-12-04_2146.json",
+ "published_at_toronto": "2026-12-04 16:51",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,112 +10,112 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "algorand (trending)",
-     "entry_price": 0.10174233767992975,
+     "label": "quantus (trending)",
+     "entry_price": 50.65877063078075,
      "entry_ts": "2026-12-04",
-     "score": 77.0,
+     "score": 67.5,
      "tier": "B",
-     "reason": "分数77.0（第5名）；看涨信号：Breakout on volume；RSI 68.7；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数67.5（第6名）；看涨信号：Breakout on volume；RSI 57.3；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+    },
+    {
+     "label": "SUI (Sui)",
+     "entry_price": 0.6074990072788943,
+     "entry_ts": "2026-12-04",
+     "score": 49.6,
+     "tier": "B",
+     "reason": "分数49.6（第14名）；看涨信号：RSI oversold；RSI 29.0；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-B（未过：regime）"
     },
     {
      "label": "NEAR (NEAR Protocol)",
-     "entry_price": 3.3279233663250514,
+     "entry_price": 3.1677972609947114,
      "entry_ts": "2026-12-04",
-     "score": 81.7,
+     "score": 80.8,
      "tier": "C",
-     "reason": "分数81.7（第1名）；RSI 50.9；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
-    },
-    {
-     "label": "derive (trending)",
-     "entry_price": 0.36301783261568893,
-     "entry_ts": "2026-12-04",
-     "score": 78.2,
-     "tier": "C",
-     "reason": "分数78.2（第3名）；RSI 52.4；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数80.8（第2名）；RSI 45.3；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "LTC (Litecoin)",
-     "entry_price": 39.377842625254935,
+     "label": "GRAM (Gram (prev. Toncoin))",
+     "entry_price": 0.7765293812932502,
      "entry_ts": "2026-12-04",
-     "score": 38.9,
-     "tier": "A",
-     "reason": "分数38.9（第31名）；看跌信号：Death cross、Breakdown；RSI 31.3；周线向下；市场状态risk-off"
+     "score": 29.1,
+     "tier": "C",
+     "reason": "分数29.1（第35名）；看跌信号：MACD bearish cross、Breakdown；RSI 24.4；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
     },
     {
-     "label": "M (MemeCore)",
-     "entry_price": 0.6212590210011493,
+     "label": "official-trump (trending)",
+     "entry_price": 0.7691951938079831,
      "entry_ts": "2026-12-04",
-     "score": 24.6,
-     "tier": "A",
-     "reason": "分数24.6（第43名）；看跌信号：Breakdown；RSI 33.0；周线向下；市场状态risk-off"
+     "score": 31.0,
+     "tier": "C",
+     "reason": "分数31.0（第34名）；RSI 32.2；周线向下；市场状态risk-off；Tier-C（未过：signal）"
     },
     {
-     "label": "CC (Canton)",
-     "entry_price": 0.07067636849451639,
+     "label": "XMR (Monero)",
+     "entry_price": 312.80228320627805,
      "entry_ts": "2026-12-04",
-     "score": 37.1,
-     "tier": "A",
-     "reason": "分数37.1（第35名）；看跌信号：Breakdown；RSI 32.9；周线向下；市场状态risk-off"
+     "score": 15.1,
+     "tier": "C",
+     "reason": "分数15.1（第41名）；看跌信号：Breakdown；RSI 24.1；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
     }
    ]
   },
   "stocks": {
-   "regime": "risk-on",
-   "data_asof": "2026-12-03 00:00",
+   "regime": "risk-off",
+   "data_asof": "2026-12-04 00:00",
    "skipped": false,
    "skip_reason": null,
    "longs": [
     {
-     "label": "ECL",
-     "entry_price": 312.29998779296875,
-     "entry_ts": "2026-12-03",
-     "score": 69.1,
-     "tier": "A",
-     "reason": "分数69.1（第72名）；看涨信号：MACD bullish cross；RSI 60.7；周线向上；市场状态risk-on"
+     "label": "CPAY",
+     "entry_price": 465.6300048828125,
+     "entry_ts": "2026-12-04",
+     "score": 74.9,
+     "tier": "B",
+     "reason": "分数74.9（第11名）；看涨信号：MACD bullish cross；RSI 63.9；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "TSLA",
-     "entry_price": 424.760009765625,
-     "entry_ts": "2026-12-03",
-     "score": 68.9,
-     "tier": "A",
-     "reason": "分数68.9（第81名）；看涨信号：Golden cross；RSI 62.7；周线向上；市场状态risk-on"
+     "label": "AWK",
+     "entry_price": 157.0399932861328,
+     "entry_ts": "2026-12-04",
+     "score": 73.4,
+     "tier": "B",
+     "reason": "分数73.4（第24名）；看涨信号：MACD bullish cross；RSI 67.3；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "WEC",
-     "entry_price": 119.33000183105469,
-     "entry_ts": "2026-12-03",
-     "score": 68.5,
-     "tier": "A",
-     "reason": "分数68.5（第86名）；看涨信号：Golden cross；RSI 65.2；周线向上；市场状态risk-on"
+     "label": "ACN",
+     "entry_price": 256.6300048828125,
+     "entry_ts": "2026-12-04",
+     "score": 72.7,
+     "tier": "B",
+     "reason": "分数72.7（第32名）；看涨信号：MACD bullish cross；RSI 60.6；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     }
    ],
    "shorts": [
     {
-     "label": "DXCM",
-     "entry_price": 71.54000091552734,
-     "entry_ts": "2026-12-03",
-     "score": 32.2,
-     "tier": "B",
-     "reason": "分数32.2（第388名）；看跌信号：MACD bearish cross、Breakdown；RSI 33.2；周线向下；市场状态risk-on；Tier-B（未过：regime）"
+     "label": "BAC",
+     "entry_price": 46.79999923706055,
+     "entry_ts": "2026-12-04",
+     "score": 24.8,
+     "tier": "A",
+     "reason": "分数24.8（第423名）；看跌信号：MACD bearish cross、Breakdown；RSI 31.9；周线向下；市场状态risk-off"
     },
     {
-     "label": "LVS",
-     "entry_price": 35.59000015258789,
-     "entry_ts": "2026-12-03",
-     "score": 20.2,
-     "tier": "B",
-     "reason": "分数20.2（第443名）；看跌信号：Breakdown；RSI 34.6；周线向下；市场状态risk-on；Tier-B（未过：regime）"
+     "label": "FICO",
+     "entry_price": 653.4600219726562,
+     "entry_ts": "2026-12-04",
+     "score": 20.5,
+     "tier": "A",
+     "reason": "分数20.5（第438名）；看跌信号：MACD bearish cross；RSI 34.7；周线向下；市场状态risk-off"
     },
     {
-     "label": "NVR",
-     "entry_price": 5646.669921875,
-     "entry_ts": "2026-12-03",
-     "score": 28.9,
-     "tier": "B",
-     "reason": "分数28.9（第409名）；看跌信号：MACD bearish cross；RSI 42.9；周线向下；市场状态risk-on；Tier-B（未过：regime）"
+     "label": "CDNS",
+     "entry_price": 292.6199951171875,
+     "entry_ts": "2026-12-04",
+     "score": 27.3,
+     "tier": "A",
+     "reason": "分数27.3（第408名）；看跌信号：MACD bearish cross；RSI 40.5；周线向下；市场状态risk-off"
     }
    ]
   }
@@ -134,15 +134,15 @@
    "insufficient": false
   },
   "stocks_long": {
-   "n": 140,
-   "win_rate": 50.0,
-   "avg_ret": -0.21,
+   "n": 143,
+   "win_rate": 51.0,
+   "avg_ret": -0.18,
    "insufficient": false
   },
   "stocks_short": {
-   "n": 139,
-   "win_rate": 43.9,
-   "avg_ret": -1.13,
+   "n": 142,
+   "win_rate": 43.7,
+   "avg_ret": -1.07,
    "insufficient": false
   }
  }
