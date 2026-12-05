@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-05_0547.json",
- "published_at_toronto": "2026-12-05 00:52",
+ "report": "run_2026-12-05_1346.json",
+ "published_at_toronto": "2026-12-05 08:51",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,54 +10,54 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "quantus (trending)",
-     "entry_price": 49.82576168023194,
+     "label": "algorand (trending)",
+     "entry_price": 0.1025894303725841,
      "entry_ts": "2026-12-05",
-     "score": 68.5,
+     "score": 84.0,
      "tier": "B",
-     "reason": "分数68.5（第6名）；看涨信号：Breakout on volume；RSI 57.5；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数84.0（第1名）；看涨信号：Breakout on volume；RSI 69.6；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
      "label": "starknet (trending)",
-     "entry_price": 0.03840075044673304,
+     "entry_price": 0.04165691250999539,
      "entry_ts": "2026-12-05",
-     "score": 68.4,
+     "score": 74.0,
      "tier": "B",
-     "reason": "分数68.4（第7名）；看涨信号：Breakout on volume；RSI 57.3；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数74.0（第4名）；看涨信号：Breakout on volume；RSI 61.3；周线向下；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "QNT (Quant)",
-     "entry_price": 116.97484817373638,
+     "label": "quantus (trending)",
+     "entry_price": 57.613963729715095,
      "entry_ts": "2026-12-05",
-     "score": 59.5,
+     "score": 73.2,
      "tier": "B",
-     "reason": "分数59.5（第12名）；看涨信号：RSI oversold；RSI 28.9；周线向上；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-B（未过：regime）"
+     "reason": "分数73.2（第5名）；看涨信号：Breakout on volume；RSI 62.5；周线向下；市场状态risk-off；Tier-B（未过：regime）"
     }
    ],
    "shorts": [
     {
-     "label": "SHIB (Shiba Inu)",
-     "entry_price": 3.0139065432846545e-06,
+     "label": "GRAM (Gram (prev. Toncoin))",
+     "entry_price": 0.7361642391002942,
      "entry_ts": "2026-12-05",
-     "score": 33.5,
+     "score": 29.6,
      "tier": "C",
-     "reason": "分数33.5（第32名）；看跌信号：MACD bearish cross、Breakdown；RSI 22.2；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
+     "reason": "分数29.6（第33名）；看跌信号：MACD bearish cross、Breakdown；RSI 22.1；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
     },
     {
-     "label": "XLM (Stellar)",
-     "entry_price": 0.10617699058465523,
+     "label": "LEO (LEO Token)",
+     "entry_price": 8.730243960093576,
      "entry_ts": "2026-12-05",
-     "score": 34.2,
+     "score": 57.5,
      "tier": "C",
-     "reason": "分数34.2（第31名）；看跌信号：MACD bearish cross、Breakdown；RSI 22.1；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
+     "reason": "分数57.5（第13名）；看跌信号：MACD bearish cross、Breakdown；RSI 30.9；周线向下；市场状态risk-off；Tier-C（未过：score）"
     },
     {
-     "label": "LTC (Litecoin)",
-     "entry_price": 34.332208765905065,
+     "label": "aave (trending)",
+     "entry_price": 73.83329051229649,
      "entry_ts": "2026-12-05",
-     "score": 34.7,
+     "score": 34.4,
      "tier": "C",
-     "reason": "分数34.7（第29名）；看跌信号：MACD bearish cross、Breakdown；RSI 23.6；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
+     "reason": "分数34.4（第27名）；看跌信号：MACD bearish cross、Breakdown；RSI 22.8；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
     }
    ]
   },
