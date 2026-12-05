@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-05_1346.json",
- "published_at_toronto": "2026-12-05 08:51",
+ "report": "run_2026-12-05_2146.json",
+ "published_at_toronto": "2026-12-05 16:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,54 +10,54 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "algorand (trending)",
-     "entry_price": 0.1025894303725841,
-     "entry_ts": "2026-12-05",
-     "score": 84.0,
-     "tier": "B",
-     "reason": "分数84.0（第1名）；看涨信号：Breakout on volume；RSI 69.6；周线向上；市场状态risk-off；Tier-B（未过：regime）"
-    },
-    {
-     "label": "starknet (trending)",
-     "entry_price": 0.04165691250999539,
-     "entry_ts": "2026-12-05",
-     "score": 74.0,
-     "tier": "B",
-     "reason": "分数74.0（第4名）；看涨信号：Breakout on volume；RSI 61.3；周线向下；市场状态risk-off；Tier-B（未过：regime）"
-    },
-    {
      "label": "quantus (trending)",
-     "entry_price": 57.613963729715095,
+     "entry_price": 64.10654416827978,
      "entry_ts": "2026-12-05",
-     "score": 73.2,
+     "score": 78.0,
      "tier": "B",
-     "reason": "分数73.2（第5名）；看涨信号：Breakout on volume；RSI 62.5；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数78.0（第5名）；看涨信号：Breakout on volume；RSI 65.9；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+    },
+    {
+     "label": "BTW (Bitway)",
+     "entry_price": 2.473388848535608,
+     "entry_ts": "2026-12-05",
+     "score": 79.9,
+     "tier": "C",
+     "reason": "分数79.9（第2名）；看涨信号：Breakout on volume；RSI 77.5；周线向下；市场状态risk-off；Tier-C（未过：rsi,regime）"
+    },
+    {
+     "label": "venice-token (trending)",
+     "entry_price": 23.858266162735447,
+     "entry_ts": "2026-12-05",
+     "score": 77.4,
+     "tier": "C",
+     "reason": "分数77.4（第6名）；RSI 50.6；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "GRAM (Gram (prev. Toncoin))",
-     "entry_price": 0.7361642391002942,
+     "label": "LTC (Litecoin)",
+     "entry_price": 32.8293410893866,
      "entry_ts": "2026-12-05",
-     "score": 29.6,
+     "score": 31.9,
      "tier": "C",
-     "reason": "分数29.6（第33名）；看跌信号：MACD bearish cross、Breakdown；RSI 22.1；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
+     "reason": "分数31.9（第35名）；看跌信号：MACD bearish cross、Breakdown；RSI 22.0；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
+    },
+    {
+     "label": "GRAM (Gram (prev. Toncoin))",
+     "entry_price": 0.7886995015430726,
+     "entry_ts": "2026-12-05",
+     "score": 32.5,
+     "tier": "C",
+     "reason": "分数32.5（第33名）；看跌信号：MACD bearish cross、Breakdown；RSI 24.7；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
     },
     {
      "label": "LEO (LEO Token)",
-     "entry_price": 8.730243960093576,
+     "entry_price": 8.835990121046382,
      "entry_ts": "2026-12-05",
-     "score": 57.5,
+     "score": 58.0,
      "tier": "C",
-     "reason": "分数57.5（第13名）；看跌信号：MACD bearish cross、Breakdown；RSI 30.9；周线向下；市场状态risk-off；Tier-C（未过：score）"
-    },
-    {
-     "label": "aave (trending)",
-     "entry_price": 73.83329051229649,
-     "entry_ts": "2026-12-05",
-     "score": 34.4,
-     "tier": "C",
-     "reason": "分数34.4（第27名）；看跌信号：MACD bearish cross、Breakdown；RSI 22.8；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
+     "reason": "分数58.0（第14名）；看跌信号：MACD bearish cross、Breakdown；RSI 33.8；周线向下；市场状态risk-off；Tier-C（未过：score）"
     }
    ]
   },
@@ -122,9 +122,9 @@
  },
  "winrate": {
   "crypto_long": {
-   "n": 467,
-   "win_rate": 24.8,
-   "avg_ret": -6.74,
+   "n": 469,
+   "win_rate": 24.7,
+   "avg_ret": -6.75,
    "insufficient": false
   },
   "crypto_short": {
