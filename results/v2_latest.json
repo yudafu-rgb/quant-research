@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-06_0547.json",
- "published_at_toronto": "2026-12-06 00:52",
+ "report": "run_2026-12-06_1347.json",
+ "published_at_toronto": "2026-12-06 08:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -11,53 +11,53 @@
    "longs": [
     {
      "label": "FIGR_HELOC (Figure Heloc)",
-     "entry_price": 1.0646829452869178,
+     "entry_price": 1.0647608268824165,
      "entry_ts": "2026-12-06",
      "score": 65.5,
      "tier": "B",
      "reason": "分数65.5（第7名）；看涨信号：MACD bullish cross；RSI 54.6；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "quantus (trending)",
-     "entry_price": 54.72622466134771,
+     "label": "PEPE (Pepe)",
+     "entry_price": 3.4729762385944965e-06,
      "entry_ts": "2026-12-06",
-     "score": 69.6,
+     "score": 60.9,
      "tier": "B",
-     "reason": "分数69.6（第6名）；看涨信号：Breakout on volume；RSI 61.0；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数60.9（第9名）；看涨信号：MACD bullish cross；RSI 45.7；周线向下；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "algorand (trending)",
-     "entry_price": 0.11944165021469455,
+     "label": "starknet (trending)",
+     "entry_price": 0.06902117182338464,
      "entry_ts": "2026-12-06",
-     "score": 84.1,
+     "score": 77.6,
      "tier": "C",
-     "reason": "分数84.1（第1名）；看涨信号：Breakout on volume；RSI 78.0；周线向上；市场状态risk-off；Tier-C（未过：rsi,regime）"
+     "reason": "分数77.6（第3名）；看涨信号：Breakout on volume；RSI 77.4；周线向上；市场状态risk-off；Tier-C（未过：rsi,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "AVAX (Avalanche)",
-     "entry_price": 5.410605541087473,
+     "label": "UNI (Uniswap)",
+     "entry_price": 3.98870118361387,
      "entry_ts": "2026-12-06",
-     "score": 35.1,
-     "tier": "C",
-     "reason": "分数35.1（第25名）；看跌信号：Breakdown；RSI 22.7；周线向下；市场状态risk-off；Tier-C（未过：score,rsi）"
+     "score": 32.4,
+     "tier": "A",
+     "reason": "分数32.4（第30名）；看跌信号：MACD bearish cross；RSI 31.9；周线向下；市场状态risk-off"
     },
     {
-     "label": "SHIB (Shiba Inu)",
-     "entry_price": 3.0016320186938124e-06,
+     "label": "CRO (Cronos)",
+     "entry_price": 0.033243192463436703,
      "entry_ts": "2026-12-06",
-     "score": 28.5,
+     "score": 21.1,
      "tier": "C",
-     "reason": "分数28.5（第33名）；RSI 24.0；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
+     "reason": "分数21.1（第40名）；RSI 22.0；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
     },
     {
-     "label": "DOGE (Dogecoin)",
-     "entry_price": 0.04539984802434282,
+     "label": "BNB (BNB)",
+     "entry_price": 449.36931692411343,
      "entry_ts": "2026-12-06",
-     "score": 28.6,
+     "score": 22.6,
      "tier": "C",
-     "reason": "分数28.6（第32名）；看跌信号：MACD bearish cross、Breakdown；RSI 22.1；周线向下；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi）"
+     "reason": "分数22.6（第38名）；RSI 22.8；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
     }
    ]
   },
@@ -128,9 +128,9 @@
    "insufficient": false
   },
   "crypto_short": {
-   "n": 498,
-   "win_rate": 79.7,
-   "avg_ret": 5.83,
+   "n": 499,
+   "win_rate": 79.8,
+   "avg_ret": 5.87,
    "insufficient": false
   },
   "stocks_long": {
