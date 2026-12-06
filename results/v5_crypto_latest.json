@@ -1,5 +1,5 @@
 {
- "mode": "rebalance",
+ "mode": "valuation",
  "last_close_date": "2026-12-05",
  "cash": 96847.63059701493,
  "holdings_value": 0.0,
@@ -255,5 +255,26 @@
  "new_pending_entries": [],
  "new_pending_exits": [],
  "no_new_close": false,
- "pending_entries_detail": []
+ "watchlist_trend_ok": [
+  {
+   "coin": "QNT",
+   "close": 111.39,
+   "mom126": 0.7948759265227199,
+   "ma200": 110.46039999999999,
+   "prior_max": 157.84,
+   "prior_min": 117.55,
+   "breakout": false,
+   "trend_ok": true
+  },
+  {
+   "coin": "ZEC",
+   "close": 827.52,
+   "mom126": 0.7927209705372615,
+   "ma200": 827.33845,
+   "prior_max": 968.41,
+   "prior_min": 682.54,
+   "breakout": false,
+   "trend_ok": true
+  }
+ ]
 }
