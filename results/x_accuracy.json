@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-05 20:45",
+  "generated_at": "2026-12-06 09:45",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次；方向不明的预测只当情绪、不计分；窗口 0 天的事后复述不计分；数据/事件型账号分口径、不参与观点排名",
   "summary": {
-    "claims": 49,
+    "claims": 51,
     "hits": 15,
     "misses": 29,
-    "pending": 5
+    "pending": 7
   },
   "summary_view": {
-    "claims": 43,
+    "claims": 45,
     "hits": 14,
     "misses": 25,
-    "pending": 4
+    "pending": 6
   },
   "summary_data": {
     "claims": 6,
@@ -31,10 +31,18 @@
       "accuracy_pct": 11,
       "display": "11%（1/9）"
     },
+    "Ted Pillows（@TedPillows）": {
+      "hits": 6,
+      "misses": 3,
+      "pending": 1,
+      "resolved": 9,
+      "accuracy_pct": 67,
+      "display": "67%（6/9）"
+    },
     "Ali Martinez（Ali Charts）": {
       "hits": 1,
       "misses": 7,
-      "pending": 1,
+      "pending": 2,
       "resolved": 8,
       "accuracy_pct": 12,
       "display": "12%（1/8）"
@@ -46,14 +54,6 @@
       "resolved": 2,
       "accuracy_pct": 0,
       "display": "0%（0/2）"
-    },
-    "Ted Pillows（@TedPillows）": {
-      "hits": 6,
-      "misses": 3,
-      "pending": 0,
-      "resolved": 9,
-      "accuracy_pct": 67,
-      "display": "67%（6/9）"
     },
     "Glassnode（@glassnode）": {
       "hits": 0,
@@ -120,6 +120,24 @@
       "target_date": "2026-12-16",
       "outcome": "pending",
       "checked_at": "2026-11-25 09:55",
+      "scored": true,
+      "exclude_reason": ""
+    },
+    {
+      "channel": "Ted Pillows（@TedPillows）",
+      "target_price": "BTC $47,500（反弹须收复）",
+      "target_date": "2026-12-13",
+      "outcome": "pending",
+      "checked_at": "2026-12-06 14:45",
+      "scored": true,
+      "exclude_reason": ""
+    },
+    {
+      "channel": "Ali Martinez（Ali Charts）",
+      "target_price": "BTC $39,115（跌破后下看的潜在熊市底部）",
+      "target_date": "2026-12-11",
+      "outcome": "pending",
+      "checked_at": "2026-12-06 14:45",
       "scored": true,
       "exclude_reason": ""
     },
