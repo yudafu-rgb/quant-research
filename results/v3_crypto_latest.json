@@ -1,74 +1,74 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-06 09:00",
+ "data_asof": "2026-12-06 17:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "starknet (trending)",
-   "entry_price": 0.07069635523417045,
-   "entry_ts": "2026-12-06T09:00:00",
-   "score": 76.7,
-   "tier": "B",
-   "reason": "小时线分数76.7（第2名）；看涨信号：MACD bullish cross；RSI(14h) 65.1；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L2（24h +47.5%）；Tier-B（未过：regime）"
-  },
-  {
-   "label": "quantum-resistant-ledger (trending)",
-   "entry_price": 1.6292657441123992,
-   "entry_ts": "2026-12-06T09:00:00",
-   "score": 79.3,
-   "tier": "C",
-   "reason": "小时线分数79.3（第1名）；RSI(14h) 51.4；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
-  },
-  {
    "label": "algorand (trending)",
-   "entry_price": 0.12316491321173667,
-   "entry_ts": "2026-12-06T09:00:00",
-   "score": 75.0,
+   "entry_price": 0.13061348717682833,
+   "entry_ts": "2026-12-06T17:00:00",
+   "score": 73.8,
    "tier": "C",
-   "reason": "小时线分数75.0（第3名）；RSI(14h) 56.1；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +9.1%）；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数73.8（第2名）；RSI(14h) 60.0；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +5.9%）；Tier-C（未过：signal,regime）"
+  },
+  {
+   "label": "starknet (trending)",
+   "entry_price": 0.06094707360582356,
+   "entry_ts": "2026-12-06T17:00:00",
+   "score": 72.1,
+   "tier": "C",
+   "reason": "小时线分数72.1（第3名）；RSI(14h) 50.4；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L2（24h +16.4%）；Tier-C（未过：signal,regime）"
+  },
+  {
+   "label": "BTW (Bitway)",
+   "entry_price": 2.655565632149679,
+   "entry_ts": "2026-12-06T17:00:00",
+   "score": 65.6,
+   "tier": "C",
+   "reason": "小时线分数65.6（第4名）；RSI(14h) 45.3；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "TRX (TRON)",
-   "entry_price": 0.2622,
-   "entry_ts": "2026-12-06T09:00:00",
-   "score": 26.9,
+   "label": "world-liberty-financial (trending)",
+   "entry_price": 0.007251914665494623,
+   "entry_ts": "2026-12-06T17:00:00",
+   "score": 27.2,
    "tier": "C",
-   "reason": "小时线分数26.9（第40名）；RSI(14h) 62.4；日线向下；市场状态risk-off；板块L1（24h +9.1%）；Tier-C（未过：signal）"
+   "reason": "小时线分数27.2（第41名）；RSI(14h) 41.9；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal）"
   },
   {
-   "label": "BTC (Bitcoin)",
-   "entry_price": 45990.79,
-   "entry_ts": "2026-12-06T09:00:00",
+   "label": "TRX (TRON)",
+   "entry_price": 0.2633,
+   "entry_ts": "2026-12-06T17:00:00",
    "score": 27.8,
    "tier": "C",
-   "reason": "小时线分数27.8（第39名）；RSI(14h) 60.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +9.1%）；Tier-C（未过：signal）"
+   "reason": "小时线分数27.8（第40名）；RSI(14h) 63.9；日线向下；市场状态risk-off；板块L1（24h +5.9%）；Tier-C（未过：signal）"
   },
   {
-   "label": "BCH (Bitcoin Cash)",
-   "entry_price": 174.0,
-   "entry_ts": "2026-12-06T09:00:00",
-   "score": 28.2,
+   "label": "LTC (Litecoin)",
+   "entry_price": 34.17,
+   "entry_ts": "2026-12-06T17:00:00",
+   "score": 29.0,
    "tier": "C",
-   "reason": "小时线分数28.2（第38名）；RSI(14h) 66.8；日线向下；市场状态risk-off；板块L1（24h +9.1%）；Tier-C（未过：signal）"
+   "reason": "小时线分数29.0（第39名）；RSI(14h) 56.3；日线向下；市场状态risk-off；板块L1（24h +5.9%）；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-06_1016.json",
- "published_at_toronto": "2026-12-06 10:20",
+ "report": "intraday_run_2026-12-06_1816.json",
+ "published_at_toronto": "2026-12-06 18:21",
  "winrate": {
   "long": {
-   "n": 1072,
+   "n": 1076,
    "win_rate": 41.8,
-   "avg_ret": -0.45,
+   "avg_ret": -0.39,
    "insufficient": false
   },
   "short": {
-   "n": 1134,
-   "win_rate": 58.3,
-   "avg_ret": 0.34,
+   "n": 1140,
+   "win_rate": 58.0,
+   "avg_ret": 0.29,
    "insufficient": false
   }
  }
