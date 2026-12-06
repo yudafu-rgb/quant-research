@@ -1,74 +1,74 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-05 17:00",
+ "data_asof": "2026-12-05 21:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
    "label": "quantum-resistant-ledger (trending)",
-   "entry_price": 1.7130308046515867,
-   "entry_ts": "2026-12-05T17:00:00",
-   "score": 79.0,
+   "entry_price": 1.6419067854524454,
+   "entry_ts": "2026-12-05T21:00:00",
+   "score": 81.9,
    "tier": "C",
-   "reason": "小时线分数79.0（第3名）；RSI(14h) 65.5；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数81.9（第1名）；RSI(14h) 52.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "starknet (trending)",
-   "entry_price": 0.052374588963245594,
-   "entry_ts": "2026-12-05T17:00:00",
-   "score": 78.3,
+   "label": "nervos-network (trending)",
+   "entry_price": 0.0017257737248800094,
+   "entry_ts": "2026-12-05T21:00:00",
+   "score": 80.8,
    "tier": "C",
-   "reason": "小时线分数78.3（第4名）；RSI(14h) 72.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L2（24h +66.2%）；Tier-C（未过：rsi,signal,regime）"
+   "reason": "小时线分数80.8（第2名）；RSI(14h) 65.2；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
    "label": "algorand (trending)",
-   "entry_price": 0.13440937557195995,
-   "entry_ts": "2026-12-05T17:00:00",
-   "score": 82.6,
+   "entry_price": 0.12343631147790403,
+   "entry_ts": "2026-12-05T21:00:00",
+   "score": 78.2,
    "tier": "C",
-   "reason": "小时线分数82.6（第1名）；RSI(14h) 75.0；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h -0.8%）；Tier-C（未过：rsi,signal,regime）"
+   "reason": "小时线分数78.2（第4名）；RSI(14h) 58.1；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +2.9%）；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "BCH (Bitcoin Cash)",
-   "entry_price": 155.5,
-   "entry_ts": "2026-12-05T17:00:00",
-   "score": 16.8,
+   "label": "TRX (TRON)",
+   "entry_price": 0.2567,
+   "entry_ts": "2026-12-05T21:00:00",
+   "score": 26.4,
    "tier": "C",
-   "reason": "小时线分数16.8（第38名）；RSI(14h) 30.3；日线向下；市场状态risk-off；板块L1（24h -0.8%）；Tier-C（未过：signal）"
+   "reason": "小时线分数26.4（第38名）；RSI(14h) 38.4；日线向下；市场状态risk-off；板块L1（24h +2.9%）；Tier-C（未过：signal）"
   },
   {
-   "label": "LTC (Litecoin)",
-   "entry_price": 32.12,
-   "entry_ts": "2026-12-05T17:00:00",
-   "score": 22.0,
+   "label": "BCH (Bitcoin Cash)",
+   "entry_price": 161.2,
+   "entry_ts": "2026-12-05T21:00:00",
+   "score": 26.6,
    "tier": "C",
-   "reason": "小时线分数22.0（第36名）；RSI(14h) 37.1；日线向下；市场状态risk-off；板块L1（24h -0.8%）；Tier-C（未过：signal）"
+   "reason": "小时线分数26.6（第37名）；RSI(14h) 44.3；日线向下；市场状态risk-off；板块L1（24h +2.9%）；Tier-C（未过：signal）"
   },
   {
    "label": "BTC (Bitcoin)",
-   "entry_price": 42900.0,
-   "entry_ts": "2026-12-05T17:00:00",
-   "score": 22.2,
+   "entry_price": 43744.9,
+   "entry_ts": "2026-12-05T21:00:00",
+   "score": 27.4,
    "tier": "C",
-   "reason": "小时线分数22.2（第35名）；RSI(14h) 39.1；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h -0.8%）；Tier-C（未过：signal）"
+   "reason": "小时线分数27.4（第36名）；RSI(14h) 45.3；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +2.9%）；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-05_1816.json",
- "published_at_toronto": "2026-12-05 18:20",
+ "report": "intraday_run_2026-12-05_2216.json",
+ "published_at_toronto": "2026-12-05 22:21",
  "winrate": {
   "long": {
-   "n": 1061,
+   "n": 1064,
    "win_rate": 41.6,
-   "avg_ret": -0.61,
+   "avg_ret": -0.5,
    "insufficient": false
   },
   "short": {
-   "n": 1121,
-   "win_rate": 58.5,
-   "avg_ret": 0.37,
+   "n": 1124,
+   "win_rate": 58.4,
+   "avg_ret": 0.36,
    "insufficient": false
   }
  }
