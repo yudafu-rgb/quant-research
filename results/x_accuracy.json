@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06 09:45",
+  "generated_at": "2026-12-06 20:32",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次；方向不明的预测只当情绪、不计分；窗口 0 天的事后复述不计分；数据/事件型账号分口径、不参与观点排名",
   "summary": {
     "claims": 51,
-    "hits": 15,
+    "hits": 16,
     "misses": 29,
-    "pending": 7
+    "pending": 6
   },
   "summary_view": {
     "claims": 45,
@@ -16,9 +16,9 @@
   },
   "summary_data": {
     "claims": 6,
-    "hits": 1,
+    "hits": 2,
     "misses": 4,
-    "pending": 1
+    "pending": 0
   },
   "sentiment_only": 1,
   "excluded": 1,
@@ -56,12 +56,12 @@
       "display": "0%（0/2）"
     },
     "Glassnode（@glassnode）": {
-      "hits": 0,
+      "hits": 1,
       "misses": 3,
-      "pending": 1,
-      "resolved": 3,
-      "accuracy_pct": 0,
-      "display": "0%（0/3）"
+      "pending": 0,
+      "resolved": 4,
+      "accuracy_pct": 25,
+      "display": "25%（1/4）"
     },
     "Daan Crypto（@DaanCrypto）": {
       "hits": 3,
@@ -172,8 +172,8 @@
       "channel": "Glassnode（@glassnode）",
       "target_price": "BTC $54,000（周收跌破则暴露$53,000已实现价格）",
       "target_date": "2026-12-06",
-      "outcome": "pending",
-      "checked_at": "2026-12-02 09:30",
+      "outcome": "hit",
+      "checked_at": "2026-12-06 20:30",
       "scored": true,
       "exclude_reason": ""
     },
