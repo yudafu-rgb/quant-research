@@ -1,24 +1,74 @@
 {
- "regime": "unknown",
- "data_asof": "n/a",
- "skipped": true,
- "skip_reason": "周末（Sunday），美股休市",
- "longs": [],
- "shorts": [],
+ "regime": "risk-off",
+ "data_asof": "2026-12-07 10:30",
+ "skipped": false,
+ "skip_reason": null,
+ "longs": [
+  {
+   "label": "ICE",
+   "entry_price": 178.7899932861328,
+   "entry_ts": "2026-12-07T10:30:00",
+   "score": 63.2,
+   "tier": "B",
+   "reason": "小时线分数63.2（第48名）；看涨信号：MACD bullish cross；RSI(14h) 55.8；日线向上；市场状态risk-off；Tier-B（未过：regime）"
+  },
+  {
+   "label": "APP",
+   "entry_price": 406.2699890136719,
+   "entry_ts": "2026-12-07T10:30:00",
+   "score": 62.5,
+   "tier": "B",
+   "reason": "小时线分数62.5（第64名）；看涨信号：MACD bullish cross；RSI(14h) 55.1；日线向上；市场状态risk-off；Tier-B（未过：regime）"
+  },
+  {
+   "label": "TTWO",
+   "entry_price": 232.88499450683594,
+   "entry_ts": "2026-12-07T10:30:00",
+   "score": 60.9,
+   "tier": "B",
+   "reason": "小时线分数60.9（第90名）；看涨信号：MACD bullish cross；RSI(14h) 51.9；日线向上；市场状态risk-off；Tier-B（未过：regime）"
+  }
+ ],
+ "shorts": [
+  {
+   "label": "FSLR",
+   "entry_price": 143.9801025390625,
+   "entry_ts": "2026-12-07T10:30:00",
+   "score": 12.7,
+   "tier": "A",
+   "reason": "小时线分数12.7（第488名）；看跌信号：Breakdown；RSI(14h) 30.8；日线向下；市场状态risk-off"
+  },
+  {
+   "label": "DOW",
+   "entry_price": 29.045000076293945,
+   "entry_ts": "2026-12-07T10:30:00",
+   "score": 23.1,
+   "tier": "A",
+   "reason": "小时线分数23.1（第431名）；看跌信号：MACD bearish cross；RSI(14h) 39.6；日线向下；市场状态risk-off"
+  },
+  {
+   "label": "EQT",
+   "entry_price": 50.2400016784668,
+   "entry_ts": "2026-12-07T10:30:00",
+   "score": 24.4,
+   "tier": "A",
+   "reason": "小时线分数24.4（第427名）；看跌信号：Death cross；RSI(14h) 30.2；日线向下；市场状态risk-off"
+  }
+ ],
  "kind": "v3-stocks",
- "report": "intraday_run_2026-12-06_1536.json",
- "published_at_toronto": "2026-12-06 15:38",
+ "report": "intraday_run_2026-12-07_1036.json",
+ "published_at_toronto": "2026-12-07 10:39",
  "winrate": {
   "long": {
-   "n": 404,
-   "win_rate": 47.3,
-   "avg_ret": -0.19,
+   "n": 413,
+   "win_rate": 48.2,
+   "avg_ret": -0.17,
    "insufficient": false
   },
   "short": {
-   "n": 405,
-   "win_rate": 49.9,
-   "avg_ret": 0.12,
+   "n": 414,
+   "win_rate": 50.0,
+   "avg_ret": 0.18,
    "insufficient": false
   }
  }
