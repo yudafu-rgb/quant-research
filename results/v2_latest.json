@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-07_0547.json",
- "published_at_toronto": "2026-12-07 00:52",
+ "report": "run_2026-12-07_1347.json",
+ "published_at_toronto": "2026-12-07 08:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -11,53 +11,53 @@
    "longs": [
     {
      "label": "PEPE (Pepe)",
-     "entry_price": 3.581114184438711e-06,
+     "entry_price": 3.619200339875506e-06,
      "entry_ts": "2026-12-07",
-     "score": 66.4,
+     "score": 69.8,
      "tier": "B",
-     "reason": "分数66.4（第6名）；看涨信号：MACD bullish cross；RSI 48.7；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数69.8（第3名）；看涨信号：MACD bullish cross；RSI 49.5；周线向下；市场状态risk-off；Tier-B（未过：regime）"
+    },
+    {
+     "label": "aztec (trending)",
+     "entry_price": 0.009491490537721034,
+     "entry_ts": "2026-12-07",
+     "score": 65.3,
+     "tier": "B",
+     "reason": "分数65.3（第4名）；看涨信号：MACD bullish cross；RSI 49.6；周线向下；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
      "label": "starknet (trending)",
-     "entry_price": 0.05926574997194941,
+     "entry_price": 0.05299938059227147,
      "entry_ts": "2026-12-07",
-     "score": 79.1,
+     "score": 83.3,
      "tier": "C",
-     "reason": "分数79.1（第3名）；RSI 69.8；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
-    },
-    {
-     "label": "quantum-resistant-ledger (trending)",
-     "entry_price": 1.596301727064177,
-     "entry_ts": "2026-12-07",
-     "score": 72.9,
-     "tier": "C",
-     "reason": "分数72.9（第5名）；RSI 71.9；周线向上；市场状态risk-off；Tier-C（未过：rsi,signal,regime）"
+     "reason": "分数83.3（第1名）；RSI 63.1；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "AVAX (Avalanche)",
-     "entry_price": 5.753679249682652,
+     "label": "lighter (trending)",
+     "entry_price": 1.908121682192019,
      "entry_ts": "2026-12-07",
-     "score": 31.9,
-     "tier": "C",
-     "reason": "分数31.9（第27名）；看跌信号：Death cross；RSI 32.2；周线向下；市场状态risk-off；Tier-C（未过：score）"
-    },
-    {
-     "label": "OKB (OKB)",
-     "entry_price": 75.90433314653994,
-     "entry_ts": "2026-12-07",
-     "score": 33.0,
-     "tier": "C",
-     "reason": "分数33.0（第25名）；看跌信号：Death cross；RSI 36.6；周线向下；市场状态risk-off；Tier-C（未过：score）"
+     "score": 22.2,
+     "tier": "A",
+     "reason": "分数22.2（第36名）；看跌信号：Breakdown；RSI 30.8；周线向下；市场状态risk-off"
     },
     {
      "label": "BTC (Bitcoin)",
-     "entry_price": 47579.383739081626,
+     "entry_price": 46679.10860406189,
      "entry_ts": "2026-12-07",
-     "score": 17.1,
+     "score": 15.2,
      "tier": "C",
-     "reason": "分数17.1（第45名）；RSI 25.9；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
+     "reason": "分数15.2（第42名）；RSI 23.4；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
+    },
+    {
+     "label": "OKB (OKB)",
+     "entry_price": 75.81017950203162,
+     "entry_ts": "2026-12-07",
+     "score": 32.6,
+     "tier": "C",
+     "reason": "分数32.6（第23名）；看跌信号：Death cross；RSI 36.4；周线向下；市场状态risk-off；Tier-C（未过：score）"
     }
    ]
   },
@@ -122,8 +122,8 @@
  },
  "winrate": {
   "crypto_long": {
-   "n": 478,
-   "win_rate": 25.1,
+   "n": 480,
+   "win_rate": 25.0,
    "avg_ret": -6.12,
    "insufficient": false
   },
