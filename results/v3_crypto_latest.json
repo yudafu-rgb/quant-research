@@ -1,74 +1,74 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-07 13:00",
+ "data_asof": "2026-12-07 17:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "venice-token (trending)",
-   "entry_price": 24.492253822713327,
-   "entry_ts": "2026-12-07T13:00:00",
-   "score": 74.7,
+   "label": "zetachain (trending)",
+   "entry_price": 0.0497647304086138,
+   "entry_ts": "2026-12-07T17:00:00",
+   "score": 84.9,
    "tier": "C",
-   "reason": "小时线分数74.7（第3名）；RSI(14h) 55.9；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数84.9（第1名）；RSI(14h) 62.3；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+  },
+  {
+   "label": "algorand (trending)",
+   "entry_price": 0.11349063038696378,
+   "entry_ts": "2026-12-07T17:00:00",
+   "score": 68.3,
+   "tier": "C",
+   "reason": "小时线分数68.3（第2名）；RSI(14h) 42.0；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +0.2%）；Tier-C（未过：signal,regime）"
   },
   {
    "label": "starknet (trending)",
-   "entry_price": 0.054813133242124674,
-   "entry_ts": "2026-12-07T13:00:00",
-   "score": 70.6,
+   "entry_price": 0.05145937493562904,
+   "entry_ts": "2026-12-07T17:00:00",
+   "score": 67.0,
    "tier": "C",
-   "reason": "小时线分数70.6（第4名）；RSI(14h) 47.4；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L2（24h -18.9%）；Tier-C（未过：signal,regime）"
-  },
-  {
-   "label": "zetachain (trending)",
-   "entry_price": 0.05141511488244464,
-   "entry_ts": "2026-12-07T13:00:00",
-   "score": 83.0,
-   "tier": "C",
-   "reason": "小时线分数83.0（第1名）；RSI(14h) 71.0；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：rsi,signal,regime）"
+   "reason": "小时线分数67.0（第3名）；RSI(14h) 43.0；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L2（24h -15.6%）；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "pudgy-penguins (trending)",
-   "entry_price": 0.0034163216273822698,
-   "entry_ts": "2026-12-07T13:00:00",
-   "score": 28.8,
-   "tier": "A",
-   "reason": "小时线分数28.8（第35名）；看跌信号：Breakdown；RSI(14h) 41.1；日线向下；市场状态risk-off；🔥trending关注度加成+2分"
-  },
-  {
    "label": "HYPE (Hyperliquid)",
-   "entry_price": 58.28,
-   "entry_ts": "2026-12-07T13:00:00",
-   "score": 23.7,
+   "entry_price": 58.13,
+   "entry_ts": "2026-12-07T17:00:00",
+   "score": 21.7,
    "tier": "C",
-   "reason": "小时线分数23.7（第40名）；RSI(14h) 36.7；日线向下；市场状态risk-off；板块PerpDEX（24h -6.7%）；Tier-C（未过：signal）"
+   "reason": "小时线分数21.7（第40名）；RSI(14h) 37.4；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块PerpDEX（24h -6.3%）；Tier-C（未过：signal）"
   },
   {
-   "label": "LINK (Chainlink)",
-   "entry_price": 7.473,
-   "entry_ts": "2026-12-07T13:00:00",
-   "score": 27.4,
+   "label": "ZEC (Zcash)",
+   "entry_price": 750.49,
+   "entry_ts": "2026-12-07T17:00:00",
+   "score": 21.7,
    "tier": "C",
-   "reason": "小时线分数27.4（第39名）；RSI(14h) 45.1；日线向下；市场状态risk-off；板块Oracle（24h -0.9%）；Tier-C（未过：signal）"
+   "reason": "小时线分数21.7（第41名）；RSI(14h) 39.7；日线向下；市场状态risk-off；板块Privacy（24h -8.0%）；Tier-C（未过：signal）"
+  },
+  {
+   "label": "SOL (Solana)",
+   "entry_price": 59.22,
+   "entry_ts": "2026-12-07T17:00:00",
+   "score": 22.8,
+   "tier": "C",
+   "reason": "小时线分数22.8（第39名）；RSI(14h) 36.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +0.2%）；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-07_1417.json",
- "published_at_toronto": "2026-12-07 14:21",
+ "report": "intraday_run_2026-12-07_1816.json",
+ "published_at_toronto": "2026-12-07 18:20",
  "winrate": {
   "long": {
-   "n": 1092,
-   "win_rate": 41.5,
-   "avg_ret": -0.5,
+   "n": 1096,
+   "win_rate": 41.3,
+   "avg_ret": -0.56,
    "insufficient": false
   },
   "short": {
-   "n": 1159,
-   "win_rate": 57.3,
-   "avg_ret": 0.25,
+   "n": 1161,
+   "win_rate": 57.2,
+   "avg_ret": 0.24,
    "insufficient": false
   }
  }
