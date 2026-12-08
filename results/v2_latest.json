@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-08_1347.json",
- "published_at_toronto": "2026-12-08 08:52",
+ "report": "run_2026-12-08_2146.json",
+ "published_at_toronto": "2026-12-08 16:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,112 +10,112 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "aave (trending)",
-     "entry_price": 92.77585389054177,
-     "entry_ts": "2026-12-08",
-     "score": 47.2,
-     "tier": "B",
-     "reason": "分数47.2（第16名）；看涨信号：MACD bullish cross；RSI 44.0；周线向下；市场状态risk-off；Tier-B（未过：regime）"
-    },
-    {
      "label": "starknet (trending)",
-     "entry_price": 0.052871200237153484,
+     "entry_price": 0.049253869535926406,
      "entry_ts": "2026-12-08",
-     "score": 81.0,
+     "score": 83.4,
      "tier": "C",
-     "reason": "分数81.0（第1名）；RSI 62.6；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数83.4（第1名）；RSI 59.1；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     },
     {
-     "label": "openeden (trending)",
-     "entry_price": 0.07613089197339731,
+     "label": "FIGR_HELOC (Figure Heloc)",
+     "entry_price": 1.0575114763804272,
      "entry_ts": "2026-12-08",
-     "score": 78.5,
+     "score": 67.0,
      "tier": "C",
-     "reason": "分数78.5（第3名）；看涨信号：MACD bullish cross、Breakout on volume；RSI 77.6；周线向上；市场状态risk-off；注意：存在多空信号冲突，已按优先级裁决；Tier-C（未过：rsi,regime）"
+     "reason": "分数67.0（第3名）；RSI 52.8；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+    },
+    {
+     "label": "NEAR (NEAR Protocol)",
+     "entry_price": 2.9795017022059973,
+     "entry_ts": "2026-12-08",
+     "score": 64.9,
+     "tier": "C",
+     "reason": "分数64.9（第5名）；RSI 43.7；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
      "label": "BTC (Bitcoin)",
-     "entry_price": 47676.624728901654,
+     "entry_price": 47506.812050472,
      "entry_ts": "2026-12-08",
-     "score": 14.2,
+     "score": 13.2,
      "tier": "C",
-     "reason": "分数14.2（第45名）；RSI 26.4；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
-    },
-    {
-     "label": "WBT (WhiteBIT Coin)",
-     "entry_price": 49.468442720686966,
-     "entry_ts": "2026-12-08",
-     "score": 17.3,
-     "tier": "C",
-     "reason": "分数17.3（第44名）；RSI 31.5；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "reason": "分数13.2（第44名）；RSI 25.9；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
     },
     {
      "label": "BNB (BNB)",
-     "entry_price": 446.46269321916685,
+     "entry_price": 447.3381158880346,
      "entry_ts": "2026-12-08",
-     "score": 17.9,
+     "score": 17.0,
      "tier": "C",
-     "reason": "分数17.9（第43名）；RSI 25.9；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
+     "reason": "分数17.0（第43名）；RSI 26.0；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
+    },
+    {
+     "label": "WBT (WhiteBIT Coin)",
+     "entry_price": 49.20749398040483,
+     "entry_ts": "2026-12-08",
+     "score": 17.1,
+     "tier": "C",
+     "reason": "分数17.1（第42名）；RSI 30.8；周线向下；市场状态risk-off；Tier-C（未过：signal）"
     }
    ]
   },
   "stocks": {
    "regime": "risk-off",
-   "data_asof": "2026-12-07 00:00",
+   "data_asof": "2026-12-08 00:00",
    "skipped": false,
    "skip_reason": null,
    "longs": [
     {
-     "label": "SPGI",
-     "entry_price": 475.3299865722656,
-     "entry_ts": "2026-12-07",
-     "score": 72.5,
+     "label": "BR",
+     "entry_price": 196.5399932861328,
+     "entry_ts": "2026-12-08",
+     "score": 78.4,
      "tier": "B",
-     "reason": "分数72.5（第54名）；看涨信号：MACD bullish cross；RSI 62.2；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数78.4（第6名）；看涨信号：MACD bullish cross；RSI 65.1；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "AEE",
-     "entry_price": 113.30999755859375,
-     "entry_ts": "2026-12-07",
-     "score": 72.4,
+     "label": "ULTA",
+     "entry_price": 662.4400024414062,
+     "entry_ts": "2026-12-08",
+     "score": 75.7,
      "tier": "B",
-     "reason": "分数72.4（第56名）；看涨信号：Golden cross；RSI 55.1；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数75.7（第16名）；看涨信号：MACD bullish cross；RSI 57.6；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "VEEV",
-     "entry_price": 280.9200134277344,
-     "entry_ts": "2026-12-07",
-     "score": 72.2,
+     "label": "CME",
+     "entry_price": 322.5899963378906,
+     "entry_ts": "2026-12-08",
+     "score": 74.1,
      "tier": "B",
-     "reason": "分数72.2（第59名）；看涨信号：MACD bullish cross；RSI 48.5；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数74.1（第24名）；看涨信号：MACD bullish cross；RSI 64.4；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     }
    ],
    "shorts": [
     {
-     "label": "GS",
-     "entry_price": 801.5,
-     "entry_ts": "2026-12-07",
-     "score": 22.2,
+     "label": "NVDA",
+     "entry_price": 129.86000061035156,
+     "entry_ts": "2026-12-08",
+     "score": 12.3,
      "tier": "A",
-     "reason": "分数22.2（第432名）；看跌信号：MACD bearish cross；RSI 38.3；周线向下；市场状态risk-off"
+     "reason": "分数12.3（第448名）；看跌信号：MACD bearish cross；RSI 31.5；周线向下；市场状态risk-off"
     },
     {
-     "label": "SMCI",
-     "entry_price": 23.079999923706055,
-     "entry_ts": "2026-12-07",
-     "score": 22.6,
+     "label": "AVGO",
+     "entry_price": 312.0400085449219,
+     "entry_ts": "2026-12-08",
+     "score": 27.3,
      "tier": "A",
-     "reason": "分数22.6（第427名）；看跌信号：Death cross；RSI 38.0；周线向下；市场状态risk-off"
+     "reason": "分数27.3（第397名）；看跌信号：MACD bearish cross；RSI 44.6；周线向下；市场状态risk-off"
     },
     {
-     "label": "BAC",
-     "entry_price": 46.540000915527344,
-     "entry_ts": "2026-12-07",
-     "score": 24.3,
+     "label": "LYB",
+     "entry_price": 53.040000915527344,
+     "entry_ts": "2026-12-08",
+     "score": 20.1,
      "tier": "A",
-     "reason": "分数24.3（第420名）；看跌信号：MACD bearish cross；RSI 32.1；周线向下；市场状态risk-off"
+     "reason": "分数20.1（第435名）；看跌信号：Breakdown；RSI 32.6；周线向下；市场状态risk-off"
     }
    ]
   }
@@ -134,15 +134,15 @@
    "insufficient": false
   },
   "stocks_long": {
-   "n": 146,
-   "win_rate": 51.4,
-   "avg_ret": -0.14,
+   "n": 149,
+   "win_rate": 51.0,
+   "avg_ret": -0.12,
    "insufficient": false
   },
   "stocks_short": {
-   "n": 145,
-   "win_rate": 44.1,
-   "avg_ret": -1.02,
+   "n": 148,
+   "win_rate": 43.9,
+   "avg_ret": -1.01,
    "insufficient": false
   }
  }
