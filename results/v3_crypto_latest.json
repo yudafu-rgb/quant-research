@@ -1,72 +1,72 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-08 09:00",
+ "data_asof": "2026-12-08 13:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
+   "label": "PEPE (Pepe)",
+   "entry_price": 3.77e-06,
+   "entry_ts": "2026-12-08T13:00:00",
+   "score": 71.6,
+   "tier": "B",
+   "reason": "小时线分数71.6（第3名）；看涨信号：MACD bullish cross、Breakout on volume；RSI(14h) 67.3；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块Meme（24h +1.2%）；Tier-B（未过：regime）"
+  },
+  {
    "label": "zetachain (trending)",
-   "entry_price": 0.08117145138639681,
-   "entry_ts": "2026-12-08T09:00:00",
-   "score": 83.5,
+   "entry_price": 0.060538794467371336,
+   "entry_ts": "2026-12-08T13:00:00",
+   "score": 72.4,
    "tier": "C",
-   "reason": "小时线分数83.5（第1名）；RSI(14h) 63.0；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数72.4（第2名）；RSI(14h) 48.4；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "LEO (LEO Token)",
-   "entry_price": 9.166088564506213,
-   "entry_ts": "2026-12-08T09:00:00",
-   "score": 60.8,
+   "label": "NEAR (NEAR Protocol)",
+   "entry_price": 2.987,
+   "entry_ts": "2026-12-08T13:00:00",
+   "score": 62.3,
    "tier": "C",
-   "reason": "小时线分数60.8（第7名）；看涨信号：Golden cross；RSI(14h) 72.8；日线向上；市场状态risk-off；板块CEX-token（24h +1.0%）；Tier-C（未过：rsi,regime）"
-  },
-  {
-   "label": "starknet (trending)",
-   "entry_price": 0.05171621202576889,
-   "entry_ts": "2026-12-08T09:00:00",
-   "score": 64.7,
-   "tier": "C",
-   "reason": "小时线分数64.7（第4名）；RSI(14h) 40.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L2（24h -1.4%）；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数62.3（第5名）；RSI(14h) 61.4；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +0.3%）；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "ZEC (Zcash)",
-   "entry_price": 734.97,
-   "entry_ts": "2026-12-08T09:00:00",
-   "score": 28.3,
+   "label": "pearl-2 (trending)",
+   "entry_price": 1.3068112534385892,
+   "entry_ts": "2026-12-08T13:00:00",
+   "score": 21.2,
    "tier": "A",
-   "reason": "小时线分数28.3（第39名）；看跌信号：MACD bearish cross；RSI(14h) 34.4；日线向下；市场状态risk-off；板块Privacy（24h -4.0%）"
+   "reason": "小时线分数21.2（第40名）；看跌信号：Breakdown；RSI(14h) 32.8；日线向下；市场状态risk-off；🔥trending关注度加成+2分"
   },
   {
-   "label": "BNB (BNB)",
-   "entry_price": 438.91,
-   "entry_ts": "2026-12-08T09:00:00",
-   "score": 23.8,
-   "tier": "A",
-   "reason": "小时线分数23.8（第42名）；看跌信号：Breakdown；RSI(14h) 31.2；日线向下；市场状态risk-off；板块CEX-token（24h +1.0%）"
+   "label": "GRAM (Gram (prev. Toncoin))",
+   "entry_price": 0.773,
+   "entry_ts": "2026-12-08T13:00:00",
+   "score": 29.8,
+   "tier": "C",
+   "reason": "小时线分数29.8（第38名）；RSI(14h) 41.8；日线向下；市场状态risk-off；Tier-C（未过：signal）"
   },
   {
-   "label": "ETH (Ethereum)",
-   "entry_price": 1416.74,
-   "entry_ts": "2026-12-08T09:00:00",
-   "score": 39.9,
-   "tier": "A",
-   "reason": "小时线分数39.9（第29名）；看跌信号：MACD bearish cross、Breakdown；RSI(14h) 36.6；日线向下；市场状态risk-off；板块L1（24h +0.4%）"
+   "label": "pudgy-penguins (trending)",
+   "entry_price": 0.0033574477055341874,
+   "entry_ts": "2026-12-08T13:00:00",
+   "score": 29.9,
+   "tier": "C",
+   "reason": "小时线分数29.9（第37名）；RSI(14h) 42.5；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-08_1016.json",
- "published_at_toronto": "2026-12-08 10:21",
+ "report": "intraday_run_2026-12-08_1416.json",
+ "published_at_toronto": "2026-12-08 14:20",
  "winrate": {
   "long": {
-   "n": 1103,
-   "win_rate": 41.3,
+   "n": 1107,
+   "win_rate": 41.2,
    "avg_ret": -0.57,
    "insufficient": false
   },
   "short": {
-   "n": 1175,
+   "n": 1178,
    "win_rate": 57.3,
    "avg_ret": 0.25,
    "insufficient": false
