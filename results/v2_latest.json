@@ -1,63 +1,63 @@
 {
  "kind": "v2",
- "report": "run_2026-12-07_2146.json",
- "published_at_toronto": "2026-12-07 16:52",
+ "report": "run_2026-12-08_0547.json",
+ "published_at_toronto": "2026-12-08 00:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
-   "data_asof": "2026-12-07 00:00",
+   "data_asof": "2026-12-08 00:00",
    "skipped": false,
    "skip_reason": null,
    "longs": [
     {
-     "label": "PEPE (Pepe)",
-     "entry_price": 3.647012499621381e-06,
-     "entry_ts": "2026-12-07",
-     "score": 65.8,
-     "tier": "B",
-     "reason": "分数65.8（第7名）；看涨信号：MACD bullish cross；RSI 50.0；周线向下；市场状态risk-off；Tier-B（未过：regime）"
-    },
-    {
-     "label": "XLM (Stellar)",
-     "entry_price": 0.12440889890010265,
-     "entry_ts": "2026-12-07",
-     "score": 50.4,
-     "tier": "B",
-     "reason": "分数50.4（第16名）；看涨信号：MACD bullish cross；RSI 44.7；周线向下；市场状态risk-off；Tier-B（未过：regime）"
-    },
-    {
      "label": "algorand (trending)",
-     "entry_price": 0.11292540536661942,
-     "entry_ts": "2026-12-07",
-     "score": 82.3,
+     "entry_price": 0.11271962573789156,
+     "entry_ts": "2026-12-08",
+     "score": 80.8,
      "tier": "C",
-     "reason": "分数82.3（第1名）；RSI 64.1；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数80.8（第2名）；RSI 63.3；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+    },
+    {
+     "label": "BTW (Bitway)",
+     "entry_price": 2.2375997357206927,
+     "entry_ts": "2026-12-08",
+     "score": 82.7,
+     "tier": "C",
+     "reason": "分数82.7（第1名）；RSI 61.5；周线向下；市场状态risk-off；Tier-C（未过：signal,regime）"
+    },
+    {
+     "label": "NEAR (NEAR Protocol)",
+     "entry_price": 2.9631697542376605,
+     "entry_ts": "2026-12-08",
+     "score": 63.7,
+     "tier": "C",
+     "reason": "分数63.7（第5名）；RSI 43.3；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
      "label": "pudgy-penguins (trending)",
-     "entry_price": 0.0034369686522050147,
-     "entry_ts": "2026-12-07",
-     "score": 15.9,
+     "entry_price": 0.0033637431309309017,
+     "entry_ts": "2026-12-08",
+     "score": 14.9,
      "tier": "C",
-     "reason": "分数15.9（第44名）；看跌信号：MACD bearish cross；RSI 22.5；周线向下；市场状态risk-off；Tier-C（未过：rsi）"
+     "reason": "分数14.9（第45名）；看跌信号：Breakdown；RSI 23.0；周线向下；市场状态risk-off；Tier-C（未过：rsi）"
     },
     {
-     "label": "OKB (OKB)",
-     "entry_price": 75.88949818873454,
-     "entry_ts": "2026-12-07",
-     "score": 31.8,
+     "label": "lighter (trending)",
+     "entry_price": 1.8743854618992928,
+     "entry_ts": "2026-12-08",
+     "score": 22.5,
      "tier": "C",
-     "reason": "分数31.8（第26名）；看跌信号：Death cross；RSI 36.6；周线向下；市场状态risk-off；Tier-C（未过：score）"
+     "reason": "分数22.5（第37名）；看跌信号：Breakdown；RSI 30.0；周线向下；市场状态risk-off；Tier-C（未过：rsi）"
     },
     {
      "label": "BTC (Bitcoin)",
-     "entry_price": 47481.206015193995,
-     "entry_ts": "2026-12-07",
-     "score": 16.9,
+     "entry_price": 47352.08433101097,
+     "entry_ts": "2026-12-08",
+     "score": 15.8,
      "tier": "C",
-     "reason": "分数16.9（第43名）；RSI 25.6；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
+     "reason": "分数15.8（第44名）；RSI 25.5；周线向下；市场状态risk-off；Tier-C（未过：rsi,signal）"
     }
    ]
   },
@@ -73,23 +73,23 @@
      "entry_ts": "2026-12-07",
      "score": 72.5,
      "tier": "B",
-     "reason": "分数72.5（第49名）；看涨信号：MACD bullish cross；RSI 62.2；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数72.5（第54名）；看涨信号：MACD bullish cross；RSI 62.2；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
      "label": "AEE",
      "entry_price": 113.30999755859375,
      "entry_ts": "2026-12-07",
-     "score": 72.3,
+     "score": 72.4,
      "tier": "B",
-     "reason": "分数72.3（第50名）；看涨信号：Golden cross；RSI 55.1；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数72.4（第56名）；看涨信号：Golden cross；RSI 55.1；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
      "label": "VEEV",
      "entry_price": 280.9200134277344,
      "entry_ts": "2026-12-07",
-     "score": 72.1,
+     "score": 72.2,
      "tier": "B",
-     "reason": "分数72.1（第56名）；看涨信号：MACD bullish cross；RSI 48.5；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数72.2（第59名）；看涨信号：MACD bullish cross；RSI 48.5；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     }
    ],
    "shorts": [
@@ -97,40 +97,40 @@
      "label": "GS",
      "entry_price": 801.5,
      "entry_ts": "2026-12-07",
-     "score": 21.8,
+     "score": 22.2,
      "tier": "A",
-     "reason": "分数21.8（第433名）；看跌信号：MACD bearish cross；RSI 38.3；周线向下；市场状态risk-off"
+     "reason": "分数22.2（第432名）；看跌信号：MACD bearish cross；RSI 38.3；周线向下；市场状态risk-off"
     },
     {
      "label": "SMCI",
      "entry_price": 23.079999923706055,
      "entry_ts": "2026-12-07",
-     "score": 22.4,
+     "score": 22.6,
      "tier": "A",
-     "reason": "分数22.4（第429名）；看跌信号：Death cross；RSI 38.0；周线向下；市场状态risk-off"
+     "reason": "分数22.6（第427名）；看跌信号：Death cross；RSI 38.0；周线向下；市场状态risk-off"
     },
     {
      "label": "BAC",
      "entry_price": 46.540000915527344,
      "entry_ts": "2026-12-07",
-     "score": 24.0,
+     "score": 24.3,
      "tier": "A",
-     "reason": "分数24.0（第420名）；看跌信号：MACD bearish cross；RSI 32.1；周线向下；市场状态risk-off"
+     "reason": "分数24.3（第420名）；看跌信号：MACD bearish cross；RSI 32.1；周线向下；市场状态risk-off"
     }
    ]
   }
  },
  "winrate": {
   "crypto_long": {
-   "n": 480,
-   "win_rate": 25.0,
-   "avg_ret": -6.12,
+   "n": 488,
+   "win_rate": 24.6,
+   "avg_ret": -6.1,
    "insufficient": false
   },
   "crypto_short": {
-   "n": 519,
-   "win_rate": 80.5,
-   "avg_ret": 6.39,
+   "n": 527,
+   "win_rate": 80.8,
+   "avg_ret": 6.48,
    "insufficient": false
   },
   "stocks_long": {
