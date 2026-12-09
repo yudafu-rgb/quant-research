@@ -1,63 +1,63 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-09 12:30",
+ "data_asof": "2026-12-09 15:30",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "DD",
-   "entry_price": 158.24000549316406,
-   "entry_ts": "2026-12-09T12:30:00",
-   "score": 63.8,
-   "tier": "B",
-   "reason": "小时线分数63.8（第46名）；看涨信号：MACD bullish cross；RSI(14h) 53.0；日线向上；市场状态risk-off；Tier-B（未过：regime）"
-  },
-  {
    "label": "SPG",
-   "entry_price": 229.9600067138672,
-   "entry_ts": "2026-12-09T12:30:00",
-   "score": 63.7,
+   "entry_price": 230.375,
+   "entry_ts": "2026-12-09T15:30:00",
+   "score": 64.3,
    "tier": "B",
-   "reason": "小时线分数63.7（第50名）；看涨信号：MACD bullish cross；RSI(14h) 44.9；日线向上；市场状态risk-off；Tier-B（未过：regime）"
+   "reason": "小时线分数64.3（第28名）；看涨信号：MACD bullish cross；RSI(14h) 49.1；日线向上；市场状态risk-off；Tier-B（未过：regime）"
   },
   {
-   "label": "SHW",
-   "entry_price": 356.8699951171875,
-   "entry_ts": "2026-12-09T12:30:00",
-   "score": 61.1,
+   "label": "DPZ",
+   "entry_price": 368.260009765625,
+   "entry_ts": "2026-12-09T15:30:00",
+   "score": 64.1,
    "tier": "B",
-   "reason": "小时线分数61.1（第86名）；看涨信号：MACD bullish cross；RSI(14h) 47.9；日线向上；市场状态risk-off；Tier-B（未过：regime）"
+   "reason": "小时线分数64.1（第31名）；看涨信号：MACD bullish cross；RSI(14h) 61.5；日线向上；市场状态risk-off；Tier-B（未过：regime）"
+  },
+  {
+   "label": "DIS",
+   "entry_price": 132.35000610351562,
+   "entry_ts": "2026-12-09T15:30:00",
+   "score": 70.9,
+   "tier": "C",
+   "reason": "小时线分数70.9（第1名）；RSI(14h) 55.1；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "MSFT",
-   "entry_price": 458.1673889160156,
-   "entry_ts": "2026-12-09T12:30:00",
-   "score": 24.1,
+   "label": "MCHP",
+   "entry_price": 58.5,
+   "entry_ts": "2026-12-09T15:30:00",
+   "score": 24.7,
    "tier": "A",
-   "reason": "小时线分数24.1（第468名）；看跌信号：MACD bearish cross；RSI(14h) 42.4；日线向下；市场状态risk-off"
+   "reason": "小时线分数24.7（第450名）；看跌信号：MACD bearish cross；RSI(14h) 36.2；日线向下；市场状态risk-off"
   },
   {
-   "label": "ADBE",
-   "entry_price": 210.02000427246094,
-   "entry_ts": "2026-12-09T12:30:00",
-   "score": 17.2,
+   "label": "ADI",
+   "entry_price": 333.8399963378906,
+   "entry_ts": "2026-12-09T15:30:00",
+   "score": 26.6,
    "tier": "A",
-   "reason": "小时线分数17.2（第494名）；看跌信号：Breakdown；RSI(14h) 32.9；日线向下；市场状态risk-off"
+   "reason": "小时线分数26.6（第436名）；看跌信号：MACD bearish cross；RSI(14h) 34.6；日线向下；市场状态risk-off"
   },
   {
-   "label": "STT",
-   "entry_price": 160.44000244140625,
-   "entry_ts": "2026-12-09T12:30:00",
-   "score": 30.8,
+   "label": "KKR",
+   "entry_price": 91.8550033569336,
+   "entry_ts": "2026-12-09T15:30:00",
+   "score": 28.1,
    "tier": "A",
-   "reason": "小时线分数30.8（第425名）；看跌信号：MACD bearish cross；RSI(14h) 38.9；日线向下；市场状态risk-off"
+   "reason": "小时线分数28.1（第428名）；看跌信号：MACD bearish cross；RSI(14h) 34.6；日线向下；市场状态risk-off"
   }
  ],
  "kind": "v3-stocks",
- "report": "intraday_run_2026-12-09_1306.json",
- "published_at_toronto": "2026-12-09 13:08",
+ "report": "intraday_run_2026-12-09_1536.json",
+ "published_at_toronto": "2026-12-09 15:38",
  "winrate": {
   "long": {
    "n": 431,
