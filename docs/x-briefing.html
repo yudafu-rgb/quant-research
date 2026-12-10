@@ -135,6 +135,11 @@ details.bg-merge{margin:0 0 14px}
 .scenario-table{width:100%;border-collapse:collapse;font-size:14.5px}
 .scenario-table th,.scenario-table td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 .tag{display:inline-block;font-size:12.5px;border:1px solid var(--line);border-radius:20px;padding:1px 8px;margin:0 4px 2px 0;color:var(--muted);white-space:nowrap}
+.core-changes{margin:12px 0 4px}
+.core-changes h4{margin:0 0 4px;font-size:15px}
+.ledger-warn{border:1px solid var(--line);border-left:4px solid var(--mix);border-radius:12px;background:var(--mix-bg);padding:10px 16px;margin:14px 0;font-size:15px}
+.more-levels{margin:8px 0}
+.more-levels h4{margin:8px 0 2px;font-size:14.5px;color:var(--muted)}
 .chg-group{margin:6px 0}
 .chg-group h4{margin:6px 0 2px;font-size:15px}
 .method-table{width:100%;border-collapse:collapse;font-size:14.5px}
@@ -153,7 +158,7 @@ details.bg-merge{margin:0 0 14px}
 账号分七类：观点型（计入多空统计与预测台账）、事件型（交易所/做市商/公司公告，只当事件源）、数据型（链上与数据商，不当价位来源）、媒体型、宏观/技术背景、情绪型（只当散户情绪温度计）、背景（已降权）。多空统计只统计观点型账号。<br>
 历史预测命中只写可核实到日期和价位的记录，无法核实的写“暂无”。预测台账（见下方）按账号、发帖日、标的、方向、目标价、发帖时价格、目标距离%、窗口天数、规则、结果逐笔记录；命中率须结合目标距离%与窗口天数一起看，样本 n&lt;5 不排名。<br>
 “点评”为 Muse 对每条观点的专业判断（不超过 3 句），只评逻辑、证据和价位合理性，不构成买卖建议；无观点的行显示“—”。每条点评标注证据类型（链上数据 / 技术形态 / 纯叙事），点评里的判断应是可证伪的。<br>
-价格一律取整到美元（如 $59,244）；“现价”一律写作“页面生成时快照价”，并标明交易所（Binance US）、交易对与采样时间；时区写“多伦多时间（ET）”或“UTC”并解释（12 月为 EST，UTC-5）。</p>
+价格一律取整到美元（如 $59,244）；“现价”一律写作“页面生成时快照价”，并标明交易所（Binance US）、交易对与采样时间；时区统一写“多伦多时间”或“UTC”。</p>
 </details></details>
 <p id="status" class="note">正在读取仓库数据……</p>
 <p id="freshness" class="meta"></p>
@@ -172,7 +177,7 @@ details.bg-merge{margin:0 0 14px}
 <h3>口径</h3>
 <table class="method-table"><thead><tr><th>项目</th><th>口径</th></tr></thead><tbody>
 <tr><td>价格</td><td>Binance US，BTC/USDT 与 ETH/USDT；UTC 日线收盘（00:00–24:00 UTC）；“页面生成时快照价”是页面生成时刻的快照，不是实时保证价；价格取整到美元。</td></tr>
-<tr><td>时区</td><td>多伦多时间（ET）为当地墙钟时间（12 月为 EST，UTC-5）；UTC 日线与多伦多时间是不同窗口，跨日比较须先对齐。</td></tr>
+<tr><td>时区</td><td>多伦多时间为当地墙钟时间；UTC 日线与多伦多时间是不同窗口，跨日比较须先对齐。</td></tr>
 <tr><td>稳定币供应</td><td>DefiLlama。“较昨日”= 日序列快照相邻两日比较；“较上期”= 本页客观序列上期实时求和比较。两个窗口不同，不得直接相减或互相印证。</td></tr>
 <tr><td>ETF 资金流</td><td>Farside 最终分项为准。早期汇总（如 Lookonchain）可能未完全上报，与最终分项不一致时以 Farside 为准。七日合计 = 最近 7 个交易日之和（不是连续 7 个自然日）。连续流出天数按交易日计。</td></tr>
 <tr><td>预测市场</td><td>Polymarket 公开 Gamma API，每期现查。Yes 价即隐含概率（1¢ = 1%），是市场定价、不是客观概率；均为触及制市场，Binance 现货结算。12 月单月事件与 2026 全年市场是不同的市场，须分开看。</td></tr>
@@ -295,20 +300,31 @@ function statusBadge(r){
   if(r.time_unverified) h += '<span class="badge mix">时间待核实</span>';
   return h;
 }
-/* 来源与时间标注：补录行分开标原帖时间与本期转引时间，其余行标帖子时间 */
-function srcNote(r, runDate){
+/* 来源合并一行：来源档 + 核实状态 + 时间 + 链接（保留原帖直链/媒体转引/二次转引三档区分） */
+function srcLine(r, runDate){
+  const v = r.view || "";
+  let tier = "", srcName = "";
+  const m2 = v.match(/^（转引自([^）]*?)，经([^）]+?)）/);
+  const m1 = v.match(/^（转引自([^）]+?)）/);
+  if(m2){ tier = "二次转引"; srcName = "转引自 " + m2[1].split(/[，、]/)[0] + "，经 " + m2[2].split(/[，、]/)[0]; }
+  else if(m1){ tier = "媒体转引"; srcName = m1[1].split(/[，、]/)[0] + " 转引"; }
+  else if(r.source_type === "原帖"){ tier = "原帖直链"; srcName = "原帖直链"; }
+  else if(r.source_type === "API"){ tier = "API 直取"; srcName = "API 直取"; }
+  else if(r.source_type === "新闻转引"){ tier = "媒体转引"; srcName = "媒体转引"; }
+  else { tier = "来源未注明"; srcName = "来源未注明"; }
+  const parts = ["来源：" + esc(srcName) + (tier === "二次转引" ? "（二次转引）" : "")];
+  if(tier === "媒体转引" || tier === "二次转引") parts.push("原帖未核实");
   const st = rowStatus(r);
-  const parts = [];
-  if(st === "补录"){
-    parts.push("原帖 " + esc(r.orig_date || r.video_date || "日期未注明") + " · 本期转引 " + esc(runDate));
-  } else if(r.video_date){
-    parts.push("帖子时间 " + esc(r.video_date));
-  }
+  if(r.time_unverified) parts.push("原帖时间未核实");
+  else if(st === "补录") parts.push("原帖 " + esc(r.orig_date || r.video_date || "日期未注明") + " · 本期转引 " + esc(runDate));
+  else if(r.orig_date) parts.push("原帖日期 " + esc(r.orig_date));
+  else if(r.video_date) parts.push("帖子时间 " + esc(r.video_date));
+  let h = '<div class="src-note">' + parts.join("｜");
   if(r.video_url){
     const label = r.source_type === "原帖" ? "原帖链接" : (r.source_type === "API" ? "数据源" : "转引来源");
-    parts.push('<a href="' + esc(r.video_url) + '" target="_blank" rel="noopener">' + label + '</a>');
+    h += '｜<a href="' + esc(r.video_url) + '" target="_blank" rel="noopener">' + label + '</a>';
   }
-  return parts.length ? '<div class="src-note">' + parts.join(" · ") + '</div>' : "";
+  return h + '</div>';
 }
 /* 价格对照表：UTC 日线收盘 / 盘中快照 / 数据更新时间（两币同一口径，时区写清） */
 function priceTable(btc, eth){
@@ -322,20 +338,23 @@ function priceTable(btc, eth){
     + '<tr><td>UTC 日线收盘</td>' + cell(btc, "close") + cell(eth, "close") + '</tr>'
     + '<tr><td>页面生成时快照价</td>' + cell(btc, "snap") + cell(eth, "snap") + '</tr>'
     + '<tr><td>数据更新时间</td><td colspan="2">' + esc(upd) + (upd.indexOf("多伦多") >= 0 ? "" : "（多伦多时间）") + '</td></tr>'
-    + '</tbody></table><p class="note">价格：Binance US，BTC/USDT 与 ETH/USDT；页面生成时快照价不是实时保证价；价格取整到美元（四舍五入）。时间：多伦多时间（ET）为当地墙钟时间（12 月为 EST，UTC-5）；UTC 日线指 00:00–24:00 UTC。</p></section>';
+    + '</tbody></table><p class="note">价格：Binance US，BTC/USDT 与 ETH/USDT；页面生成时快照价不是实时保证价；价格取整到美元（四舍五入）。时间统一用多伦多时间；UTC 日线指 00:00–24:00 UTC。</p></section>';
 }
-/* 价位梯子：档位从当期数据取（PM 最近档 + watch/market 里的关键价位），范围跟现价自动调；太远的档进图外说明 */
+/* 价位梯子：档位从当期数据取（PM 最近档 + watch/market 里的关键价位），范围跟现价自动调；
+   按性质分类：市场结构位 / 账号观点位 / 预测市场档位 / 链上参考位 / 其他关键位（分类只依据现有文本推断，推断不出归其他）；
+   图上只留 3–5 个最重要位，其余进可展开的「更多关键位」 */
+const LEVEL_CATS = {struct:"市场结构位", view:"账号观点位", pm:"预测市场档位", chain:"链上参考位", other:"其他关键位"};
 function ladderLevels(last){
   const snap = last.prices.btc.snapshot;
   const cands = [];
-  function push(p, label, prio){
+  function push(p, label, prio, cat){
     if(p == null || isNaN(p)) return;
     p = Number(p);
     if(p < snap * 0.5 || p > snap * 2) return; /* 低于半价的都是 ETH 价或资金额，不是 BTC 档位 */
     if(Math.abs(p - snap) < 150) return; /* 离现价太近会与现价字重叠 */
-    cands.push({p:p, label:label, prio:prio});
+    cands.push({p:p, label:label, prio:prio, cat:cat || "other"});
   }
-  /* PM BTC 12月（单月市场）：离现价最近的上/下档；旧期 11月行作回退 */
+  /* PM BTC 12月（单月市场）：离现价最近的上/下档；旧期 11月行作回退。PM 档位是预测市场结算档位，不是技术支撑/阻力 */
   const pmBtc = (last.table_rows || []).find(r=>r.channel === "Polymarket BTC 12月")
     || (last.table_rows || []).find(r=>r.channel === "Polymarket BTC 11月");
   if(pmBtc){
@@ -347,10 +366,11 @@ function ladderLevels(last){
       if(k[0] === "↑" && v >= snap && (up == null || v < up)) up = v;
       if(k[0] === "↓" && v <= snap && (down == null || v > down)) down = v;
     });
-    if(up != null) push(up, "PM 11月上档", 2);
-    if(down != null) push(down, "PM 11月下档", 2);
+    if(up != null) push(up, "PM 上行档位", 2, "pm");
+    if(down != null) push(down, "PM 下行档位", 2, "pm");
   }
-  /* watch 与 market 文本里的关键价位：按前后文给短标签 */
+  /* watch 与 market 文本里的关键价位：按前后文给短标签与分类 */
+  const ACCOUNT_RE = /Ted|Ali|Poppe|Rekt|Daan|Woo|Thorn|Phyrex|Glassnode|CryptoQuant/;
   const texts = [(last.prices && last.prices.btc ? (last.prices.btc.watch || "") : ""), (last.market || "")];
   texts.forEach(t=>{
     const re = /\$([\d,]+(?:\.\d+)?)/g; let m;
@@ -358,56 +378,60 @@ function ladderLevels(last){
       const v = Number(m[1].replace(/,/g, ""));
       const before = t.slice(Math.max(0, m.index - 12), m.index);
       const after = t.slice(m.index + m[0].length, m.index + m[0].length + 10);
+      const ctx = t.slice(Math.max(0, m.index - 30), m.index + m[0].length + 15);
       if(/^万|亿/.test(after)) continue; /* $8,496万、$5.697亿这类资金额不是价位 */
       if(/收(盘)?\s*(BTC|ETH)?\s*$/.test(before)) continue; /* 收盘价不是档位（收复位不受影响） */
       if(/[↑↓]/.test(before.slice(-3))) continue; /* 文中提到的 PM 档位已由 PM 表覆盖 */
-      let label = "关键位", prio = 3;
-      if(/200\s*周均线/.test(before)){ label = "200 周均线"; prio = 1; }
-      else if(/实现价/.test(before)){ label = "实现价"; prio = 1; }
+      let label = "关键位", prio = 3, cat = "other";
+      if(/实现价/.test(before)){ label = "已实现价格"; prio = 1; cat = "chain"; }
+      else if(/200\s*周均线/.test(before)){ label = "200 周均线"; prio = 1; cat = "struct"; }
+      else if(/盘中低|近期低点|前低/.test(before + after)){ label = "近期低点"; cat = "struct"; }
+      else if(/收盘低/.test(after)){ label = "收盘低"; cat = "struct"; }
+      else if(/盘中高|近期高点|前高/.test(before + after)){ label = "近期高点"; cat = "struct"; }
       else if(/收复/.test(before)){ label = "收复位"; }
       else if(/守住/.test(before)){ label = "守住位"; }
       else if(/失守|跌破/.test(before)){ label = "失守位"; }
       else if(/接货|更高低点/.test(before + after)){ label = "接货区"; }
       else if(/阻力/.test(before)){ label = "阻力"; }
       else if(/支撑/.test(before)){ label = "支撑"; }
-      else if(/收盘低/.test(after)){ label = "收盘低"; }
-      else if(/盘中低/.test(before)){ label = "近期低点"; }
-      push(v, label, prio);
+      if(cat === "other" && ACCOUNT_RE.test(ctx)) cat = "view";
+      push(v, label, prio, cat);
     }
   });
   /* 去重：同一档（$50 内）只留 prio 最小的 */
   cands.sort((a,b)=> a.prio - b.prio || Math.abs(a.p - snap) - Math.abs(b.p - snap));
   const uniq = [];
   cands.forEach(c=>{ if(!uniq.some(k=>Math.abs(k.p - c.p) < 50)) uniq.push(c); });
-  /* 只取现价 ±15% 内的档位，其余进图外说明 */
+  /* 只取现价 ±15% 内的档位，其余进图外「更多关键位」 */
   const lo = snap * 0.85, hi = snap * 1.15;
   const outside = [];
   let pool = [];
   uniq.forEach(c=>{
     if(c.p >= lo && c.p <= hi) pool.push(c);
-    else outside.push(c.label + " " + fmtMoney(c.p));
+    else outside.push({cat:c.cat, text:c.label + " " + fmtMoney(c.p)});
   });
   pool.sort((a,b)=>a.p - b.p);
-  /* 相邻档位 <$600 时合并成区间档 */
+  /* 相邻档位 <$600 且同类时合并成区间档（跨类不合并，避免把 PM 档位标成支撑/阻力） */
   const merged = [];
   pool.forEach(c=>{
     const prevM = merged[merged.length - 1];
-    if(prevM && c.p - prevM.hi < 600){
+    if(prevM && prevM.cat === c.cat && c.p - prevM.hi < 600){
       prevM.hi = c.p;
       prevM.p = (prevM.lo + prevM.hi) / 2;
       prevM.label = fmtMoney(prevM.lo) + "–" + fmtMoney(prevM.hi).replace("$", "");
       if(prevM.who.indexOf(c.label) < 0) prevM.who += " · " + c.label;
     } else {
-      merged.push({lo:c.p, hi:c.p, p:c.p, label:fmtMoney(c.p), who:c.label});
+      merged.push({lo:c.p, hi:c.p, p:c.p, label:fmtMoney(c.p), who:c.label, cat:c.cat});
     }
   });
-  /* 角色：实现价是条件位（虚线），其余按现价上下分支撑/阻力；文字标签与颜色同时标 */
+  /* 角色：已实现价格是链上参考位（虚线），PM 是预测市场档位（不标支撑/阻力），其余按现价上下分支撑/阻力 */
   function kindOf(m){
-    if(m.who.indexOf("实现价") >= 0) return "cond";
+    if(m.cat === "chain") return "cond";
+    if(m.cat === "pm") return "pm";
     return m.p < snap ? "support" : "resist";
   }
-  let levels = merged.map(m=>({p:m.p, label:m.label, who:m.who, kind:kindOf(m), lo:m.lo, hi:m.hi}));
-  levels.push({p:snap, label:"页面生成时快照价 " + fmtMoney(snap), who:"最新快照" + (last.prices.btc.snapshot_time ? "（" + last.prices.btc.snapshot_time + "）" : ""), cur:true, kind:"cur", lo:snap, hi:snap});
+  let levels = merged.map(m=>({p:m.p, label:m.label, who:m.who, cat:m.cat, kind:kindOf(m), lo:m.lo, hi:m.hi}));
+  levels.push({p:snap, label:"页面生成时快照价 " + fmtMoney(snap), who:"最新快照" + (last.prices.btc.snapshot_time ? "（" + last.prices.btc.snapshot_time + "）" : ""), cur:true, kind:"cur", cat:"cur", lo:snap, hi:snap});
   levels.sort((a,b)=>a.p - b.p);
   function minGap(ls){
     let g = Infinity;
@@ -419,11 +443,11 @@ function ladderLevels(last){
     levels.forEach((l,i)=>{ if(!l.cur && Math.abs(l.p - snap) > far){ far = Math.abs(l.p - snap); idx = i; } });
     if(idx < 0) return false;
     const d = levels.splice(idx, 1)[0];
-    outside.push(d.who + " " + d.label);
+    outside.push({cat:d.cat, text:d.who + " " + d.label});
     return true;
   }
-  while(levels.length > 7 && dropFarthest()){}
-  while(levels.length > 3 && minGap(levels) < 450 && dropFarthest()){}
+  while(levels.length > 6 && dropFarthest()){} /* 图上最多 5 个关键位 + 快照价 */
+  while(levels.length > 4 && minGap(levels) < 300 && dropFarthest()){}
   return {levels:levels, outside:outside};
 }
 function priceLadderSvg(snapshot, snapTime, last){
@@ -438,18 +462,20 @@ function priceLadderSvg(snapshot, snapTime, last){
   MIN -= pad; MAX += pad;
   const y = p => TOP + (MAX - p) / (MAX - MIN) * (H - TOP - BOT);
   let g = '<line x1="200" y1="' + y(levels[0].p) + '" x2="200" y2="' + y(levels[levels.length - 1].p) + '" stroke="#e7e2d6" stroke-width="2"/>';
-  const KIND_COL = {support:"#2563eb", resist:"#d97706", cond:"#6b7280", cur:"#1d4ed8"};
-  const KIND_TXT = {support:"支撑", resist:"阻力", cond:"条件位"};
+  const KIND_COL = {support:"#2563eb", resist:"#d97706", cond:"#6b7280", pm:"#7c3aed", cur:"#1d4ed8"};
+  const KIND_TXT = {support:"支撑", resist:"阻力", cond:"链上参考位", pm:"预测市场档位"};
   levels.forEach(l=>{
     const yy = y(l.p);
     const col = KIND_COL[l.kind] || "#5a6572";
-    const who = (l.cur ? "" : (KIND_TXT[l.kind] ? KIND_TXT[l.kind] + " · " : "")) + l.who + (l.kind === "cond" ? "（条件情景，非预测）" : "");
+    const who = (l.cur ? "" : (KIND_TXT[l.kind] ? KIND_TXT[l.kind] + " · " : "")) + l.who
+      + (l.kind === "cond" ? "（链上成本参考位，非固定阻力）" : "")
+      + (l.kind === "pm" ? "（结算档位，非技术支撑/阻力）" : "");
     if(l.lo < l.hi){
       /* 区间档画成带：上下沿实线、中间浅色填充 */
       g += '<rect x="190" y="' + y(l.hi) + '" width="20" height="' + Math.max(2, y(l.lo) - y(l.hi)) + '" fill="' + col + '" opacity="0.18"/>';
       g += '<line x1="188" y1="' + y(l.hi) + '" x2="212" y2="' + y(l.hi) + '" stroke="' + col + '" stroke-width="2"/>';
       g += '<line x1="188" y1="' + y(l.lo) + '" x2="212" y2="' + y(l.lo) + '" stroke="' + col + '" stroke-width="2"/>';
-    } else if(l.kind === "cond"){
+    } else if(l.kind === "cond" || l.kind === "pm"){
       g += '<line x1="188" y1="' + yy + '" x2="212" y2="' + yy + '" stroke="' + col + '" stroke-width="2" stroke-dasharray="4 3"/>';
       g += '<circle cx="200" cy="' + yy + '" r="5" fill="#fff" stroke="' + col + '" stroke-width="2" stroke-dasharray="3 2"/>';
     } else {
@@ -461,8 +487,15 @@ function priceLadderSvg(snapshot, snapTime, last){
   });
   const aria = "价位梯子：" + levels.map(l=>l.label).join("、");
   let svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" style="max-width:900px" role="img" aria-label="' + esc(aria) + '">' + g + '</svg>';
-  svg += '<p class="note">图例：实线＝页面生成时快照价；蓝色＝支撑；橙色＝阻力；虚线＝条件位（条件情景，非预测）；色块＝区间带。来源：本期预测市场档位与 watch / 市场摘要里的关键位；更新 ' + esc(last.run_toronto || "") + '（多伦多）。</p>';
-  if(lv.outside && lv.outside.length) svg += '<p class="note">图外关键位：' + lv.outside.map(o=>esc(o)).join("；") + '。</p>';
+  svg += '<p class="note">图例：实线＝页面生成时快照价；蓝色＝支撑；橙色＝阻力；紫色虚线＝预测市场结算档位（不是技术支撑/阻力）；灰色虚线＝链上参考位（如已实现价格，是成本/估值参考，不是固定阻力）；色块＝区间带。来源：本期预测市场档位与 watch / 市场摘要里的关键位；更新 ' + esc(last.run_toronto || "") + '（多伦多时间）。</p>';
+  if(lv.outside && lv.outside.length){
+    const byCat = {};
+    lv.outside.forEach(o=>{ (byCat[o.cat] = byCat[o.cat] || []).push(o.text); });
+    svg += '<details class="acc-details more-levels"><summary>更多关键位（图外 ' + lv.outside.length + ' 个，点击展开）</summary>'
+      + ["struct","view","pm","chain","other"].filter(c=>byCat[c]).map(c=>
+          '<h4>' + LEVEL_CATS[c] + '</h4><p class="note">' + byCat[c].map(t=>esc(t)).join("；") + '。</p>').join("")
+      + '</details>';
+  }
   return svg;
 }
 /* 从 watch 文本取守住/收复价位：守住取最低一档，收复取最低一档 */
@@ -514,6 +547,17 @@ const DERIVED_JUDGMENTS = {
   }
 };
 
+/* 今日核心变化：market 上首屏（新期为价格/资金/分歧三条，旧期为市场摘要）；按换行/分号拆条目 */
+function coreChangesHtml(last){
+  const text = last.market
+    || [last.btc_summary, last.eth_summary, last.consensus, last.divergence].filter(Boolean).join("\n");
+  if(!text) return "";
+  let items = text.split("\n").map(t=>t.trim()).filter(Boolean);
+  if(items.length === 1) items = items[0].split("；").map(t=>t.trim()).filter(Boolean);
+  if(!items.length) return "";
+  return '<div class="core-changes"><h4>今日核心变化</h4><ul class="trio-list">'
+    + items.map(it=>"<li>" + markNums(it) + "</li>").join("") + '</ul></div>';
+}
 /* 今日速读：本期判断 + 置信度 + 关键价格 + 主要因素 + 关键失效条件（全部从本期数据取） */
 function judgmentHtml(last){
   const j = last.judgment || DERIVED_JUDGMENTS[last.run_toronto];
@@ -538,14 +582,9 @@ function judgmentHtml(last){
       + (derived ? '<div class="v-row"><span class="v-label">标注</span><span>参考判断（改版前无结构化字段，由本期数据整理）。</span></div>' : '')
       + '</div>';
   }
-  h += '<div class="price-strip">'
-    + '<span>BTC 页面生成时快照价 <b>' + (btc && btc.snapshot != null ? fmtMoney(btc.snapshot) : "—") + '</b>（' + esc((btc && btc.snapshot_time) || "") + '，Binance US）</span>'
-    + '<span>BTC ' + esc((btc && btc.close_label) || "日收") + ' <b>' + (btc && btc.close != null ? fmtMoney(btc.close) : "—") + '</b></span>'
-    + '<span>ETH 页面生成时快照价 <b>' + (eth && eth.snapshot != null ? fmtMoney(eth.snapshot) : "—") + '</b></span>'
-    + '<span>ETH ' + esc((eth && eth.close_label) || "日收") + ' <b>' + (eth && eth.close != null ? fmtMoney(eth.close) : "—") + '</b></span>'
-    + '</div>';
   h += '<div class="v-row"><span class="v-label">新增观点帖</span><span>' + newView + ' 条；不代表账号整体立场或市场多空比例。本窗口观点型多空：' + bull + ' 多 / ' + bear + ' 空。</span></div>';
   if(last.lede) h += '<p>' + markNums(last.lede) + '</p>';
+  h += coreChangesHtml(last);
   h += '<div class="v-disclaimer">以上为 X 帖子观点与公开数据汇总，仅供资讯参考，不构成交易建议。</div></section>';
   return h;
 }
@@ -580,7 +619,7 @@ function changesGroupsHtml(changes){
   return '<section><h3>比上一期变了什么</h3>' + parts.join("") + '</section>';
 }
 
-/* 情景表：触发条件 / 可能含义 / 失效条件 / 来源与有效期 */
+/* 情景表：类型 / 触发条件 / 可能含义 / 失效条件 / 来源与有效期（旧期无 type 显示 —） */
 function scenarioRows(last){
   const j = last.judgment || DERIVED_JUDGMENTS[last.run_toronto];
   return j && j.scenarios ? j.scenarios : [];
@@ -588,8 +627,8 @@ function scenarioRows(last){
 function scenarioTableHtml(last){
   const rows = scenarioRows(last);
   if(!rows.length) return "";
-  return '<section><h3>情景表</h3><table class="scenario-table"><thead><tr><th>若……（触发条件）</th><th>则需要关注……（可能含义）</th><th>失效条件</th><th>来源与有效期</th></tr></thead><tbody>'
-    + rows.map(r=>"<tr><td>" + esc(r.cond) + "</td><td>" + esc(r.meaning) + "</td><td>" + esc(r.invalid) + "</td><td>" + esc(r.src) + "；" + esc(r.valid) + "</td></tr>").join("")
+  return '<section><h3>情景表</h3><table class="scenario-table"><thead><tr><th>类型</th><th>若……（触发条件）</th><th>则需要关注……（可能含义）</th><th>失效条件</th><th>来源与有效期</th></tr></thead><tbody>'
+    + rows.map(r=>"<tr><td>" + esc(r.type || "—") + "</td><td>" + esc(r.cond) + "</td><td>" + esc(r.meaning) + "</td><td>" + esc(r.invalid) + "</td><td>" + esc(r.src) + "；" + esc(r.valid) + "</td></tr>").join("")
     + '</tbody></table><p class="note">情景表不是预测：触发条件未出现时不成立；出现后也只是“需要关注”，不是必然发生。</p></section>';
 }
 
@@ -685,29 +724,6 @@ function accCell(r, acc){
   }
   return "待验证（" + a.pending + "）";
 }
-/* 来源链路三档：view 文首“（转引自A，经B）”为二次转引；“（转引自A）”为媒体转引；其余按 source_type */
-function srcTierLine(r){
-  const v = r.view || "";
-  let tier = "", chain = "";
-  const m2 = v.match(/^（转引自([^）]*?)，经([^）]+?)）/);
-  const m1 = v.match(/^（转引自([^）]+?)）/);
-  if(m2){ tier = "二次转引"; chain = "转引自 " + m2[1] + "，经 " + m2[2]; }
-  else if(m1){ tier = "媒体转引"; chain = "转引自 " + m1[1]; }
-  else if(r.source_type === "原帖") tier = "原帖直链";
-  else if(r.source_type === "API") tier = "API 直取";
-  else if(r.source_type === "新闻转引") tier = "媒体转引";
-  else tier = "来源未注明";
-  let h = '<div class="note">来源档：' + tier;
-  if(chain) h += '（' + esc(chain) + '）';
-  if(tier === "媒体转引" || tier === "二次转引") h += '；转引内容已降权';
-  h += '。</div>';
-  return h;
-}
-function verifyLine(r){
-  if(r.time_unverified) return '<div class="note">核实状态：发布时间未核实。</div>';
-  if(r.orig_date) return '<div class="note">核实状态：原帖日期 ' + esc(r.orig_date) + '。</div>';
-  return "";
-}
 /* 账号卡片：徽章＋一句话＋价位＋窗口 */
 function accCard(r, runDate, acc){
   const st = rowStatus(r);
@@ -715,7 +731,7 @@ function accCard(r, runDate, acc){
   return '<article class="acc-card acc-row" data-status="' + st + '">'
     + '<div class="card-badges">' + roleBadge(r) + srcBadge(r) + (isViewRole(r) || (r.role || "") === "情绪型" ? stanceBadge(r.stance) : "") + statusBadge(r) + '</div>'
     + '<div class="card-head"><span class="card-name">' + esc(r.channel) + '</span><span class="card-cat">' + esc(r.category) + ' · ' + esc(r.focus) + '</span></div>'
-    + '<div class="card-view">' + viewHtml(r) + srcNote(r, runDate) + '</div>' + srcTierLine(r) + verifyLine(r)
+    + '<div class="card-view">' + viewHtml(r) + '</div>' + srcLine(r, runDate)
     + '<div class="card-foot"><span>' + markNums(r.comment || "—") + evTag + '</span><span class="card-acc">历史预测命中：' + accCell(r, acc) + '</span></div>'
     + '</article>';
 }
@@ -878,12 +894,73 @@ function freshnessHtml(runToronto){
     return '最近一期距现在 ' + h + (stale ? ' <span class="stale">（已超过 14 小时未更新，最新一期可能未推送）</span>' : '');
   }catch(e){ return ""; }
 }
+/* 预测台账渲染：顶部醒目提示 + 折叠明细（样本数=已判定+待验证，时间范围取自逐笔发帖日） */
+function ledgerHtml(lj){
+let lh = "";
+const dateRange = {};
+(lj.predictions || []).forEach(p=>{
+  if(!p.account || !p.post_date) return;
+  const r = dateRange[p.account] || (dateRange[p.account] = {min:p.post_date, max:p.post_date});
+  if(p.post_date < r.min) r.min = p.post_date;
+  if(p.post_date > r.max) r.max = p.post_date;
+});
+const rangeTxt = a => { const r = dateRange[a.account]; return r ? (r.min === r.max ? r.min : r.min + " 至 " + r.max) : "—"; };
+const sampleTxt = a => (a.resolved + a.pending) + " 条";
+const sv = lj.summary_view, sd = lj.summary_data;
+if(sv) lh += "<p>观点型账号累计 " + sv.claims + " 条预测：" + sv.hits + " 命中 / " + sv.misses + " 未命中 / " + sv.pending + " 待验证。实际命中率 " + (sv.observed_hit_rate_pct == null ? "—" : sv.observed_hit_rate_pct + "%") + "，期望命中率 " + (sv.expected_hit_rate_pct == null ? "—" : sv.expected_hit_rate_pct + "%") + "（发帖前 30 日波动率、无漂移随机游走估算），超额 " + (sv.excess_pp == null ? "—" : (sv.excess_pp > 0 ? "+" : "") + sv.excess_pp + " 个百分点") + "。样本 n&lt;5 不排名；数据型与事件型分口径、不参与观点排名。</p>";
+if(sv && sv.touch && sv.hold) lh += "<p>触及型 " + sv.touch.claims + " 条：实际 " + (sv.touch.observed_hit_rate_pct == null ? "—" : sv.touch.observed_hit_rate_pct + "%") + " / 期望 " + (sv.touch.expected_hit_rate_pct == null ? "—" : sv.touch.expected_hit_rate_pct + "%") + "，超额 " + (sv.touch.excess_pp == null ? "—" : (sv.touch.excess_pp > 0 ? "+" : "") + sv.touch.excess_pp + " 个百分点") + "；守住型 " + sv.hold.claims + " 条：实际 " + (sv.hold.observed_hit_rate_pct == null ? "—" : sv.hold.observed_hit_rate_pct + "%") + " / 期望 " + (sv.hold.expected_hit_rate_pct == null ? "—" : sv.hold.expected_hit_rate_pct + "%") + "，超额 " + (sv.hold.excess_pp == null ? "—" : (sv.hold.excess_pp > 0 ? "+" : "") + sv.hold.excess_pp + " 个百分点") + "。触及型与守住型判定规则不同，不可比。</p>";
+if(sd) lh += "<p>数据/事件型账号另计 " + sd.claims + " 条：" + sd.hits + " 命中 / " + sd.misses + " 未命中 / " + sd.pending + " 待验证（不参与观点排名）。</p>";
+if(lj.sentiment_only && lj.sentiment_only.length) lh += "<p class=\"note\">只当情绪、不计分（" + lj.sentiment_only.length + " 条）：" + lj.sentiment_only.map(p=>esc(p.account) + " " + esc(p.target_text)).join("；") + "。</p>";
+if(lj.excluded && lj.excluded.length) lh += "<p class=\"note\">已剔除（" + lj.excluded.length + " 条）：" + lj.excluded.map(p=>esc(p.account) + " " + esc(p.target_text) + "（" + esc(p.exclude_reason || "") + "）").join("；") + "。</p>";
+if(lj.method) lh += "<p class=\"note\">方法：" + esc(lj.method) + "</p>";
+if(lj.note) lh += "<p class=\"note\">" + esc(lj.note) + "</p>";
+if(lj.accounts && lj.accounts.length){
+  lh += "<div class=\"scroll\"><table><thead><tr><th>账号</th><th>样本数</th><th>时间范围</th><th>已判定</th><th>命中率</th><th>期望命中率</th><th>超额</th><th>平均距离%</th><th>平均窗口</th><th>待验证</th></tr></thead><tbody>"
+    + lj.accounts.map(a=>"<tr><td>" + esc(a.account) + "</td><td>" + sampleTxt(a) + "</td><td>" + esc(rangeTxt(a)) + "</td><td>" + a.hits + "/" + a.resolved + "</td><td>" + (a.hit_rate_pct == null ? "—" : a.hit_rate_pct + "%") + "</td><td>" + (a.expected_hit_rate_pct == null ? "—" : a.expected_hit_rate_pct + "%") + "</td><td>" + (a.excess_pp == null ? "—" : (a.excess_pp > 0 ? "+" : "") + a.excess_pp + "pp") + "</td><td>" + (a.avg_distance_pct == null ? "—" : a.avg_distance_pct + "%") + "</td><td>" + (a.avg_window_days == null ? "—" : a.avg_window_days + " 天") + "</td><td>" + a.pending + "</td></tr>").join("")
+    + "</tbody></table></div>";
+}
+if(lj.data_accounts && lj.data_accounts.length){
+  lh += "<h3>数据/事件型账号（分口径，不排名）</h3><div class=\"scroll\"><table><thead><tr><th>账号</th><th>类别</th><th>样本数</th><th>时间范围</th><th>已判定</th><th>命中率</th><th>期望命中率</th><th>超额</th><th>待验证</th></tr></thead><tbody>"
+    + lj.data_accounts.map(a=>"<tr><td>" + esc(a.account) + "</td><td>" + esc(a.role) + "</td><td>" + sampleTxt(a) + "</td><td>" + esc(rangeTxt(a)) + "</td><td>" + a.hits + "/" + a.resolved + "</td><td>" + (a.hit_rate_pct == null ? "—" : a.hit_rate_pct + "%") + "</td><td>" + (a.expected_hit_rate_pct == null ? "—" : a.expected_hit_rate_pct + "%") + "</td><td>" + (a.excess_pp == null ? "—" : (a.excess_pp > 0 ? "+" : "") + a.excess_pp + "pp") + "</td><td>" + a.pending + "</td></tr>").join("")
+    + "</tbody></table></div>";
+}
+if(lj.sentiment_series && lj.sentiment_series.length){
+  lh += "<h3>多空情绪时间序列（仅观点型账号）</h3><p class=\"note\">每期看多 / 看空账号数（仅发帖 3 天内的新观点，过期背景观点不计）。“极端一致是反向指标”只是假设，尚未验证，仅供参考。</p>";
+  lh += '<svg viewBox="0 0 900 170" width="100%" style="max-width:900px;background:#fff;border:1px solid var(--line);border-radius:10px" role="img" aria-label="多空情绪时间序列">'
+    + sentimentSvg(lj.sentiment_series) + '</svg>';
+}
+if(lj.predictions && lj.predictions.length){
+  const srcCounts = {};
+  lj.predictions.forEach(p=>{ srcCounts[p.source_type || "未注明"] = (srcCounts[p.source_type || "未注明"] || 0) + 1; });
+  const srcNote = Object.keys(srcCounts).map(k=>srcCounts[k] + " 条" + k).join("、");
+  lh += "<details class=\"acc-details\"><summary>逐笔预测记录（" + lj.predictions.length + " 条，点击展开）</summary><div class=\"scroll\"><table><thead><tr><th>账号</th><th>发帖日</th><th>标的</th><th>方向</th><th>类型</th><th>目标价</th><th>发帖时价格</th><th>距离%</th><th>窗口</th><th>期望命中率</th><th>结果</th></tr></thead><tbody>"
+    + lj.predictions.map(p=>"<tr><td>" + esc(p.account) + "</td><td>" + esc(p.post_date) + "</td><td>" + esc(p.asset) + "</td><td>" + esc(p.direction) + "</td><td>" + esc(p.kind) + "</td><td>" + esc(p.target_text) + "</td><td>" + (p.price_at_post == null ? "—" : fmtMoney(p.price_at_post)) + "</td><td>" + (p.distance_pct == null ? "—" : (p.distance_pct > 0 ? "+" : "") + p.distance_pct + "%") + "</td><td>" + (p.window_days == null ? "—" : p.window_days + " 天") + "</td><td>" + (p.expected_hit_pct == null ? "—" : p.expected_hit_pct + "%") + "</td><td>" + (OUTCOME[p.outcome] || esc(p.outcome)) + "</td></tr>").join("")
+    + "</tbody></table></div><p class=\"note\">来源构成：" + esc(srcNote) + "。判定规则见上方说明；发帖时价格为发帖当日收盘价（发帖时刻未核实，小时价无法取）。</p></details>";
+}
+if(lj.generated_at) lh += "<p class=\"note\">台账更新于 " + esc(lj.generated_at) + "。</p>";
+/* 台账默认折叠：summary 行从 ledger 的 summary 动态读数 */
+const s = lj.summary;
+let sumLine = "预测台账加载失败";
+if(s){
+  const ex = s.excess_pp;
+  const exStr = ex == null ? "—" : (ex > 0 ? "+" : (ex < 0 ? "−" : "")) + Math.abs(ex) + "pp";
+  sumLine = "已判定 " + s.resolved + " 条｜命中率 " + (s.observed_hit_rate_pct == null ? "—" : s.observed_hit_rate_pct + "%") + "｜与基准差 " + exStr.replace("pp", " 个百分点") + "（点击展开，含期望命中率说明）";
+}
+let methodLine = "";
+if(lj.summary){
+  const s = lj.summary;
+  methodLine = "<p class=\"note\">区间判断、分批建仓区与条件式判断（如“站上 X 看 Y、跌破则看 Z”）不纳入命中率：目标不唯一或触发条件未定，无法按统一规则判定是否触及，只作背景记录、不计分。</p>"
+        + "<p><b>方法：</b>统计对象只计观点型账号（数据/事件型分口径，不参与观点排名）；样本：已判定 " + s.resolved + " 条、待验证 " + s.pending + " 条；命中定义：原帖发布后 7 天窗口内触及目标价，支撑位守住算命中、跌破算未命中；基准：无漂移随机游走期望（发帖前 30 日波动率估算）；样本小（全部账号 n&lt;10），不得排名、不得用于调仓；不同目标价、期限和概率的预测不适合只用单一命中率比较。</p>";
+}
+return '<div class="ledger-warn"><b>注意：</b>命中率仅是按统一规则回看目标触及情况，不代表风险调整后的预测能力，也不用于账号排名。</div>'
+    + '<details class="acc-details"><summary>' + sumLine + '</summary>' + methodLine + lh + '</details>';
+}
 (async function(){
   try{
     const txt = await getText(RAW + "results/x_briefing_history.jsonl");
     if(!txt.trim()){
       document.getElementById("status").textContent = "确实没有记录：仓库里还没有已上传的简报，下一期推送后会自动显示。";
-      document.getElementById("latest").innerHTML = "<p class=\"note\">确实没有记录。首期为 2026-11-03 09:30（多伦多），推送后会自动显示。</p>";
+      document.getElementById("latest").innerHTML = "<p class=\"note\">确实没有记录。首期为 2026-11-03 09:30（多伦多时间），推送后会自动显示。</p>";
       return;
     }
     let acc = {}, accMeta = "", accSummary = null, accRule = "", accSource = "";
@@ -904,16 +981,16 @@ function freshnessHtml(runToronto){
     const lines = parseHistory(txt);
     if(!lines.length){
       document.getElementById("status").textContent = "确实没有记录：仓库里还没有已上传的简报，下一期推送后会自动显示。";
-      document.getElementById("latest").innerHTML = "<p class=\"note\">确实没有记录。首期为 2026-11-03 09:30（多伦多），推送后会自动显示。</p>";
+      document.getElementById("latest").innerHTML = "<p class=\"note\">确实没有记录。首期为 2026-11-03 09:30（多伦多时间），推送后会自动显示。</p>";
       return;
     }
     const last = lines[lines.length-1];
     const prev = lines.length > 1 ? lines[lines.length-2] : null;
     const runDate = (last.run_toronto || "").slice(0, 10);
-    document.getElementById("status").textContent = "已读取 " + lines.length + " 期简报记录，最新一期：" + last.run_toronto + "（多伦多）。";
+    document.getElementById("status").textContent = "已读取 " + lines.length + " 期简报记录，最新一期：" + last.run_toronto + "（多伦多时间）。";
     document.getElementById("freshness").innerHTML = freshnessHtml(last.run_toronto);
     if(prev) document.getElementById("prevlink").innerHTML = '上一期：<a href="#history">' + esc(prev.run_toronto) + '</a>';
-    let html = "<p class=\"meta\">推送时间（多伦多）：<span class=\"num\">" + esc(last.run_toronto) + "</span></p>";
+    let html = "<p class=\"meta\">推送时间（多伦多时间）：<span class=\"num\">" + esc(last.run_toronto) + "</span></p>";
     /* ① 今日速读：本期判断 + 置信度 + 关键价格 + 主要因素 + 关键失效条件 */
     html += judgmentHtml(last);
     /* ② 价格与情景：快照 / 日收盘 / 更新时间 / 支撑阻力 / 情景表 */
@@ -963,7 +1040,7 @@ function freshnessHtml(runToronto){
         html += '<details class="acc-details acc-row bg-merge" data-status="背景" style="display:none"><summary>本期无新帖（' + bgRows.length + ' 个）：' + esc(shortNames) + '（共 ' + bgRows.length + ' 个，点开展开看全部）</summary>'
           + bgRows.map(r=>{
               let item = '<div class="bg-item"><b>' + esc(r.channel) + '</b> ' + roleBadge(r) + srcBadge(r) + statusBadge(r)
-                + '<div>' + markNums(r.view || "") + '</div>' + srcNote(r, runDate) + srcTierLine(r) + verifyLine(r);
+                + '<div>' + markNums(r.view || "") + '</div>' + srcLine(r, runDate);
               if(r.comment && r.comment !== "—") item += '<div class="note">点评：' + markNums(r.comment) + '</div>';
               if(isViewRole(r)) item += '<div class="note">历史预测命中：' + accCell(r, acc) + '</div>';
               return item + '</div>';
@@ -979,7 +1056,7 @@ function freshnessHtml(runToronto){
         if(last.watch && last.watch.length) html += "<p>验证窗口：" + esc(last.watch[0]) + "</p>";
         if(accSource) html += "<p>价格源：" + esc(accSource) + "。</p>";
         html += "<p>窗口为原帖发布后 7 天：窗口内触及目标价即命中，窗口到期未触及判未命中；支撑位守住算命中、跌破算未命中。逐笔预测记录见下方「预测台账」。</p>";
-        if(accMeta) html += "<p class=\"note\">准确率文件更新于 " + esc(accMeta) + "（多伦多）。</p>";
+        if(accMeta) html += "<p class=\"note\">准确率文件更新于 " + esc(accMeta) + "（多伦多时间）。</p>";
         html += "</details>";
       }
     }
@@ -987,11 +1064,6 @@ function freshnessHtml(runToronto){
     if(pmRows.length){
       html += pmMiniTable(pmRows, prevPmRows);
     }
-    /* 市场摘要（已合并：BTC/ETH 行情 + 共识 + 分歧，各事实只写一次；旧记录 fallback） */
-    const marketText = last.market
-      || [last.btc_summary, last.eth_summary, last.consensus, last.divergence].filter(Boolean).join("\n");
-    if(marketText) html += '<details class="acc-details"><summary>市场摘要（点击展开）</summary>'
-      + marketText.split("\n").filter(Boolean).map(p=>"<p>" + esc(p) + "</p>").join("") + '</details>';
     /* 审计日志（原 format_note，不再排在首屏前面） */
     if(last.format_note) html += '<details class="acc-details"><summary>审计日志</summary><p class="note">' + esc(last.format_note) + '</p></details>';
     document.getElementById("latest").innerHTML = html;
@@ -1016,56 +1088,9 @@ function freshnessHtml(runToronto){
       return '<details class="hist-row"><summary><span class="hist-date">' + esc(d.run_toronto) + '</span>' + esc(one) + '</summary>' + body + '</details>';
     }).join("");
     document.getElementById("history").innerHTML = hist;
-    /* ---- 预测台账 v2（独立文件，失败时只影响本节）；默认折叠，首屏只留一行动态摘要 ---- */
     try{
       const lj = JSON.parse(await getText(RAW + "results/x_predictions_ledger.json"));
-      let lh = "";
-      const sv = lj.summary_view, sd = lj.summary_data;
-      if(sv) lh += "<p>观点型账号累计 " + sv.claims + " 条预测：" + sv.hits + " 命中 / " + sv.misses + " 未命中 / " + sv.pending + " 待验证。实际命中率 " + (sv.observed_hit_rate_pct == null ? "—" : sv.observed_hit_rate_pct + "%") + "，期望命中率 " + (sv.expected_hit_rate_pct == null ? "—" : sv.expected_hit_rate_pct + "%") + "（发帖前 30 日波动率、无漂移随机游走估算），超额 " + (sv.excess_pp == null ? "—" : (sv.excess_pp > 0 ? "+" : "") + sv.excess_pp + " 个百分点") + "。样本 n&lt;5 不排名；数据型与事件型分口径、不参与观点排名。</p>";
-      if(sv && sv.touch && sv.hold) lh += "<p>触及型 " + sv.touch.claims + " 条：实际 " + (sv.touch.observed_hit_rate_pct == null ? "—" : sv.touch.observed_hit_rate_pct + "%") + " / 期望 " + (sv.touch.expected_hit_rate_pct == null ? "—" : sv.touch.expected_hit_rate_pct + "%") + "，超额 " + (sv.touch.excess_pp == null ? "—" : (sv.touch.excess_pp > 0 ? "+" : "") + sv.touch.excess_pp + " 个百分点") + "；守住型 " + sv.hold.claims + " 条：实际 " + (sv.hold.observed_hit_rate_pct == null ? "—" : sv.hold.observed_hit_rate_pct + "%") + " / 期望 " + (sv.hold.expected_hit_rate_pct == null ? "—" : sv.hold.expected_hit_rate_pct + "%") + "，超额 " + (sv.hold.excess_pp == null ? "—" : (sv.hold.excess_pp > 0 ? "+" : "") + sv.hold.excess_pp + " 个百分点") + "。触及型与守住型判定规则不同，不可比。</p>";
-      if(sd) lh += "<p>数据/事件型账号另计 " + sd.claims + " 条：" + sd.hits + " 命中 / " + sd.misses + " 未命中 / " + sd.pending + " 待验证（不参与观点排名）。</p>";
-      if(lj.sentiment_only && lj.sentiment_only.length) lh += "<p class=\"note\">只当情绪、不计分（" + lj.sentiment_only.length + " 条）：" + lj.sentiment_only.map(p=>esc(p.account) + " " + esc(p.target_text)).join("；") + "。</p>";
-      if(lj.excluded && lj.excluded.length) lh += "<p class=\"note\">已剔除（" + lj.excluded.length + " 条）：" + lj.excluded.map(p=>esc(p.account) + " " + esc(p.target_text) + "（" + esc(p.exclude_reason || "") + "）").join("；") + "。</p>";
-      if(lj.method) lh += "<p class=\"note\">方法：" + esc(lj.method) + "</p>";
-      if(lj.note) lh += "<p class=\"note\">" + esc(lj.note) + "</p>";
-      if(lj.accounts && lj.accounts.length){
-        lh += "<div class=\"scroll\"><table><thead><tr><th>账号</th><th>已判定</th><th>命中率</th><th>期望命中率</th><th>超额</th><th>平均距离%</th><th>平均窗口</th><th>待验证</th></tr></thead><tbody>"
-          + lj.accounts.map(a=>"<tr><td>" + esc(a.account) + "</td><td>" + a.hits + "/" + a.resolved + "</td><td>" + (a.hit_rate_pct == null ? "—" : a.hit_rate_pct + "%") + "</td><td>" + (a.expected_hit_rate_pct == null ? "—" : a.expected_hit_rate_pct + "%") + "</td><td>" + (a.excess_pp == null ? "—" : (a.excess_pp > 0 ? "+" : "") + a.excess_pp + "pp") + "</td><td>" + (a.avg_distance_pct == null ? "—" : a.avg_distance_pct + "%") + "</td><td>" + (a.avg_window_days == null ? "—" : a.avg_window_days + " 天") + "</td><td>" + a.pending + "</td></tr>").join("")
-          + "</tbody></table></div>";
-      }
-      if(lj.data_accounts && lj.data_accounts.length){
-        lh += "<h3>数据/事件型账号（分口径，不排名）</h3><div class=\"scroll\"><table><thead><tr><th>账号</th><th>类别</th><th>已判定</th><th>命中率</th><th>期望命中率</th><th>超额</th><th>待验证</th></tr></thead><tbody>"
-          + lj.data_accounts.map(a=>"<tr><td>" + esc(a.account) + "</td><td>" + esc(a.role) + "</td><td>" + a.hits + "/" + a.resolved + "</td><td>" + (a.hit_rate_pct == null ? "—" : a.hit_rate_pct + "%") + "</td><td>" + (a.expected_hit_rate_pct == null ? "—" : a.expected_hit_rate_pct + "%") + "</td><td>" + (a.excess_pp == null ? "—" : (a.excess_pp > 0 ? "+" : "") + a.excess_pp + "pp") + "</td><td>" + a.pending + "</td></tr>").join("")
-          + "</tbody></table></div>";
-      }
-      if(lj.sentiment_series && lj.sentiment_series.length){
-        lh += "<h3>多空情绪时间序列（仅观点型账号）</h3><p class=\"note\">每期看多 / 看空账号数（仅发帖 3 天内的新观点，过期背景观点不计）。“极端一致是反向指标”只是假设，尚未验证，仅供参考。</p>";
-        lh += '<svg viewBox="0 0 900 170" width="100%" style="max-width:900px;background:#fff;border:1px solid var(--line);border-radius:10px" role="img" aria-label="多空情绪时间序列">'
-          + sentimentSvg(lj.sentiment_series) + '</svg>';
-      }
-      if(lj.predictions && lj.predictions.length){
-        const srcCounts = {};
-        lj.predictions.forEach(p=>{ srcCounts[p.source_type || "未注明"] = (srcCounts[p.source_type || "未注明"] || 0) + 1; });
-        const srcNote = Object.keys(srcCounts).map(k=>srcCounts[k] + " 条" + k).join("、");
-        lh += "<details class=\"acc-details\"><summary>逐笔预测记录（" + lj.predictions.length + " 条，点击展开）</summary><div class=\"scroll\"><table><thead><tr><th>账号</th><th>发帖日</th><th>标的</th><th>方向</th><th>类型</th><th>目标价</th><th>发帖时价格</th><th>距离%</th><th>窗口</th><th>期望命中率</th><th>结果</th></tr></thead><tbody>"
-          + lj.predictions.map(p=>"<tr><td>" + esc(p.account) + "</td><td>" + esc(p.post_date) + "</td><td>" + esc(p.asset) + "</td><td>" + esc(p.direction) + "</td><td>" + esc(p.kind) + "</td><td>" + esc(p.target_text) + "</td><td>" + (p.price_at_post == null ? "—" : fmtMoney(p.price_at_post)) + "</td><td>" + (p.distance_pct == null ? "—" : (p.distance_pct > 0 ? "+" : "") + p.distance_pct + "%") + "</td><td>" + (p.window_days == null ? "—" : p.window_days + " 天") + "</td><td>" + (p.expected_hit_pct == null ? "—" : p.expected_hit_pct + "%") + "</td><td>" + (OUTCOME[p.outcome] || esc(p.outcome)) + "</td></tr>").join("")
-          + "</tbody></table></div><p class=\"note\">来源构成：" + esc(srcNote) + "。判定规则见上方说明；发帖时价格为发帖当日收盘价（发帖时刻未核实，小时价无法取）。</p></details>";
-      }
-      if(lj.generated_at) lh += "<p class=\"note\">台账更新于 " + esc(lj.generated_at) + "。</p>";
-      /* 台账默认折叠：summary 行从 ledger 的 summary 动态读数 */
-      const s = lj.summary;
-      let sumLine = "预测台账加载失败";
-      if(s){
-        const ex = s.excess_pp;
-        const exStr = ex == null ? "—" : (ex > 0 ? "+" : (ex < 0 ? "−" : "")) + Math.abs(ex) + "pp";
-        sumLine = "已判定 " + s.resolved + " 条｜命中率 " + (s.observed_hit_rate_pct == null ? "—" : s.observed_hit_rate_pct + "%") + "｜与基准差 " + exStr.replace("pp", " 个百分点") + "（点击展开，含期望命中率说明）";
-      }
-      let methodLine = "";
-      if(lj.summary){
-        const s = lj.summary;
-        methodLine = "<p><b>方法：</b>统计对象只计观点型账号（数据/事件型分口径，不参与观点排名）；样本：已判定 " + s.resolved + " 条、待验证 " + s.pending + " 条；命中定义：原帖发布后 7 天窗口内触及目标价，支撑位守住算命中、跌破算未命中；基准：无漂移随机游走期望（发帖前 30 日波动率估算）；样本小（全部账号 n&lt;10），不得排名、不得用于调仓；不同目标价、期限和概率的预测不适合只用单一命中率比较。</p>";
-      }
-      document.getElementById("ledger").innerHTML = '<details class="acc-details"><summary>' + sumLine + '</summary>' + methodLine + lh + '</details>';
+      document.getElementById("ledger").innerHTML = ledgerHtml(lj);
     }catch(e){
       document.getElementById("ledger").innerHTML = "<p class=\"note\">台账加载失败，请重试（" + esc(e.message) + "）。</p>";
     }
