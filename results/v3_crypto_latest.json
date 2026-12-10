@@ -1,72 +1,72 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-10 05:00",
+ "data_asof": "2026-12-10 09:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "extended-2 (trending)",
-   "entry_price": 0.15708613151341597,
-   "entry_ts": "2026-12-10T05:00:00",
-   "score": 73.8,
+   "label": "fight-2 (trending)",
+   "entry_price": 0.029408749259949567,
+   "entry_ts": "2026-12-10T09:00:00",
+   "score": 69.6,
    "tier": "C",
-   "reason": "小时线分数73.8（第1名）；RSI(14h) 61.8；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
-  },
-  {
-   "label": "initia (trending)",
-   "entry_price": 0.14804154449895846,
-   "entry_ts": "2026-12-10T05:00:00",
-   "score": 69.7,
-   "tier": "C",
-   "reason": "小时线分数69.7（第2名）；RSI(14h) 44.9；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数69.6（第2名）；RSI(14h) 59.4；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
    "label": "BTW (Bitway)",
-   "entry_price": 2.316115867900043,
-   "entry_ts": "2026-12-10T05:00:00",
-   "score": 67.3,
+   "entry_price": 2.4634376150467756,
+   "entry_ts": "2026-12-10T09:00:00",
+   "score": 66.0,
    "tier": "C",
-   "reason": "小时线分数67.3（第3名）；RSI(14h) 63.0；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数66.0（第3名）；RSI(14h) 69.9；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+  },
+  {
+   "label": "LEO (LEO Token)",
+   "entry_price": 9.105584187297039,
+   "entry_ts": "2026-12-10T09:00:00",
+   "score": 65.9,
+   "tier": "C",
+   "reason": "小时线分数65.9（第4名）；RSI(14h) 49.4；日线向下；市场状态risk-off；板块CEX-token（24h -0.3%）；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "NEAR (NEAR Protocol)",
-   "entry_price": 2.748,
-   "entry_ts": "2026-12-10T05:00:00",
-   "score": 30.2,
+   "label": "pudgy-penguins (trending)",
+   "entry_price": 0.0033493086571039655,
+   "entry_ts": "2026-12-10T09:00:00",
+   "score": 39.8,
    "tier": "A",
-   "reason": "小时线分数30.2（第34名）；看跌信号：MACD bearish cross；RSI(14h) 40.0；日线向下；市场状态risk-off；板块L1（24h -0.3%）"
+   "reason": "小时线分数39.8（第29名）；看跌信号：MACD bearish cross；RSI(14h) 48.9；日线向下；市场状态risk-off；🔥trending关注度加成+2分"
   },
   {
-   "label": "QNT (Quant)",
-   "entry_price": 119.17,
-   "entry_ts": "2026-12-10T05:00:00",
-   "score": 39.3,
+   "label": "NEAR (NEAR Protocol)",
+   "entry_price": 2.722,
+   "entry_ts": "2026-12-10T09:00:00",
+   "score": 25.2,
    "tier": "C",
-   "reason": "小时线分数39.3（第25名）；看跌信号：MACD bearish cross；RSI(14h) 49.1；日线向下；市场状态risk-off；Tier-C（未过：score）"
+   "reason": "小时线分数25.2（第42名）；RSI(14h) 38.2；日线向下；市场状态risk-off；板块L1（24h -4.0%）；Tier-C（未过：signal）"
   },
   {
-   "label": "BNB (BNB)",
-   "entry_price": 445.31,
-   "entry_ts": "2026-12-10T05:00:00",
-   "score": 25.0,
+   "label": "TAO (Bittensor)",
+   "entry_price": 149.6,
+   "entry_ts": "2026-12-10T09:00:00",
+   "score": 26.3,
    "tier": "C",
-   "reason": "小时线分数25.0（第39名）；RSI(14h) 41.9；日线向下；市场状态risk-off；板块CEX-token（24h +0.4%）；Tier-C（未过：signal）"
+   "reason": "小时线分数26.3（第41名）；RSI(14h) 46.5；日线向下；市场状态risk-off；板块AI（24h -2.9%）；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-10_0617.json",
- "published_at_toronto": "2026-12-10 06:21",
+ "report": "intraday_run_2026-12-10_1016.json",
+ "published_at_toronto": "2026-12-10 10:21",
  "winrate": {
   "long": {
-   "n": 1138,
-   "win_rate": 40.3,
-   "avg_ret": -0.84,
+   "n": 1144,
+   "win_rate": 40.2,
+   "avg_ret": -0.85,
    "insufficient": false
   },
   "short": {
-   "n": 1210,
+   "n": 1212,
    "win_rate": 56.4,
    "avg_ret": 0.19,
    "insufficient": false
