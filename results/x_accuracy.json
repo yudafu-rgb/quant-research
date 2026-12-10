@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09 09:32",
+  "generated_at": "2026-12-09 20:33",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次；方向不明的预测只当情绪、不计分；窗口 0 天的事后复述不计分；数据/事件型账号分口径、不参与观点排名",
   "summary": {
     "claims": 51,
-    "hits": 16,
+    "hits": 17,
     "misses": 29,
-    "pending": 6
+    "pending": 5
   },
   "summary_view": {
     "claims": 45,
-    "hits": 14,
+    "hits": 15,
     "misses": 25,
-    "pending": 6
+    "pending": 5
   },
   "summary_data": {
     "claims": 6,
@@ -48,12 +48,12 @@
       "display": "12%（1/8）"
     },
     "Alex Thorn（Galaxy，@intangiblecoins）": {
-      "hits": 0,
+      "hits": 1,
       "misses": 2,
-      "pending": 1,
-      "resolved": 2,
-      "accuracy_pct": 0,
-      "display": "0%（0/2）"
+      "pending": 0,
+      "resolved": 3,
+      "accuracy_pct": 33,
+      "display": "33%（1/3）"
     },
     "Glassnode（@glassnode）": {
       "hits": 1,
@@ -154,8 +154,8 @@
       "channel": "Alex Thorn（Galaxy，@intangiblecoins）",
       "target_price": "BTC $59,517（跌破则牛市论失效）",
       "target_date": "2026-12-09",
-      "outcome": "pending",
-      "checked_at": "2026-11-22 09:30",
+      "outcome": "hit",
+      "checked_at": "2026-12-09 20:30",
       "scored": true,
       "exclude_reason": ""
     },
