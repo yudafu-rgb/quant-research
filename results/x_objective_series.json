@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08 20:30",
+ "generated_at": "2026-12-09 20:30",
  "note": "每期一行结构化客观数据（Deribit/OKX/Hyperliquid 永续、期权看跌看涨比、基差、稳定币、ETF、宏观）。OKX 与 Hyperliquid 列自 2026-11-15 20:30 期起填值（此前为 null）；Bybit 因 CloudFront 地域屏蔽无法直连，暂空；Binance 期货地域限制、Coinglass 需付费 Key。funding 单位：Deribit/OKX 为 8h 百分比，Hyperliquid 为 1h 百分比。注意：第 24–26 期 Deribit 列存的是小数（小 100 倍，如 0.000065 即 0.0065%），自 2026-11-16 09:30 期起改按百分比存，读数时注意口径断点。ETF 日值为最近已公布交易日（11月18日：BTC -$306.5M、ETH -$39.8M）；7日值为 Farside 口径 7 个交易日合计（bitcoinalmanack/whaleroom 交叉印证约-$14.03亿）。稳定币 DoD/WoW 均按 DefiLlama 图表口径：DoD 为当日 00:00 UTC 总量与前一日 00:00 UTC 总量之差，WoW 为与 7 日前 00:00 UTC 总量之差（自 2026-11-19 09:30 期起按此口径；此前 DoD 按与上一期时间序列总量之差计）。",
  "rows": [
   {
@@ -1551,6 +1551,37 @@
    "ibit_streak_days": null,
    "macro_next": "12月9日14:00 ET美联储决定与点阵图",
    "divergence": "ETF两日大额净流入与Polymarket上行定价修复，和链上交易所大额入金、ETH ETF连流16日相背；观点型三帖均为阻力/区间判断，无追高共识。"
+  },
+  {
+   "run_toronto": "2026-12-09 20:30",
+   "fetched_at": "12月9日约 20:30（多伦多时间）",
+   "btc_perp_mark": 49450.84,
+   "btc_perp_oi_usd_deribit": 766361210,
+   "btc_funding_8h_pct_deribit": -0.004299,
+   "eth_perp_mark": 1487.98,
+   "eth_perp_oi_usd_deribit": 226732527,
+   "eth_funding_8h_pct_deribit": -0.001,
+   "btc_put_call_oi_deribit": 0.781,
+   "eth_put_call_oi_deribit": 0.599,
+   "btc_basis_pct": 0.019,
+   "btc_basis_ann_pct": 0.46,
+   "btc_perp_oi_usd_okx": 1601892818,
+   "btc_funding_8h_pct_okx": -0.004275,
+   "eth_perp_oi_usd_okx": 980779745,
+   "eth_funding_8h_pct_okx": -0.004692,
+   "btc_perp_oi_usd_hyperliquid": 2186531130,
+   "btc_funding_1h_pct_hyperliquid": -0.000219,
+   "eth_perp_oi_usd_hyperliquid": 1115058173,
+   "eth_funding_1h_pct_hyperliquid": -0.001415,
+   "stablecoin_total_usd": 282145859451,
+   "stablecoin_dod_usd": 733534439,
+   "stablecoin_wow_usd": 508409267,
+   "etf_btc_daily_usd": null,
+   "etf_btc_7d_usd": -743000000,
+   "etf_btc_2w_usd": null,
+   "ibit_streak_days": null,
+   "macro_next": "12月10日08:30多伦多时间11月CPI",
+   "divergence": "观点型三帖方向不一致（Ali看ETH反弹、Ted守$1,550分水岭、Poppe宏观叙事），与三所小幅负资金费率、ETH ETF连流相背；Polymarket风险定价BTC略转弱、ETH改善，方向亦不一致。"
   }
  ]
 }
