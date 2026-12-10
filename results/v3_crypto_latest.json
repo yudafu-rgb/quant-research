@@ -1,73 +1,73 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-10 13:00",
+ "data_asof": "2026-12-10 17:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "BTW (Bitway)",
-   "entry_price": 2.5127688433075033,
-   "entry_ts": "2026-12-10T13:00:00",
-   "score": 67.9,
+   "label": "quantum-resistant-ledger (trending)",
+   "entry_price": 1.6565198754627117,
+   "entry_ts": "2026-12-10T17:00:00",
+   "score": 72.9,
    "tier": "C",
-   "reason": "小时线分数67.9（第2名）；RSI(14h) 68.4；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数72.9（第1名）；RSI(14h) 59.2；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "cat-wif-sword-3 (trending)",
-   "entry_price": 0.018164097677718462,
-   "entry_ts": "2026-12-10T13:00:00",
-   "score": 68.9,
+   "label": "pearl-2 (trending)",
+   "entry_price": 1.4534260981115863,
+   "entry_ts": "2026-12-10T17:00:00",
+   "score": 62.9,
    "tier": "C",
-   "reason": "小时线分数68.9（第1名）；RSI(14h) 68.8；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数62.9（第4名）；RSI(14h) 55.5；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "starknet (trending)",
-   "entry_price": 0.04586020528151981,
-   "entry_ts": "2026-12-10T13:00:00",
-   "score": 65.0,
+   "label": "OKB (OKB)",
+   "entry_price": 81.05480447737249,
+   "entry_ts": "2026-12-10T17:00:00",
+   "score": 60.6,
    "tier": "C",
-   "reason": "小时线分数65.0（第4名）；RSI(14h) 63.5；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L2（24h +7.5%）；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数60.6（第6名）；RSI(14h) 47.9；日线向下；市场状态risk-off；板块CEX-token（24h -1.6%）；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "monad (trending)",
-   "entry_price": 0.007010703959247936,
-   "entry_ts": "2026-12-10T13:00:00",
-   "score": 26.6,
+   "label": "UNI (Uniswap)",
+   "entry_price": 3.729,
+   "entry_ts": "2026-12-10T17:00:00",
+   "score": 15.5,
    "tier": "A",
-   "reason": "小时线分数26.6（第37名）；看跌信号：Breakdown；RSI(14h) 34.1；日线向下；市场状态risk-off；🔥trending关注度加成+2分"
+   "reason": "小时线分数15.5（第37名）；看跌信号：Breakdown；RSI(14h) 30.9；日线向下；市场状态risk-off；板块DeFi（24h -4.4%）"
   },
   {
    "label": "TAO (Bittensor)",
-   "entry_price": 146.9,
-   "entry_ts": "2026-12-10T13:00:00",
-   "score": 19.9,
-   "tier": "C",
-   "reason": "小时线分数19.9（第40名）；RSI(14h) 39.2；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块AI（24h -2.8%）；Tier-C（未过：signal）"
+   "entry_price": 144.8,
+   "entry_ts": "2026-12-10T17:00:00",
+   "score": 17.9,
+   "tier": "A",
+   "reason": "小时线分数17.9（第36名）；看跌信号：Breakdown；RSI(14h) 34.0；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块AI（24h -2.6%）"
   },
   {
-   "label": "NEAR (NEAR Protocol)",
-   "entry_price": 2.687,
-   "entry_ts": "2026-12-10T13:00:00",
-   "score": 23.6,
-   "tier": "C",
-   "reason": "小时线分数23.6（第39名）；RSI(14h) 35.4；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h -2.5%）；Tier-C（未过：signal）"
+   "label": "SOL (Solana)",
+   "entry_price": 58.2,
+   "entry_ts": "2026-12-10T17:00:00",
+   "score": 26.2,
+   "tier": "A",
+   "reason": "小时线分数26.2（第33名）；看跌信号：Breakdown；RSI(14h) 30.8；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h -2.7%）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-10_1417.json",
- "published_at_toronto": "2026-12-10 14:21",
+ "report": "intraday_run_2026-12-10_1816.json",
+ "published_at_toronto": "2026-12-10 18:20",
  "winrate": {
   "long": {
-   "n": 1146,
-   "win_rate": 40.1,
-   "avg_ret": -0.86,
+   "n": 1149,
+   "win_rate": 40.0,
+   "avg_ret": -0.87,
    "insufficient": false
   },
   "short": {
-   "n": 1215,
-   "win_rate": 56.5,
+   "n": 1218,
+   "win_rate": 56.6,
    "avg_ret": 0.2,
    "insufficient": false
   }
