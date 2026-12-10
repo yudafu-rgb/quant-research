@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-10_1347.json",
- "published_at_toronto": "2026-12-10 08:52",
+ "report": "run_2026-12-10_2146.json",
+ "published_at_toronto": "2026-12-10 16:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,139 +10,139 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "uma (trending)",
-     "entry_price": 0.2641084496489625,
+     "label": "LEO (LEO Token)",
+     "entry_price": 9.265892490134718,
      "entry_ts": "2026-12-10",
-     "score": 59.2,
+     "score": 67.5,
      "tier": "B",
-     "reason": "分数59.2（第9名）；看涨信号：MACD bullish cross、Breakout on volume；RSI 58.0；周线向下；市场状态risk-off；Tier-B（未过：regime）"
-    },
-    {
-     "label": "FIGR_HELOC (Figure Heloc)",
-     "entry_price": 1.0399532077150864,
-     "entry_ts": "2026-12-10",
-     "score": 74.1,
-     "tier": "C",
-     "reason": "分数74.1（第2名）；RSI 49.9；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数67.5（第6名）；看涨信号：MACD bullish cross；RSI 55.6；周线向下；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
      "label": "extended-2 (trending)",
-     "entry_price": 0.16197549172355696,
+     "entry_price": 0.16676108838912967,
      "entry_ts": "2026-12-10",
-     "score": 76.5,
+     "score": 76.6,
      "tier": "C",
-     "reason": "分数76.5（第1名）；RSI 50.0；周线向下；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数76.6（第1名）；RSI 50.0；周线向下；市场状态risk-off；Tier-C（未过：signal,regime）"
+    },
+    {
+     "label": "BTW (Bitway)",
+     "entry_price": 2.516941771568969,
+     "entry_ts": "2026-12-10",
+     "score": 73.4,
+     "tier": "C",
+     "reason": "分数73.4（第2名）；RSI 62.5；周线向下；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "WBT (WhiteBIT Coin)",
-     "entry_price": 49.641701048755756,
+     "label": "monad (trending)",
+     "entry_price": 0.00690016859463704,
      "entry_ts": "2026-12-10",
-     "score": 17.6,
+     "score": 15.1,
      "tier": "C",
-     "reason": "分数17.6（第44名）；RSI 32.4；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "reason": "分数15.1（第42名）；看跌信号：Breakdown；RSI 23.2；周线向下；市场状态risk-off；Tier-C（未过：rsi）"
+    },
+    {
+     "label": "WBT (WhiteBIT Coin)",
+     "entry_price": 48.86622461959699,
+     "entry_ts": "2026-12-10",
+     "score": 15.0,
+     "tier": "C",
+     "reason": "分数15.0（第43名）；RSI 30.4；周线向下；市场状态risk-off；Tier-C（未过：signal）"
     },
     {
      "label": "GRAM (Gram (prev. Toncoin))",
-     "entry_price": 0.756086194098282,
+     "entry_price": 0.747891445479711,
      "entry_ts": "2026-12-10",
-     "score": 18.6,
+     "score": 21.1,
      "tier": "C",
-     "reason": "分数18.6（第43名）；RSI 31.7；周线向下；市场状态risk-off；Tier-C（未过：signal）"
-    },
-    {
-     "label": "LINK (Chainlink)",
-     "entry_price": 7.422772268212802,
-     "entry_ts": "2026-12-10",
-     "score": 20.0,
-     "tier": "C",
-     "reason": "分数20.0（第42名）；RSI 30.4；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "reason": "分数21.1（第37名）；RSI 31.2；周线向下；市场状态risk-off；Tier-C（未过：signal）"
     }
    ]
   },
   "stocks": {
    "regime": "risk-off",
-   "data_asof": "2026-12-09 00:00",
+   "data_asof": "2026-12-10 00:00",
    "skipped": false,
    "skip_reason": null,
    "longs": [
     {
-     "label": "ICE",
-     "entry_price": 184.08999633789062,
-     "entry_ts": "2026-12-09",
-     "score": 81.2,
+     "label": "VRSK",
+     "entry_price": 211.2899932861328,
+     "entry_ts": "2026-12-10",
+     "score": 77.6,
      "tier": "B",
-     "reason": "分数81.2（第3名）；看涨信号：MACD bullish cross；RSI 68.4；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数77.6（第11名）；看涨信号：MACD bullish cross；RSI 59.9；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "HAS",
-     "entry_price": 120.19999694824219,
-     "entry_ts": "2026-12-09",
-     "score": 75.6,
+     "label": "CMG",
+     "entry_price": 39.400001525878906,
+     "entry_ts": "2026-12-10",
+     "score": 74.3,
      "tier": "B",
-     "reason": "分数75.6（第21名）；看涨信号：MACD bullish cross；RSI 63.8；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数74.3（第42名）；看涨信号：Golden cross；RSI 63.9；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "CMCSA",
-     "entry_price": 27.170000076293945,
-     "entry_ts": "2026-12-09",
-     "score": 69.7,
+     "label": "GD",
+     "entry_price": 377.0799865722656,
+     "entry_ts": "2026-12-10",
+     "score": 70.2,
      "tier": "B",
-     "reason": "分数69.7（第88名）；看涨信号：MACD bullish cross；RSI 67.8；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数70.2（第75名）；看涨信号：Golden cross；RSI 62.9；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     }
    ],
    "shorts": [
     {
-     "label": "C",
-     "entry_price": 112.55000305175781,
-     "entry_ts": "2026-12-09",
+     "label": "GL",
+     "entry_price": 147.82000732421875,
+     "entry_ts": "2026-12-10",
      "score": 26.5,
      "tier": "A",
-     "reason": "分数26.5（第410名）；看跌信号：MACD bearish cross；RSI 36.8；周线向下；市场状态risk-off"
+     "reason": "分数26.5（第383名）；看跌信号：MACD bearish cross、Breakdown；RSI 32.4；周线向下；市场状态risk-off"
     },
     {
-     "label": "F",
-     "entry_price": 11.520000457763672,
-     "entry_ts": "2026-12-09",
-     "score": 29.1,
+     "label": "GEV",
+     "entry_price": 691.760009765625,
+     "entry_ts": "2026-12-10",
+     "score": 21.4,
      "tier": "A",
-     "reason": "分数29.1（第388名）；看跌信号：MACD bearish cross；RSI 44.1；周线向下；市场状态risk-off"
+     "reason": "分数21.4（第425名）；看跌信号：MACD bearish cross；RSI 37.8；周线向下；市场状态risk-off"
     },
     {
-     "label": "UBER",
-     "entry_price": 61.56999969482422,
-     "entry_ts": "2026-12-09",
-     "score": 23.0,
+     "label": "SW",
+     "entry_price": 38.040000915527344,
+     "entry_ts": "2026-12-10",
+     "score": 24.2,
      "tier": "A",
-     "reason": "分数23.0（第429名）；看跌信号：Breakdown；RSI 31.3；周线向下；市场状态risk-off"
+     "reason": "分数24.2（第402名）；看跌信号：MACD bearish cross；RSI 37.1；周线向下；市场状态risk-off"
     }
    ]
   }
  },
  "winrate": {
   "crypto_long": {
-   "n": 498,
-   "win_rate": 24.3,
-   "avg_ret": -6.25,
+   "n": 499,
+   "win_rate": 24.4,
+   "avg_ret": -6.23,
    "insufficient": false
   },
   "crypto_short": {
-   "n": 545,
+   "n": 546,
    "win_rate": 81.1,
-   "avg_ret": 6.6,
+   "avg_ret": 6.61,
    "insufficient": false
   },
   "stocks_long": {
-   "n": 152,
-   "win_rate": 51.3,
-   "avg_ret": -0.11,
+   "n": 155,
+   "win_rate": 50.3,
+   "avg_ret": -0.26,
    "insufficient": false
   },
   "stocks_short": {
-   "n": 151,
-   "win_rate": 44.4,
-   "avg_ret": -0.96,
+   "n": 154,
+   "win_rate": 44.2,
+   "avg_ret": -0.97,
    "insufficient": false
   }
  }
