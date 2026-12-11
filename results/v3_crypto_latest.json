@@ -1,74 +1,74 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-10 17:00",
+ "data_asof": "2026-12-10 21:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "quantum-resistant-ledger (trending)",
-   "entry_price": 1.6565198754627117,
-   "entry_ts": "2026-12-10T17:00:00",
-   "score": 72.9,
+   "label": "BTW (Bitway)",
+   "entry_price": 2.7964583944340244,
+   "entry_ts": "2026-12-10T21:00:00",
+   "score": 74.0,
    "tier": "C",
-   "reason": "小时线分数72.9（第1名）；RSI(14h) 59.2；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数74.0（第1名）；RSI(14h) 77.2；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：rsi,signal,regime）"
   },
   {
-   "label": "pearl-2 (trending)",
-   "entry_price": 1.4534260981115863,
-   "entry_ts": "2026-12-10T17:00:00",
-   "score": 62.9,
+   "label": "starknet (trending)",
+   "entry_price": 0.04372541431222903,
+   "entry_ts": "2026-12-10T21:00:00",
+   "score": 67.1,
    "tier": "C",
-   "reason": "小时线分数62.9（第4名）；RSI(14h) 55.5；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数67.1（第2名）；RSI(14h) 52.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L2（24h +2.4%）；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "OKB (OKB)",
-   "entry_price": 81.05480447737249,
-   "entry_ts": "2026-12-10T17:00:00",
-   "score": 60.6,
+   "label": "extended-2 (trending)",
+   "entry_price": 0.16162938194956478,
+   "entry_ts": "2026-12-10T21:00:00",
+   "score": 65.7,
    "tier": "C",
-   "reason": "小时线分数60.6（第6名）；RSI(14h) 47.9；日线向下；市场状态risk-off；板块CEX-token（24h -1.6%）；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数65.7（第3名）；RSI(14h) 55.6；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "UNI (Uniswap)",
-   "entry_price": 3.729,
-   "entry_ts": "2026-12-10T17:00:00",
-   "score": 15.5,
-   "tier": "A",
-   "reason": "小时线分数15.5（第37名）；看跌信号：Breakdown；RSI(14h) 30.9；日线向下；市场状态risk-off；板块DeFi（24h -4.4%）"
-  },
-  {
    "label": "TAO (Bittensor)",
-   "entry_price": 144.8,
-   "entry_ts": "2026-12-10T17:00:00",
-   "score": 17.9,
+   "entry_price": 143.5,
+   "entry_ts": "2026-12-10T21:00:00",
+   "score": 18.5,
    "tier": "A",
-   "reason": "小时线分数17.9（第36名）；看跌信号：Breakdown；RSI(14h) 34.0；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块AI（24h -2.6%）"
+   "reason": "小时线分数18.5（第38名）；看跌信号：Breakdown；RSI(14h) 31.3；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块AI（24h -4.3%）"
   },
   {
-   "label": "SOL (Solana)",
-   "entry_price": 58.2,
-   "entry_ts": "2026-12-10T17:00:00",
-   "score": 26.2,
+   "label": "QNT (Quant)",
+   "entry_price": 113.72,
+   "entry_ts": "2026-12-10T21:00:00",
+   "score": 31.5,
    "tier": "A",
-   "reason": "小时线分数26.2（第33名）；看跌信号：Breakdown；RSI(14h) 30.8；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h -2.7%）"
+   "reason": "小时线分数31.5（第27名）；看跌信号：Breakdown；RSI(14h) 34.4；日线向下；市场状态risk-off"
+  },
+  {
+   "label": "UNI (Uniswap)",
+   "entry_price": 3.702,
+   "entry_ts": "2026-12-10T21:00:00",
+   "score": 19.2,
+   "tier": "C",
+   "reason": "小时线分数19.2（第37名）；RSI(14h) 31.2；日线向下；市场状态risk-off；板块DeFi（24h -4.8%）；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-10_1816.json",
- "published_at_toronto": "2026-12-10 18:20",
+ "report": "intraday_run_2026-12-10_2216.json",
+ "published_at_toronto": "2026-12-10 22:20",
  "winrate": {
   "long": {
-   "n": 1149,
-   "win_rate": 40.0,
+   "n": 1153,
+   "win_rate": 40.1,
    "avg_ret": -0.87,
    "insufficient": false
   },
   "short": {
-   "n": 1218,
-   "win_rate": 56.6,
-   "avg_ret": 0.2,
+   "n": 1221,
+   "win_rate": 56.7,
+   "avg_ret": 0.21,
    "insufficient": false
   }
  }
