@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10 21:01",
+  "generated_at": "2026-12-11 09:04",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
-    "claims": 64,
-    "hits": 16,
+    "claims": 66,
+    "hits": 18,
     "misses": 24,
     "pending": 24
   },
@@ -26,12 +26,12 @@
       "display": "25%（1/4）"
     },
     "Crypto Jebb": {
-      "hits": 2,
+      "hits": 3,
       "misses": 0,
-      "pending": 1,
-      "resolved": 2,
+      "pending": 0,
+      "resolved": 3,
       "accuracy_pct": 100,
-      "display": "100%（2/2）"
+      "display": "100%（3/3）"
     },
     "Crypto Québec": {
       "hits": 0,
@@ -66,12 +66,12 @@
       "display": "待验证（1）"
     },
     "K线回忆录": {
-      "hits": 1,
+      "hits": 2,
       "misses": 0,
-      "pending": 13,
-      "resolved": 1,
+      "pending": 14,
+      "resolved": 2,
       "accuracy_pct": 100,
-      "display": "100%（1/1）"
+      "display": "100%（2/2）"
     },
     "TraderChenge": {
       "hits": 0,
