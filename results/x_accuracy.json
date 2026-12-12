@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11 09:31",
+  "generated_at": "2026-12-11 20:31",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次；方向不明的预测只当情绪、不计分；窗口 0 天的事后复述不计分；数据/事件型账号分口径、不参与观点排名",
   "summary": {
     "claims": 51,
     "hits": 17,
-    "misses": 30,
-    "pending": 4
+    "misses": 31,
+    "pending": 3
   },
   "summary_view": {
     "claims": 45,
     "hits": 15,
-    "misses": 26,
-    "pending": 4
+    "misses": 27,
+    "pending": 3
   },
   "summary_data": {
     "claims": 6,
@@ -41,11 +41,11 @@
     },
     "Ali Martinez（Ali Charts）": {
       "hits": 1,
-      "misses": 8,
-      "pending": 1,
-      "resolved": 9,
-      "accuracy_pct": 11,
-      "display": "11%（1/9）"
+      "misses": 9,
+      "pending": 0,
+      "resolved": 10,
+      "accuracy_pct": 10,
+      "display": "10%（1/10）"
     },
     "Alex Thorn（Galaxy，@intangiblecoins）": {
       "hits": 1,
@@ -136,8 +136,8 @@
       "channel": "Ali Martinez（Ali Charts）",
       "target_price": "BTC $39,115（跌破后下看的潜在熊市底部）",
       "target_date": "2026-12-11",
-      "outcome": "pending",
-      "checked_at": "2026-12-06 14:45",
+      "outcome": "missed",
+      "checked_at": "2026-12-11 20:35",
       "scored": true,
       "exclude_reason": ""
     },
