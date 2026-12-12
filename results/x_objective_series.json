@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09 20:30",
+ "generated_at": "2026-12-12 09:30",
  "note": "每期一行结构化客观数据（Deribit/OKX/Hyperliquid 永续、期权看跌看涨比、基差、稳定币、ETF、宏观）。OKX 与 Hyperliquid 列自 2026-11-15 20:30 期起填值（此前为 null）；Bybit 因 CloudFront 地域屏蔽无法直连，暂空；Binance 期货地域限制、Coinglass 需付费 Key。funding 单位：Deribit/OKX 为 8h 百分比，Hyperliquid 为 1h 百分比。注意：第 24–26 期 Deribit 列存的是小数（小 100 倍，如 0.000065 即 0.0065%），自 2026-11-16 09:30 期起改按百分比存，读数时注意口径断点。ETF 日值为最近已公布交易日（11月18日：BTC -$306.5M、ETH -$39.8M）；7日值为 Farside 口径 7 个交易日合计（bitcoinalmanack/whaleroom 交叉印证约-$14.03亿）。稳定币 DoD/WoW 均按 DefiLlama 图表口径：DoD 为当日 00:00 UTC 总量与前一日 00:00 UTC 总量之差，WoW 为与 7 日前 00:00 UTC 总量之差（自 2026-11-19 09:30 期起按此口径；此前 DoD 按与上一期时间序列总量之差计）。",
  "rows": [
   {
@@ -1706,6 +1706,37 @@
    "ibit_streak_days": null,
    "macro_next": "12月11日午夜联邦政府资金到期",
    "divergence": "ETF初步双净流入、交易所净流出与Polymarket风险定价改善偏稳，但价格仍未收复$49,000、ETH沉睡钱包移动与质押退出队列压力未消，观点与价格确认背离；三所BTC资金费率方向不一致。"
+  },
+  {
+   "run_toronto": "2026-12-12 09:30",
+   "fetched_at": "12月12日约 09:30（多伦多时间）",
+   "btc_perp_mark": 48040.21,
+   "btc_perp_oi_usd_deribit": 792309810,
+   "btc_funding_8h_pct_deribit": -0.005396,
+   "eth_perp_mark": 1471.05,
+   "eth_perp_oi_usd_deribit": 224975634,
+   "eth_funding_8h_pct_deribit": -0.0007,
+   "btc_put_call_oi_deribit": 0.793,
+   "eth_put_call_oi_deribit": 0.587,
+   "btc_basis_pct": -0.02,
+   "btc_basis_ann_pct": -0.7,
+   "btc_perp_oi_usd_okx": 1547108534,
+   "btc_funding_8h_pct_okx": 0.001948,
+   "eth_perp_oi_usd_okx": 986389836,
+   "eth_funding_8h_pct_okx": 0.001406,
+   "btc_perp_oi_usd_hyperliquid": 2190000000,
+   "btc_funding_1h_pct_hyperliquid": 0.00125,
+   "eth_perp_oi_usd_hyperliquid": 1128000000,
+   "eth_funding_1h_pct_hyperliquid": 0.001011,
+   "stablecoin_total_usd": 284413273196,
+   "stablecoin_dod_usd": 1230862712,
+   "stablecoin_wow_usd": 2807918309,
+   "etf_btc_daily_usd": -197200000,
+   "etf_btc_7d_usd": 571300000,
+   "etf_btc_2w_usd": null,
+   "ibit_streak_days": null,
+   "macro_next": "联邦政府资金法案待总统签署",
+   "divergence": "现货净主动买入与小额增持承接、Polymarket风险定价改善，但ETF终值连续净流出且价格未收复$49,000，观点与资金确认背离；三所BTC资金费率方向不一致。"
   }
  ]
 }
