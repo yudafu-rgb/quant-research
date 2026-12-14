@@ -1,66 +1,66 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-14 01:00",
+ "data_asof": "2026-12-14 05:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
    "label": "quantum-resistant-ledger (trending)",
-   "entry_price": 1.8387664368930117,
-   "entry_ts": "2026-12-14T01:00:00",
-   "score": 73.9,
+   "entry_price": 1.8405919590392026,
+   "entry_ts": "2026-12-14T05:00:00",
+   "score": 78.8,
    "tier": "C",
-   "reason": "小时线分数73.9（第1名）；RSI(14h) 68.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数78.8（第1名）；RSI(14h) 63.1；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "taiko (trending)",
-   "entry_price": 0.07315253221305534,
-   "entry_ts": "2026-12-14T01:00:00",
-   "score": 73.4,
+   "label": "LEO (LEO Token)",
+   "entry_price": 9.513168763564165,
+   "entry_ts": "2026-12-14T05:00:00",
+   "score": 65.2,
    "tier": "C",
-   "reason": "小时线分数73.4（第2名）；RSI(14h) 69.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数65.2（第3名）；RSI(14h) 43.6；日线向上；市场状态risk-off；板块CEX-token（24h -0.8%）；Tier-C（未过：signal,regime）"
   },
   {
    "label": "pi-network (trending)",
-   "entry_price": 0.06562038302452955,
-   "entry_ts": "2026-12-14T01:00:00",
-   "score": 68.5,
+   "entry_price": 0.06158336726921895,
+   "entry_ts": "2026-12-14T05:00:00",
+   "score": 66.2,
    "tier": "C",
-   "reason": "小时线分数68.5（第3名）；RSI(14h) 69.0；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数66.2（第2名）；RSI(14h) 52.0；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "SOL (Solana)",
-   "entry_price": 57.89,
-   "entry_ts": "2026-12-14T01:00:00",
-   "score": 30.4,
-   "tier": "C",
-   "reason": "小时线分数30.4（第41名）；RSI(14h) 53.4；日线向下；市场状态risk-off；板块L1（24h -0.5%）；Tier-C（未过：signal）"
+   "label": "ADA (Cardano)",
+   "entry_price": 0.1235,
+   "entry_ts": "2026-12-14T05:00:00",
+   "score": 24.3,
+   "tier": "A",
+   "reason": "小时线分数24.3（第38名）；看跌信号：MACD bearish cross；RSI(14h) 41.0；日线向下；市场状态risk-off；板块L1（24h -0.9%）"
   },
   {
-   "label": "DOGE (Dogecoin)",
-   "entry_price": 0.0481,
-   "entry_ts": "2026-12-14T01:00:00",
-   "score": 34.1,
-   "tier": "C",
-   "reason": "小时线分数34.1（第40名）；RSI(14h) 50.8；日线向下；市场状态risk-off；板块Meme（24h -0.1%）；Tier-C（未过：signal）"
+   "label": "NEAR (NEAR Protocol)",
+   "entry_price": 2.506,
+   "entry_ts": "2026-12-14T05:00:00",
+   "score": 35.8,
+   "tier": "A",
+   "reason": "小时线分数35.8（第33名）；看跌信号：MACD bearish cross；RSI(14h) 47.2；日线向下；市场状态risk-off；板块L1（24h -0.9%）"
   },
   {
-   "label": "BTC (Bitcoin)",
-   "entry_price": 47470.03,
-   "entry_ts": "2026-12-14T01:00:00",
-   "score": 35.2,
-   "tier": "C",
-   "reason": "小时线分数35.2（第39名）；RSI(14h) 44.9；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h -0.5%）；Tier-C（未过：signal）"
+   "label": "ETH (Ethereum)",
+   "entry_price": 1456.16,
+   "entry_ts": "2026-12-14T05:00:00",
+   "score": 35.8,
+   "tier": "A",
+   "reason": "小时线分数35.8（第32名）；看跌信号：Breakdown；RSI(14h) 40.3；日线向下；市场状态risk-off；板块L1（24h -0.9%）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-14_0216.json",
- "published_at_toronto": "2026-12-14 02:20",
+ "report": "intraday_run_2026-12-14_0617.json",
+ "published_at_toronto": "2026-12-14 06:21",
  "winrate": {
   "long": {
-   "n": 1162,
+   "n": 1165,
    "win_rate": 40.4,
    "avg_ret": -0.62,
    "insufficient": false
