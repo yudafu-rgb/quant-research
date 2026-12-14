@@ -1,63 +1,63 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-14 09:00",
+ "data_asof": "2026-12-14 13:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "initia (trending)",
-   "entry_price": 0.17833837947305034,
-   "entry_ts": "2026-12-14T09:00:00",
-   "score": 76.6,
+   "label": "mira-3 (trending)",
+   "entry_price": 0.036683144911274654,
+   "entry_ts": "2026-12-14T13:00:00",
+   "score": 75.5,
    "tier": "C",
-   "reason": "小时线分数76.6（第1名）；RSI(14h) 59.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数75.5（第1名）；RSI(14h) 61.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "quantum-resistant-ledger (trending)",
-   "entry_price": 1.8505584071026568,
-   "entry_ts": "2026-12-14T09:00:00",
-   "score": 75.4,
+   "label": "FIGR_HELOC (Figure Heloc)",
+   "entry_price": 1.057353088657415,
+   "entry_ts": "2026-12-14T13:00:00",
+   "score": 75.0,
    "tier": "C",
-   "reason": "小时线分数75.4（第2名）；RSI(14h) 61.5；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数75.0（第2名）；RSI(14h) 52.8；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "BTW (Bitway)",
-   "entry_price": 4.181918060442388,
-   "entry_ts": "2026-12-14T09:00:00",
-   "score": 69.8,
+   "label": "LEO (LEO Token)",
+   "entry_price": 9.562238594388694,
+   "entry_ts": "2026-12-14T13:00:00",
+   "score": 72.2,
    "tier": "C",
-   "reason": "小时线分数69.8（第3名）；RSI(14h) 46.8；日线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数72.2（第3名）；RSI(14h) 49.3；日线向上；市场状态risk-off；板块CEX-token（24h +1.5%）；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "ZEC (Zcash)",
-   "entry_price": 698.42,
-   "entry_ts": "2026-12-14T09:00:00",
-   "score": 36.4,
+   "label": "GRAM (Gram (prev. Toncoin))",
+   "entry_price": 0.757,
+   "entry_ts": "2026-12-14T13:00:00",
+   "score": 34.3,
    "tier": "A",
-   "reason": "小时线分数36.4（第38名）；看跌信号：Breakdown；RSI(14h) 31.8；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块Privacy（24h -4.2%）"
+   "reason": "小时线分数34.3（第30名）；看跌信号：Death cross；RSI(14h) 37.7；日线向下；市场状态risk-off"
   },
   {
-   "label": "WBT (WhiteBIT Coin)",
-   "entry_price": 48.44138760457327,
-   "entry_ts": "2026-12-14T09:00:00",
-   "score": 36.3,
-   "tier": "C",
-   "reason": "小时线分数36.3（第39名）；RSI(14h) 36.6；日线向下；市场状态risk-off；Tier-C（未过：signal）"
+   "label": "kaspa (trending)",
+   "entry_price": 0.023204902574369284,
+   "entry_ts": "2026-12-14T13:00:00",
+   "score": 27.0,
+   "tier": "A",
+   "reason": "小时线分数27.0（第35名）；看跌信号：Breakdown；RSI(14h) 36.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h -2.2%）"
   },
   {
-   "label": "PEPE (Pepe)",
-   "entry_price": 3.58e-06,
-   "entry_ts": "2026-12-14T09:00:00",
-   "score": 37.1,
-   "tier": "C",
-   "reason": "小时线分数37.1（第37名）；RSI(14h) 39.8；日线向下；市场状态risk-off；板块Meme（24h -0.9%）；Tier-C（未过：signal）"
+   "label": "HBAR (Hedera)",
+   "entry_price": 0.04639,
+   "entry_ts": "2026-12-14T13:00:00",
+   "score": 29.4,
+   "tier": "A",
+   "reason": "小时线分数29.4（第34名）；看跌信号：Breakdown；RSI(14h) 30.3；日线向下；市场状态risk-off"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-14_1016.json",
- "published_at_toronto": "2026-12-14 10:20",
+ "report": "intraday_run_2026-12-14_1416.json",
+ "published_at_toronto": "2026-12-14 14:20",
  "winrate": {
   "long": {
    "n": 1166,
