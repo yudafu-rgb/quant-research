@@ -1,72 +1,72 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-15 17:00",
+ "data_asof": "2026-12-15 21:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "LEO (LEO Token)",
-   "entry_price": 9.513882779547895,
-   "entry_ts": "2026-12-15T17:00:00",
-   "score": 70.5,
+   "label": "pearl-2 (trending)",
+   "entry_price": 1.5744720054438042,
+   "entry_ts": "2026-12-15T21:00:00",
+   "score": 71.9,
    "tier": "C",
-   "reason": "小时线分数70.5（第3名）；RSI(14h) 49.4；日线向上；市场状态risk-off；板块CEX-token（24h -2.4%）；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数71.9（第2名）；RSI(14h) 55.3；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   },
   {
    "label": "CC (Canton)",
-   "entry_price": 0.0730395492906457,
-   "entry_ts": "2026-12-15T17:00:00",
-   "score": 61.0,
+   "entry_price": 0.07323784211131477,
+   "entry_ts": "2026-12-15T21:00:00",
+   "score": 60.9,
    "tier": "C",
-   "reason": "小时线分数61.0（第6名）；RSI(14h) 58.5；日线向下；市场状态risk-off；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数60.9（第5名）；RSI(14h) 59.2；日线向下；市场状态risk-off；Tier-C（未过：signal,regime）"
   },
   {
-   "label": "venice-token (trending)",
-   "entry_price": 23.3875915035013,
-   "entry_ts": "2026-12-15T17:00:00",
-   "score": 71.6,
+   "label": "LEO (LEO Token)",
+   "entry_price": 9.472232073872771,
+   "entry_ts": "2026-12-15T21:00:00",
+   "score": 65.9,
    "tier": "C",
-   "reason": "小时线分数71.6（第2名）；RSI(14h) 71.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：rsi,signal,regime）"
+   "reason": "小时线分数65.9（第3名）；RSI(14h) 41.7；日线向上；市场状态risk-off；板块CEX-token（24h -2.6%）；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "GRAM (Gram (prev. Toncoin))",
-   "entry_price": 0.705,
-   "entry_ts": "2026-12-15T17:00:00",
-   "score": 23.7,
+   "label": "CRO (Cronos)",
+   "entry_price": 0.032891002835845826,
+   "entry_ts": "2026-12-15T21:00:00",
+   "score": 28.9,
    "tier": "A",
-   "reason": "小时线分数23.7（第40名）；看跌信号：Breakdown；RSI(14h) 34.5；日线向下；市场状态risk-off"
+   "reason": "小时线分数28.9（第34名）；看跌信号：Breakdown；RSI(14h) 31.4；日线向下；市场状态risk-off；板块CEX-token（24h -2.6%）"
   },
   {
-   "label": "SUI (Sui)",
-   "entry_price": 0.5383,
-   "entry_ts": "2026-12-15T17:00:00",
-   "score": 20.7,
-   "tier": "C",
-   "reason": "小时线分数20.7（第41名）；RSI(14h) 39.2；日线向下；市场状态risk-off；板块L1（24h +1.0%）；Tier-C（未过：signal）"
+   "label": "ethena (trending)",
+   "entry_price": 0.09612345175863406,
+   "entry_ts": "2026-12-15T21:00:00",
+   "score": 37.9,
+   "tier": "A",
+   "reason": "小时线分数37.9（第26名）；看跌信号：Breakdown；RSI(14h) 37.1；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块DeFi（24h -0.1%）"
   },
   {
-   "label": "DOGE (Dogecoin)",
-   "entry_price": 0.04481,
-   "entry_ts": "2026-12-15T17:00:00",
-   "score": 24.0,
+   "label": "GRAM (Gram (prev. Toncoin))",
+   "entry_price": 0.707,
+   "entry_ts": "2026-12-15T21:00:00",
+   "score": 23.6,
    "tier": "C",
-   "reason": "小时线分数24.0（第39名）；RSI(14h) 40.0；日线向下；市场状态risk-off；板块Meme（24h -0.5%）；Tier-C（未过：signal）"
+   "reason": "小时线分数23.6（第37名）；RSI(14h) 40.0；日线向下；市场状态risk-off；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-15_1816.json",
- "published_at_toronto": "2026-12-15 18:21",
+ "report": "intraday_run_2026-12-15_2216.json",
+ "published_at_toronto": "2026-12-15 22:20",
  "winrate": {
   "long": {
-   "n": 1178,
+   "n": 1181,
    "win_rate": 40.0,
    "avg_ret": -0.76,
    "insufficient": false
   },
   "short": {
-   "n": 1253,
+   "n": 1256,
    "win_rate": 57.1,
    "avg_ret": 0.28,
    "insufficient": false
