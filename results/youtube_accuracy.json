@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15 21:03",
+  "generated_at": "2026-12-16 09:04",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
-    "claims": 76,
+    "claims": 79,
     "hits": 24,
-    "misses": 31,
-    "pending": 21
+    "misses": 36,
+    "pending": 19
   },
   "channels": {
     "Benjamin Cowen": {
@@ -19,11 +19,11 @@
     },
     "Btc喬喬": {
       "hits": 1,
-      "misses": 3,
-      "pending": 1,
-      "resolved": 4,
-      "accuracy_pct": 25,
-      "display": "25%（1/4）"
+      "misses": 4,
+      "pending": 0,
+      "resolved": 5,
+      "accuracy_pct": 20,
+      "display": "20%（1/5）"
     },
     "Crypto Jebb": {
       "hits": 3,
@@ -75,11 +75,11 @@
     },
     "K线回忆录": {
       "hits": 5,
-      "misses": 5,
+      "misses": 7,
       "pending": 12,
-      "resolved": 10,
-      "accuracy_pct": 50,
-      "display": "50%（5/10）"
+      "resolved": 12,
+      "accuracy_pct": 42,
+      "display": "42%（5/12）"
     },
     "TraderChenge": {
       "hits": 0,
@@ -123,11 +123,11 @@
     },
     "大漂亮": {
       "hits": 1,
-      "misses": 0,
-      "pending": 1,
-      "resolved": 1,
-      "accuracy_pct": 100,
-      "display": "100%（1/1）"
+      "misses": 1,
+      "pending": 0,
+      "resolved": 2,
+      "accuracy_pct": 50,
+      "display": "50%（1/2）"
     },
     "比特币欧阳": {
       "hits": 1,
@@ -147,11 +147,11 @@
     },
     "比特币米娅老师 Telegram（BTC/ETH）": {
       "hits": 1,
-      "misses": 9,
+      "misses": 10,
       "pending": 1,
-      "resolved": 10,
-      "accuracy_pct": 10,
-      "display": "10%（1/10）"
+      "resolved": 11,
+      "accuracy_pct": 9,
+      "display": "9%（1/11）"
     }
   }
 }
