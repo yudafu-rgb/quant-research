@@ -1,5 +1,5 @@
 {
- "mode": "rebalance",
+ "mode": "valuation",
  "last_close_date": "2026-12-15",
  "cash": 96847.63059701493,
  "holdings_value": 0.0,
@@ -255,5 +255,16 @@
  "new_pending_entries": [],
  "new_pending_exits": [],
  "no_new_close": false,
- "pending_entries_detail": []
+ "watchlist_trend_ok": [
+  {
+   "coin": "QNT",
+   "close": 115.01,
+   "mom126": 0.9589507749957418,
+   "ma200": 112.56459999999998,
+   "prior_max": 149.76,
+   "prior_min": 111.01,
+   "breakout": false,
+   "trend_ok": true
+  }
+ ]
 }
