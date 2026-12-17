@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16 09:04",
+  "generated_at": "2026-12-16 21:03",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
-    "claims": 79,
+    "claims": 81,
     "hits": 24,
     "misses": 36,
-    "pending": 19
+    "pending": 21
   },
   "channels": {
     "Benjamin Cowen": {
@@ -81,6 +81,14 @@
       "accuracy_pct": 42,
       "display": "42%（5/12）"
     },
+    "The Moon（Carl Runefelt）": {
+      "hits": 0,
+      "misses": 0,
+      "pending": 1,
+      "resolved": 0,
+      "accuracy_pct": null,
+      "display": "待验证（1）"
+    },
     "TraderChenge": {
       "hits": 0,
       "misses": 1,
@@ -100,10 +108,10 @@
     "VirtualBacon": {
       "hits": 0,
       "misses": 0,
-      "pending": 2,
+      "pending": 3,
       "resolved": 0,
       "accuracy_pct": null,
-      "display": "待验证（2）"
+      "display": "待验证（3）"
     },
     "「鳄鱼」比特币实盘战神": {
       "hits": 2,
