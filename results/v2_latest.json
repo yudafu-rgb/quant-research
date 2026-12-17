@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-17_0547.json",
- "published_at_toronto": "2026-12-17 00:52",
+ "report": "run_2026-12-17_1354.json",
+ "published_at_toronto": "2026-12-17 09:00",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -11,53 +11,53 @@
    "longs": [
     {
      "label": "venice-token (trending)",
-     "entry_price": 25.4161277799521,
+     "entry_price": 26.29508966688949,
      "entry_ts": "2026-12-17",
-     "score": 73.1,
+     "score": 71.2,
      "tier": "B",
-     "reason": "分数73.1（第2名）；看涨信号：MACD bullish cross；RSI 56.0；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数71.2（第2名）；看涨信号：MACD bullish cross；RSI 58.0；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+    },
+    {
+     "label": "notcoin (trending)",
+     "entry_price": 0.00033504762017345365,
+     "entry_ts": "2026-12-17",
+     "score": 66.5,
+     "tier": "B",
+     "reason": "分数66.5（第5名）；看涨信号：Breakout on volume；RSI 66.9；周线向下；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
      "label": "PEPE (Pepe)",
-     "entry_price": 3.812369799617771e-06,
+     "entry_price": 3.8316630848240695e-06,
      "entry_ts": "2026-12-17",
-     "score": 67.4,
+     "score": 69.9,
      "tier": "C",
-     "reason": "分数67.4（第7名）；RSI 55.2；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
-    },
-    {
-     "label": "genlayer (trending)",
-     "entry_price": 0.03308813870001962,
-     "entry_ts": "2026-12-17",
-     "score": 72.3,
-     "tier": "C",
-     "reason": "分数72.3（第3名）；RSI 50.0；周线向下；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数69.9（第3名）；RSI 55.7；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "BTC (Bitcoin)",
-     "entry_price": 45002.441574138014,
+     "label": "NEAR (NEAR Protocol)",
+     "entry_price": 2.2944639429644447,
      "entry_ts": "2026-12-17",
-     "score": 19.7,
-     "tier": "C",
-     "reason": "分数19.7（第42名）；RSI 30.1；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "score": 27.1,
+     "tier": "A",
+     "reason": "分数27.1（第36名）；看跌信号：Breakdown；RSI 30.6；周线向上；市场状态risk-off"
     },
     {
-     "label": "SOL (Solana)",
-     "entry_price": 55.613596781206304,
+     "label": "BTC (Bitcoin)",
+     "entry_price": 45476.57009651602,
      "entry_ts": "2026-12-17",
-     "score": 20.1,
+     "score": 20.8,
      "tier": "C",
-     "reason": "分数20.1（第41名）；RSI 30.8；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "reason": "分数20.8（第45名）；RSI 31.6；周线向下；市场状态risk-off；Tier-C（未过：signal）"
     },
     {
      "label": "WBT (WhiteBIT Coin)",
-     "entry_price": 46.58372389529425,
+     "entry_price": 47.305447528773364,
      "entry_ts": "2026-12-17",
-     "score": 20.4,
+     "score": 22.2,
      "tier": "C",
-     "reason": "分数20.4（第40名）；RSI 32.7；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "reason": "分数22.2（第44名）；RSI 34.8；周线向下；市场状态risk-off；Tier-C（未过：signal）"
     }
    ]
   },
