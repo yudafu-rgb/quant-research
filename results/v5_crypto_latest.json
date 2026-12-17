@@ -1,5 +1,5 @@
 {
- "mode": "rebalance",
+ "mode": "valuation",
  "last_close_date": "2026-12-16",
  "cash": 96847.63059701493,
  "holdings_value": 0.0,
@@ -255,5 +255,16 @@
  "new_pending_entries": [],
  "new_pending_exits": [],
  "no_new_close": false,
- "pending_entries_detail": []
+ "watchlist_trend_ok": [
+  {
+   "coin": "PEPE",
+   "close": 3.61e-06,
+   "mom126": 0.35205992509363315,
+   "ma200": 3.4918500000000003e-06,
+   "prior_max": 3.67e-06,
+   "prior_min": 2.53e-06,
+   "breakout": false,
+   "trend_ok": true
+  }
+ ]
 }
