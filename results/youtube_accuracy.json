@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17 21:04",
+  "generated_at": "2026-12-18 09:02",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
-    "claims": 81,
-    "hits": 24,
-    "misses": 39,
-    "pending": 18
+    "claims": 82,
+    "hits": 25,
+    "misses": 40,
+    "pending": 17
   },
   "channels": {
     "Benjamin Cowen": {
@@ -20,7 +20,7 @@
     "Btc喬喬": {
       "hits": 1,
       "misses": 4,
-      "pending": 0,
+      "pending": 1,
       "resolved": 5,
       "accuracy_pct": 20,
       "display": "20%（1/5）"
@@ -74,12 +74,12 @@
       "display": "0%（0/1）"
     },
     "K线回忆录": {
-      "hits": 5,
-      "misses": 9,
-      "pending": 10,
-      "resolved": 14,
-      "accuracy_pct": 36,
-      "display": "36%（5/14）"
+      "hits": 6,
+      "misses": 10,
+      "pending": 8,
+      "resolved": 16,
+      "accuracy_pct": 38,
+      "display": "38%（6/16）"
     },
     "The Moon（Carl Runefelt）": {
       "hits": 0,
