@@ -1,5 +1,5 @@
 {
- "mode": "rebalance",
+ "mode": "valuation",
  "last_close_date": "2026-12-17",
  "cash": 96847.63059701493,
  "holdings_value": 0.0,
@@ -249,17 +249,38 @@
    "trend_ok": false
   }
  ],
- "pending_entries_before": [],
- "pending_exits_before": [],
- "trades_today": [],
- "new_pending_entries": [
+ "pending_entries_before": [
   {
    "coin": "PEPE",
    "breakout_price": 3.83e-06,
    "mom126": 0.43445692883895126
   }
  ],
+ "pending_exits_before": [],
+ "trades_today": [],
+ "new_pending_entries": [],
  "new_pending_exits": [],
  "no_new_close": false,
- "pending_entries_detail": []
+ "watchlist_trend_ok": [
+  {
+   "coin": "QNT",
+   "close": 118.28,
+   "mom126": 1.0112225811936746,
+   "ma200": 113.0001,
+   "prior_max": 147.0,
+   "prior_min": 111.01,
+   "breakout": false,
+   "trend_ok": true
+  },
+  {
+   "coin": "PEPE",
+   "close": 3.83e-06,
+   "mom126": 0.43445692883895126,
+   "ma200": 3.4939500000000002e-06,
+   "prior_max": 3.67e-06,
+   "prior_min": 2.53e-06,
+   "breakout": true,
+   "trend_ok": true
+  }
+ ]
 }
