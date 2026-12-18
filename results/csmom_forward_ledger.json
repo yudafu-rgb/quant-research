@@ -225,6 +225,21 @@
       "exit_price_date": null,
       "exit_price_fallback": false,
       "ret": null
+    },
+    {
+      "signal_date": "2026-11-30",
+      "rebalance_date": "2026-12-01",
+      "symbol": "BRK-B",
+      "weight": 0.2,
+      "entry_price": 574.0900268554688,
+      "entry_price_date": "2026-12-01",
+      "evaluated": false,
+      "exit_signal_date": null,
+      "exit_rebalance_date": null,
+      "exit_price": null,
+      "exit_price_date": null,
+      "exit_price_fallback": false,
+      "ret": null
     }
   ],
   "skipped": [],
@@ -232,14 +247,14 @@
     "latest_signal_date": "2026-11-30",
     "latest_rebalance_date": "2026-12-01",
     "latest_symbols": [
-      "ABBV",
       "MA",
       "V",
       "LLY",
-      "JNJ"
+      "JNJ",
+      "BRK-B"
     ],
-    "n_picks_total": 15,
-    "n_pending": 5,
+    "n_picks_total": 16,
+    "n_pending": 6,
     "n_evaluated": 10,
     "wins": 5,
     "win_rate": 0.5,
@@ -248,5 +263,5 @@
     "return_basis": "open-to-open price return, costs excluded",
     "holding": "one monthly rebalance cycle (signal month-end, executed next trading day open)"
   },
-  "last_updated": "2026-12-15"
+  "last_updated": "2026-12-18"
 }
