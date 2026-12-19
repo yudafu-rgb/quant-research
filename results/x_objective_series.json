@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14 20:30",
+ "generated_at": "2026-12-19 09:30",
  "note": "每期一行结构化客观数据（Deribit/OKX/Hyperliquid 永续、期权看跌看涨比、基差、稳定币、ETF、宏观）。OKX 与 Hyperliquid 列自 2026-11-15 20:30 期起填值（此前为 null）；Bybit 因 CloudFront 地域屏蔽无法直连，暂空；Binance 期货地域限制、Coinglass 需付费 Key。funding 单位：Deribit/OKX 为 8h 百分比，Hyperliquid 为 1h 百分比。注意：第 24–26 期 Deribit 列存的是小数（小 100 倍，如 0.000065 即 0.0065%），自 2026-11-16 09:30 期起改按百分比存，读数时注意口径断点。ETF 日值为最近已公布交易日（11月18日：BTC -$306.5M、ETH -$39.8M）；7日值为 Farside 口径 7 个交易日合计（bitcoinalmanack/whaleroom 交叉印证约-$14.03亿）。稳定币 DoD/WoW 均按 DefiLlama 图表口径：DoD 为当日 00:00 UTC 总量与前一日 00:00 UTC 总量之差，WoW 为与 7 日前 00:00 UTC 总量之差（自 2026-11-19 09:30 期起按此口径；此前 DoD 按与上一期时间序列总量之差计）。",
  "rows": [
   {
@@ -2140,6 +2140,37 @@
    "ibit_streak_days": null,
    "macro_next": "未来48小时无重大宏观数据；日本央行新利率12月21日生效",
    "divergence": "Poppe看测试$50,000、投降式已实现亏损创新高与Polymarket风险定价跳升偏稳，但BTC ETF连续第6个交易日净流出、12月18日流量未出，观点与资金确认背离。"
+  },
+  {
+   "run_toronto": "2026-12-19 09:30",
+   "fetched_at": "12月19日约 09:30（多伦多时间）",
+   "btc_perp_mark": 47243.89,
+   "btc_perp_oi_usd_deribit": 707266800,
+   "btc_funding_8h_pct_deribit": 0.000415,
+   "eth_perp_mark": 1561.11,
+   "eth_perp_oi_usd_deribit": 244515171,
+   "eth_funding_8h_pct_deribit": 0.0004,
+   "btc_put_call_oi_deribit": 0.785,
+   "eth_put_call_oi_deribit": 0.565,
+   "btc_basis_pct": -0.003,
+   "btc_basis_ann_pct": -0.2,
+   "btc_perp_oi_usd_okx": 1538787911,
+   "btc_funding_8h_pct_okx": 0.00485,
+   "eth_perp_oi_usd_okx": 1141133334,
+   "eth_funding_8h_pct_okx": 0.01,
+   "btc_perp_oi_usd_hyperliquid": 2223652794,
+   "btc_funding_1h_pct_hyperliquid": 0.00125,
+   "eth_perp_oi_usd_hyperliquid": 1232277731,
+   "eth_funding_1h_pct_hyperliquid": 0.00125,
+   "stablecoin_total_usd": 280820078700,
+   "stablecoin_dod_usd": -494720389,
+   "stablecoin_wow_usd": -1155777165,
+   "etf_btc_daily_usd": 12600000,
+   "etf_btc_7d_usd": null,
+   "etf_btc_2w_usd": null,
+   "ibit_streak_days": null,
+   "macro_next": "未来48小时无重大宏观数据；12月21日日本央行新利率生效、12月23日美国PCE",
+   "divergence": "ETF单日双净流入与Polymarket风险定价改善偏稳，但当周BTC ETF仍净流出$9.024亿、休眠OG钱包转出4,341枚BTC去向未明，观点与资金确认仍背离。"
   }
  ]
 }
