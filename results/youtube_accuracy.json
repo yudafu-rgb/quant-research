@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18 21:02",
+  "generated_at": "2026-12-19 09:04",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
-    "claims": 84,
-    "hits": 25,
+    "claims": 85,
+    "hits": 27,
     "misses": 40,
-    "pending": 19
+    "pending": 18
   },
   "channels": {
     "Benjamin Cowen": {
@@ -82,12 +82,12 @@
       "display": "0%（0/1）"
     },
     "K线回忆录": {
-      "hits": 6,
+      "hits": 8,
       "misses": 10,
-      "pending": 8,
-      "resolved": 16,
-      "accuracy_pct": 38,
-      "display": "38%（6/16）"
+      "pending": 6,
+      "resolved": 18,
+      "accuracy_pct": 44,
+      "display": "44%（8/18）"
     },
     "The Moon（Carl Runefelt）": {
       "hits": 0,
@@ -108,7 +108,7 @@
     "TraderChenge Telegram（BTC）": {
       "hits": 2,
       "misses": 3,
-      "pending": 1,
+      "pending": 2,
       "resolved": 5,
       "accuracy_pct": 40,
       "display": "40%（2/5）"
