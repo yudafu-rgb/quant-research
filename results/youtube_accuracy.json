@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18 09:02",
+  "generated_at": "2026-12-18 21:02",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
-    "claims": 82,
+    "claims": 84,
     "hits": 25,
     "misses": 40,
-    "pending": 17
+    "pending": 19
   },
   "channels": {
     "Benjamin Cowen": {
@@ -24,6 +24,14 @@
       "resolved": 5,
       "accuracy_pct": 20,
       "display": "20%（1/5）"
+    },
+    "Crypto Capital Venture": {
+      "hits": 0,
+      "misses": 0,
+      "pending": 1,
+      "resolved": 0,
+      "accuracy_pct": null,
+      "display": "待验证（1）"
     },
     "Crypto Jebb": {
       "hits": 3,
@@ -156,7 +164,7 @@
     "比特币米娅老师 Telegram（BTC/ETH）": {
       "hits": 1,
       "misses": 10,
-      "pending": 1,
+      "pending": 2,
       "resolved": 11,
       "accuracy_pct": 9,
       "display": "9%（1/11）"
