@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-19_1347.json",
- "published_at_toronto": "2026-12-19 08:52",
+ "report": "run_2026-12-19_2146.json",
+ "published_at_toronto": "2026-12-19 16:52",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -10,54 +10,54 @@
    "skip_reason": null,
    "longs": [
     {
-     "label": "momentum-3 (trending)",
-     "entry_price": 0.19848752986336737,
-     "entry_ts": "2026-12-19",
-     "score": 80.0,
-     "tier": "B",
-     "reason": "分数80.0（第1名）；看涨信号：Breakout on volume；RSI 66.4；周线向上；市场状态risk-off；Tier-B（未过：regime）"
-    },
-    {
-     "label": "starknet (trending)",
-     "entry_price": 0.04666329737227996,
-     "entry_ts": "2026-12-19",
-     "score": 65.9,
-     "tier": "B",
-     "reason": "分数65.9（第7名）；看涨信号：MACD bullish cross；RSI 56.4；周线向上；市场状态risk-off；Tier-B（未过：regime）"
-    },
-    {
      "label": "PEPE (Pepe)",
-     "entry_price": 4.165017947172791e-06,
+     "entry_price": 4.167824719735774e-06,
      "entry_ts": "2026-12-19",
-     "score": 71.3,
+     "score": 71.7,
      "tier": "C",
-     "reason": "分数71.3（第3名）；RSI 63.3；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数71.7（第1名）；RSI 63.4；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+    },
+    {
+     "label": "venice-token (trending)",
+     "entry_price": 28.985832167199682,
+     "entry_ts": "2026-12-19",
+     "score": 69.5,
+     "tier": "C",
+     "reason": "分数69.5（第3名）；RSI 64.1；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+    },
+    {
+     "label": "ENA (Ethena)",
+     "entry_price": 0.13671229293384285,
+     "entry_ts": "2026-12-19",
+     "score": 66.5,
+     "tier": "C",
+     "reason": "分数66.5（第5名）；RSI 65.9；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "gala (trending)",
-     "entry_price": 0.0009934360656639876,
+     "label": "jelly-my-jelly (trending)",
+     "entry_price": 0.021871243318581573,
      "entry_ts": "2026-12-19",
-     "score": 27.7,
-     "tier": "A",
-     "reason": "分数27.7（第41名）；看跌信号：Breakdown；RSI 31.7；周线向下；市场状态risk-off"
+     "score": 38.5,
+     "tier": "C",
+     "reason": "分数38.5（第29名）；看跌信号：MACD bearish cross、Breakdown；RSI 35.6；周线向下；市场状态risk-off；Tier-C（未过：score）"
     },
     {
      "label": "BTC (Bitcoin)",
-     "entry_price": 47199.78935644667,
+     "entry_price": 47220.41874898765,
      "entry_ts": "2026-12-19",
-     "score": 23.5,
+     "score": 22.1,
      "tier": "C",
-     "reason": "分数23.5（第44名）；RSI 37.9；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "reason": "分数22.1（第44名）；RSI 38.0；周线向下；市场状态risk-off；Tier-C（未过：signal）"
     },
     {
      "label": "GRAM (Gram (prev. Toncoin))",
-     "entry_price": 0.7620036804273077,
+     "entry_price": 0.7672435595407799,
      "entry_ts": "2026-12-19",
-     "score": 26.7,
+     "score": 25.5,
      "tier": "C",
-     "reason": "分数26.7（第43名）；RSI 40.3；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "reason": "分数25.5（第43名）；RSI 41.0；周线向下；市场状态risk-off；Tier-C（未过：signal）"
     }
    ]
   },
