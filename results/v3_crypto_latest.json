@@ -1,74 +1,74 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-20 09:00",
+ "data_asof": "2026-12-20 13:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "lighter (trending)",
-   "entry_price": 2.6467616549265287,
-   "entry_ts": "2026-12-20T09:00:00",
-   "score": 67.2,
-   "tier": "B",
-   "reason": "小时线分数67.2（第9名）；看涨信号：MACD bullish cross；RSI(14h) 64.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-B（未过：regime）"
-  },
-  {
-   "label": "LTC (Litecoin)",
-   "entry_price": 43.48,
-   "entry_ts": "2026-12-20T09:00:00",
-   "score": 65.2,
-   "tier": "B",
-   "reason": "小时线分数65.2（第10名）；看涨信号：MACD bullish cross；RSI(14h) 57.9；日线向下；市场状态risk-off；板块L1（24h -1.3%）；Tier-B（未过：regime）"
-  },
-  {
-   "label": "PEPE (Pepe)",
-   "entry_price": 4.06e-06,
-   "entry_ts": "2026-12-20T09:00:00",
-   "score": 69.7,
+   "label": "VVV (Venice Token)",
+   "entry_price": 30.419992685349484,
+   "entry_ts": "2026-12-20T13:00:00",
+   "score": 84.9,
    "tier": "C",
-   "reason": "小时线分数69.7（第7名）；RSI(14h) 45.3；日线向上；市场状态risk-off；板块Meme（24h -2.5%）；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数84.9（第1名）；RSI(14h) 55.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+  },
+  {
+   "label": "algorand (trending)",
+   "entry_price": 0.11293005451970349,
+   "entry_ts": "2026-12-20T13:00:00",
+   "score": 77.0,
+   "tier": "C",
+   "reason": "小时线分数77.0（第2名）；RSI(14h) 68.3；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L1（24h +1.1%）；Tier-C（未过：signal,regime）"
+  },
+  {
+   "label": "initia (trending)",
+   "entry_price": 0.3348380057618806,
+   "entry_ts": "2026-12-20T13:00:00",
+   "score": 70.9,
+   "tier": "C",
+   "reason": "小时线分数70.9（第4名）；RSI(14h) 63.1；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "XLM (Stellar)",
-   "entry_price": 0.1176,
-   "entry_ts": "2026-12-20T09:00:00",
-   "score": 38.5,
-   "tier": "A",
-   "reason": "小时线分数38.5（第35名）；看跌信号：MACD bearish cross；RSI(14h) 42.9；日线向下；市场状态risk-off；板块Payments（24h -2.0%）"
+   "label": "NEAR (NEAR Protocol)",
+   "entry_price": 2.351,
+   "entry_ts": "2026-12-20T13:00:00",
+   "score": 33.2,
+   "tier": "C",
+   "reason": "小时线分数33.2（第37名）；RSI(14h) 46.2；日线向下；市场状态risk-off；板块L1（24h +1.1%）；Tier-C（未过：signal）"
+  },
+  {
+   "label": "CRO (Cronos)",
+   "entry_price": 0.033160914559998554,
+   "entry_ts": "2026-12-20T13:00:00",
+   "score": 34.1,
+   "tier": "C",
+   "reason": "小时线分数34.1（第36名）；RSI(14h) 41.4；日线向下；市场状态risk-off；板块CEX-token（24h -1.0%）；Tier-C（未过：signal）"
   },
   {
    "label": "SHIB (Shiba Inu)",
-   "entry_price": 3.2e-06,
-   "entry_ts": "2026-12-20T09:00:00",
-   "score": 38.2,
-   "tier": "A",
-   "reason": "小时线分数38.2（第36名）；看跌信号：Breakdown；RSI(14h) 37.9；日线向下；市场状态risk-off；板块Meme（24h -2.5%）"
-  },
-  {
-   "label": "HBAR (Hedera)",
-   "entry_price": 0.04737,
-   "entry_ts": "2026-12-20T09:00:00",
-   "score": 39.4,
-   "tier": "A",
-   "reason": "小时线分数39.4（第32名）；看跌信号：Breakdown；RSI(14h) 41.7；日线向下；市场状态risk-off"
+   "entry_price": 3.23e-06,
+   "entry_ts": "2026-12-20T13:00:00",
+   "score": 35.7,
+   "tier": "C",
+   "reason": "小时线分数35.7（第35名）；RSI(14h) 47.4；日线向下；市场状态risk-off；板块Meme（24h -0.8%）；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-20_1017.json",
- "published_at_toronto": "2026-12-20 10:20",
+ "report": "intraday_run_2026-12-20_1417.json",
+ "published_at_toronto": "2026-12-20 14:20",
  "winrate": {
   "long": {
-   "n": 1251,
-   "win_rate": 41.0,
-   "avg_ret": -0.65,
+   "n": 1258,
+   "win_rate": 41.3,
+   "avg_ret": -0.62,
    "insufficient": false
   },
   "short": {
-   "n": 1334,
-   "win_rate": 56.1,
-   "avg_ret": 0.17,
+   "n": 1337,
+   "win_rate": 56.2,
+   "avg_ret": 0.2,
    "insufficient": false
   }
  }
