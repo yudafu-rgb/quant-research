@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-20_1347.json",
- "published_at_toronto": "2026-12-20 08:52",
+ "report": "run_2026-12-20_2146.json",
+ "published_at_toronto": "2026-12-20 16:51",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -11,53 +11,53 @@
    "longs": [
     {
      "label": "starknet (trending)",
-     "entry_price": 0.05043823544558832,
+     "entry_price": 0.05257247057076628,
      "entry_ts": "2026-12-20",
-     "score": 67.1,
+     "score": 71.0,
      "tier": "B",
-     "reason": "分数67.1（第5名）；看涨信号：MACD bullish cross；RSI 59.7；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数71.0（第3名）；看涨信号：MACD bullish cross；RSI 61.3；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
      "label": "FIGR_HELOC (Figure Heloc)",
      "entry_price": 1.0653838460121399,
      "entry_ts": "2026-12-20",
-     "score": 64.2,
+     "score": 65.3,
      "tier": "B",
-     "reason": "分数64.2（第7名）；看涨信号：MACD bullish cross；RSI 55.1；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数65.3（第7名）；看涨信号：MACD bullish cross；RSI 55.1；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
      "label": "VVV (Venice Token)",
-     "entry_price": 31.40921493603173,
+     "entry_price": 31.573957471640668,
      "entry_ts": "2026-12-20",
-     "score": 69.8,
+     "score": 78.6,
      "tier": "C",
-     "reason": "分数69.8（第3名）；RSI 68.4；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数78.6（第1名）；RSI 68.7；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "XAUT (Tether Gold)",
-     "entry_price": 3639.0292875159066,
+     "label": "ondo-finance (trending)",
+     "entry_price": 0.19217655704225783,
      "entry_ts": "2026-12-20",
-     "score": 38.4,
+     "score": 27.6,
      "tier": "C",
-     "reason": "分数38.4（第29名）；看跌信号：MACD bearish cross；RSI 43.9；周线向下；市场状态risk-off；Tier-C（未过：score）"
+     "reason": "分数27.6（第34名）；看跌信号：Breakdown；RSI 27.2；周线向下；市场状态risk-off；Tier-C（未过：rsi）"
     },
     {
      "label": "BTC (Bitcoin)",
-     "entry_price": 47167.17675298286,
+     "entry_price": 46299.667374044184,
      "entry_ts": "2026-12-20",
-     "score": 22.4,
+     "score": 21.5,
      "tier": "C",
-     "reason": "分数22.4（第44名）；RSI 38.2；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "reason": "分数21.5（第41名）；RSI 35.4；周线向下；市场状态risk-off；Tier-C（未过：signal）"
     },
     {
      "label": "CRO (Cronos)",
-     "entry_price": 0.03351733235729414,
+     "entry_price": 0.03316899632319518,
      "entry_ts": "2026-12-20",
-     "score": 22.4,
+     "score": 23.7,
      "tier": "C",
-     "reason": "分数22.4（第45名）；RSI 39.7；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "reason": "分数23.7（第40名）；RSI 38.9；周线向下；市场状态risk-off；Tier-C（未过：signal）"
     }
    ]
   },
