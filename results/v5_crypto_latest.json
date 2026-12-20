@@ -1,5 +1,5 @@
 {
- "mode": "rebalance",
+ "mode": "valuation",
  "last_close_date": "2026-12-19",
  "cash": 77449.05018843284,
  "holdings_value": 20352.75079551481,
@@ -260,17 +260,48 @@
    "trend_ok": false
   }
  ],
- "pending_entries_before": [],
- "pending_exits_before": [],
- "trades_today": [],
- "new_pending_entries": [
+ "pending_entries_before": [
   {
    "coin": "ENA",
    "breakout_price": 0.1327,
    "mom126": 0.5323325635103928
   }
  ],
+ "pending_exits_before": [],
+ "trades_today": [],
+ "new_pending_entries": [],
  "new_pending_exits": [],
  "no_new_close": false,
- "pending_entries_detail": []
+ "watchlist_trend_ok": [
+  {
+   "coin": "QNT",
+   "close": 125.03,
+   "mom126": 1.1542039972432807,
+   "ma200": 113.5098,
+   "prior_max": 144.99,
+   "prior_min": 111.01,
+   "breakout": false,
+   "trend_ok": true
+  },
+  {
+   "coin": "PEPE",
+   "close": 4.14e-06,
+   "mom126": 0.5741444866920153,
+   "ma200": 3.50175e-06,
+   "prior_max": 3.94e-06,
+   "prior_min": 2.53e-06,
+   "breakout": true,
+   "trend_ok": true
+  },
+  {
+   "coin": "ENA",
+   "close": 0.1327,
+   "mom126": 0.5323325635103928,
+   "ma200": 0.1318325,
+   "prior_max": 0.1195,
+   "prior_min": 0.0854,
+   "breakout": true,
+   "trend_ok": true
+  }
+ ]
 }
