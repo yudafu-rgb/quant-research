@@ -1,73 +1,73 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-19 21:00",
+ "data_asof": "2026-12-20 01:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "initia (trending)",
-   "entry_price": 0.28424491942691393,
-   "entry_ts": "2026-12-19T21:00:00",
-   "score": 69.8,
-   "tier": "C",
-   "reason": "小时线分数69.8（第1名）；RSI(14h) 47.8；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
+   "label": "starknet (trending)",
+   "entry_price": 0.0475212091464802,
+   "entry_ts": "2026-12-20T01:00:00",
+   "score": 68.5,
+   "tier": "B",
+   "reason": "小时线分数68.5（第3名）；看涨信号：MACD bullish cross；RSI(14h) 68.4；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块L2（24h +4.5%）；Tier-B（未过：regime）"
   },
   {
-   "label": "ENA (Ethena)",
-   "entry_price": 0.1314,
-   "entry_ts": "2026-12-19T21:00:00",
-   "score": 66.2,
-   "tier": "C",
-   "reason": "小时线分数66.2（第3名）；RSI(14h) 61.4；日线向上；市场状态risk-off；🔥trending关注度加成+2分；板块DeFi（24h +4.1%）；Tier-C（未过：signal,regime）"
+   "label": "pons (trending)",
+   "entry_price": 0.15851596585556432,
+   "entry_ts": "2026-12-20T01:00:00",
+   "score": 60.9,
+   "tier": "B",
+   "reason": "小时线分数60.9（第7名）；看涨信号：MACD bullish cross；RSI(14h) 58.0；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-B（未过：regime）"
   },
   {
-   "label": "PEPE (Pepe)",
-   "entry_price": 4.09e-06,
-   "entry_ts": "2026-12-19T21:00:00",
-   "score": 63.8,
-   "tier": "C",
-   "reason": "小时线分数63.8（第4名）；RSI(14h) 48.3；日线向上；市场状态risk-off；板块Meme（24h -1.5%）；Tier-C（未过：signal,regime）"
+   "label": "QNT (Quant)",
+   "entry_price": 124.92,
+   "entry_ts": "2026-12-20T01:00:00",
+   "score": 64.6,
+   "tier": "B",
+   "reason": "小时线分数64.6（第4名）；看涨信号：MACD bullish cross；RSI(14h) 61.7；日线向下；市场状态risk-off；Tier-B（未过：regime）"
   }
  ],
  "shorts": [
   {
-   "label": "CRO (Cronos)",
-   "entry_price": 0.03410851322856476,
-   "entry_ts": "2026-12-19T21:00:00",
-   "score": 31.9,
+   "label": "peaq-2 (trending)",
+   "entry_price": 0.016226699702920445,
+   "entry_ts": "2026-12-20T01:00:00",
+   "score": 19.0,
    "tier": "A",
-   "reason": "小时线分数31.9（第38名）；看跌信号：Breakdown；RSI(14h) 33.5；日线向下；市场状态risk-off；板块CEX-token（24h -1.3%）"
+   "reason": "小时线分数19.0（第40名）；看跌信号：Breakdown；RSI(14h) 30.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分"
   },
   {
-   "label": "XRP (XRP)",
-   "entry_price": 0.7829,
-   "entry_ts": "2026-12-19T21:00:00",
-   "score": 36.2,
+   "label": "fetch-ai (trending)",
+   "entry_price": 0.08398989222384114,
+   "entry_ts": "2026-12-20T01:00:00",
+   "score": 24.4,
    "tier": "A",
-   "reason": "小时线分数36.2（第32名）；看跌信号：Breakdown；RSI(14h) 42.5；日线向下；市场状态risk-off；板块Payments（24h -1.4%）"
+   "reason": "小时线分数24.4（第37名）；看跌信号：Breakdown；RSI(14h) 30.2；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块AI（24h -3.7%）"
   },
   {
-   "label": "XLM (Stellar)",
-   "entry_price": 0.1182,
-   "entry_ts": "2026-12-19T21:00:00",
-   "score": 27.3,
-   "tier": "C",
-   "reason": "小时线分数27.3（第39名）；RSI(14h) 40.7；日线向下；市场状态risk-off；🔥trending关注度加成+2分；板块Payments（24h -1.4%）；Tier-C（未过：signal）"
+   "label": "BTW (Bitway)",
+   "entry_price": 2.9602172009173007,
+   "entry_ts": "2026-12-20T01:00:00",
+   "score": 28.9,
+   "tier": "A",
+   "reason": "小时线分数28.9（第36名）；看跌信号：Breakdown；RSI(14h) 30.3；日线向上；市场状态risk-off"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-19_2216.json",
- "published_at_toronto": "2026-12-19 22:20",
+ "report": "intraday_run_2026-12-20_0216.json",
+ "published_at_toronto": "2026-12-20 02:19",
  "winrate": {
   "long": {
-   "n": 1245,
+   "n": 1247,
    "win_rate": 40.8,
-   "avg_ret": -0.67,
+   "avg_ret": -0.66,
    "insufficient": false
   },
   "short": {
-   "n": 1326,
-   "win_rate": 56.0,
+   "n": 1329,
+   "win_rate": 56.1,
    "avg_ret": 0.16,
    "insufficient": false
   }
