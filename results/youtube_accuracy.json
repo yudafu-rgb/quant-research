@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19 21:01",
+  "generated_at": "2026-12-20 09:05",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
-    "claims": 85,
+    "claims": 87,
     "hits": 27,
-    "misses": 40,
+    "misses": 42,
     "pending": 18
   },
   "channels": {
@@ -83,11 +83,11 @@
     },
     "K线回忆录": {
       "hits": 8,
-      "misses": 10,
-      "pending": 6,
-      "resolved": 18,
-      "accuracy_pct": 44,
-      "display": "44%（8/18）"
+      "misses": 12,
+      "pending": 4,
+      "resolved": 20,
+      "accuracy_pct": 40,
+      "display": "40%（8/20）"
     },
     "The Moon（Carl Runefelt）": {
       "hits": 0,
@@ -116,7 +116,7 @@
     "VirtualBacon": {
       "hits": 0,
       "misses": 1,
-      "pending": 2,
+      "pending": 3,
       "resolved": 1,
       "accuracy_pct": 0,
       "display": "0%（0/1）"
@@ -164,7 +164,7 @@
     "比特币米娅老师 Telegram（BTC/ETH）": {
       "hits": 1,
       "misses": 10,
-      "pending": 2,
+      "pending": 3,
       "resolved": 11,
       "accuracy_pct": 9,
       "display": "9%（1/11）"
