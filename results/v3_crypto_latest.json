@@ -1,74 +1,74 @@
 {
  "regime": "risk-off",
- "data_asof": "2026-12-21 13:00",
+ "data_asof": "2026-12-21 17:00",
  "skipped": false,
  "skip_reason": null,
  "longs": [
   {
-   "label": "home (trending)",
-   "entry_price": 0.00693,
-   "entry_ts": "2026-12-21T13:00:00",
-   "score": 66.9,
-   "tier": "C",
-   "reason": "小时线分数66.9（第2名）；RSI(14h) 76.6；日线向下；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：rsi,signal,regime）"
+   "label": "ENA (Ethena)",
+   "entry_price": 0.1222,
+   "entry_ts": "2026-12-21T17:00:00",
+   "score": 63.1,
+   "tier": "B",
+   "reason": "小时线分数63.1（第3名）；看涨信号：MACD bullish cross；RSI(14h) 46.1；日线向上；市场状态risk-off；板块DeFi（24h -1.0%）；Tier-B（未过：regime）"
+  },
+  {
+   "label": "TAO (Bittensor)",
+   "entry_price": 167.6,
+   "entry_ts": "2026-12-21T17:00:00",
+   "score": 60.3,
+   "tier": "B",
+   "reason": "小时线分数60.3（第4名）；看涨信号：MACD bullish cross；RSI(14h) 46.6；日线向下；市场状态risk-off；板块AI（24h -2.0%）；Tier-B（未过：regime）"
   },
   {
    "label": "venice-token (trending)",
-   "entry_price": 29.056457158544333,
-   "entry_ts": "2026-12-21T13:00:00",
-   "score": 67.2,
+   "entry_price": 29.26078702994974,
+   "entry_ts": "2026-12-21T17:00:00",
+   "score": 68.3,
    "tier": "C",
-   "reason": "小时线分数67.2（第1名）；RSI(14h) 37.3；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
-  },
-  {
-   "label": "CC (Canton)",
-   "entry_price": 0.07618944064483038,
-   "entry_ts": "2026-12-21T13:00:00",
-   "score": 64.7,
-   "tier": "C",
-   "reason": "小时线分数64.7（第3名）；RSI(14h) 49.8；日线向下；市场状态risk-off；Tier-C（未过：signal,regime）"
+   "reason": "小时线分数68.3（第1名）；RSI(14h) 41.6；日线向上；市场状态risk-off；🔥trending关注度加成+2分；Tier-C（未过：signal,regime）"
   }
  ],
  "shorts": [
   {
-   "label": "BCH (Bitcoin Cash)",
-   "entry_price": 174.2,
-   "entry_ts": "2026-12-21T13:00:00",
-   "score": 22.3,
-   "tier": "C",
-   "reason": "小时线分数22.3（第36名）；RSI(14h) 31.1；日线向下；市场状态risk-off；板块L1（24h -5.6%）；Tier-C（未过：signal）"
+   "label": "WBT (WhiteBIT Coin)",
+   "entry_price": 46.709138850010845,
+   "entry_ts": "2026-12-21T17:00:00",
+   "score": 33.2,
+   "tier": "A",
+   "reason": "小时线分数33.2（第34名）；看跌信号：Death cross；RSI(14h) 35.6；日线向下；市场状态risk-off"
   },
   {
-   "label": "SHIB (Shiba Inu)",
-   "entry_price": 3.1e-06,
-   "entry_ts": "2026-12-21T13:00:00",
-   "score": 25.3,
+   "label": "XLM (Stellar)",
+   "entry_price": 0.111,
+   "entry_ts": "2026-12-21T17:00:00",
+   "score": 22.1,
    "tier": "C",
-   "reason": "小时线分数25.3（第32名）；RSI(14h) 33.5；日线向下；市场状态risk-off；板块Meme（24h -4.4%）；Tier-C（未过：signal）"
+   "reason": "小时线分数22.1（第40名）；RSI(14h) 30.2；日线向下；市场状态risk-off；板块Payments（24h -3.0%）；Tier-C（未过：signal）"
   },
   {
-   "label": "OKB (OKB)",
-   "entry_price": 78.27408252598032,
-   "entry_ts": "2026-12-21T13:00:00",
-   "score": 35.7,
+   "label": "GRAM (Gram (prev. Toncoin))",
+   "entry_price": 0.724,
+   "entry_ts": "2026-12-21T17:00:00",
+   "score": 27.0,
    "tier": "C",
-   "reason": "小时线分数35.7（第24名）；看跌信号：Breakdown；RSI(14h) 34.6；日线向下；市场状态risk-off；板块CEX-token（24h -2.2%）；Tier-C（未过：score）"
+   "reason": "小时线分数27.0（第38名）；RSI(14h) 33.3；日线向下；市场状态risk-off；Tier-C（未过：signal）"
   }
  ],
  "kind": "v3-crypto",
- "report": "intraday_run_2026-12-21_1416.json",
- "published_at_toronto": "2026-12-21 14:20",
+ "report": "intraday_run_2026-12-21_1816.json",
+ "published_at_toronto": "2026-12-21 18:21",
  "winrate": {
   "long": {
-   "n": 1274,
-   "win_rate": 41.1,
-   "avg_ret": -0.62,
+   "n": 1276,
+   "win_rate": 41.0,
+   "avg_ret": -0.63,
    "insufficient": false
   },
   "short": {
-   "n": 1353,
-   "win_rate": 56.6,
-   "avg_ret": 0.24,
+   "n": 1356,
+   "win_rate": 56.7,
+   "avg_ret": 0.25,
    "insufficient": false
   }
  }
