@@ -1,7 +1,7 @@
 {
  "kind": "v2",
- "report": "run_2026-12-21_0547.json",
- "published_at_toronto": "2026-12-21 00:52",
+ "report": "run_2026-12-21_1347.json",
+ "published_at_toronto": "2026-12-21 08:53",
  "universes": {
   "crypto": {
    "regime": "risk-off",
@@ -13,51 +13,51 @@
      "label": "FIGR_HELOC (Figure Heloc)",
      "entry_price": 1.0653838460121399,
      "entry_ts": "2026-12-21",
-     "score": 67.5,
+     "score": 65.1,
      "tier": "B",
-     "reason": "分数67.5（第5名）；看涨信号：MACD bullish cross；RSI 55.1；周线向上；市场状态risk-off；Tier-B（未过：regime）"
+     "reason": "分数65.1（第6名）；看涨信号：MACD bullish cross；RSI 55.1；周线向上；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "VVV (Venice Token)",
-     "entry_price": 30.86703257921914,
+     "label": "katana-network-token (trending)",
+     "entry_price": 0.0034697811409189947,
      "entry_ts": "2026-12-21",
-     "score": 78.9,
-     "tier": "C",
-     "reason": "分数78.9（第1名）；RSI 67.9；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "score": 69.3,
+     "tier": "B",
+     "reason": "分数69.3（第4名）；看涨信号：Breakout on volume；RSI 67.5；周线向下；市场状态risk-off；Tier-B（未过：regime）"
     },
     {
-     "label": "starknet (trending)",
-     "entry_price": 0.05315498982507478,
+     "label": "venice-token (trending)",
+     "entry_price": 29.62600079326872,
      "entry_ts": "2026-12-21",
-     "score": 72.5,
+     "score": 78.0,
      "tier": "C",
-     "reason": "分数72.5（第2名）；RSI 62.2；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
+     "reason": "分数78.0（第1名）；RSI 65.6；周线向上；市场状态risk-off；Tier-C（未过：signal,regime）"
     }
    ],
    "shorts": [
     {
-     "label": "fetch-ai (trending)",
-     "entry_price": 0.07941704084184828,
+     "label": "peaq-2 (trending)",
+     "entry_price": 0.01603025737914856,
      "entry_ts": "2026-12-21",
-     "score": 26.8,
+     "score": 16.3,
      "tier": "A",
-     "reason": "分数26.8（第39名）；看跌信号：Breakdown；RSI 30.8；周线向下；市场状态risk-off"
+     "reason": "分数16.3（第45名）；看跌信号：Breakdown；RSI 34.7；周线向下；市场状态risk-off"
     },
     {
-     "label": "pendle (trending)",
-     "entry_price": 0.9099530653271616,
+     "label": "ondo-finance (trending)",
+     "entry_price": 0.16966222042102944,
      "entry_ts": "2026-12-21",
-     "score": 20.3,
+     "score": 27.2,
      "tier": "C",
-     "reason": "分数20.3（第44名）；RSI 38.2；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "reason": "分数27.2（第37名）；看跌信号：Breakdown；RSI 24.4；周线向下；市场状态risk-off；Tier-C（未过：rsi）"
     },
     {
      "label": "BTC (Bitcoin)",
-     "entry_price": 45571.96296859879,
+     "entry_price": 45021.2668134983,
      "entry_ts": "2026-12-21",
-     "score": 20.9,
+     "score": 22.3,
      "tier": "C",
-     "reason": "分数20.9（第43名）；RSI 35.0；周线向下；市场状态risk-off；Tier-C（未过：signal）"
+     "reason": "分数22.3（第44名）；RSI 34.1；周线向下；市场状态risk-off；Tier-C（未过：signal）"
     }
    ]
   },
