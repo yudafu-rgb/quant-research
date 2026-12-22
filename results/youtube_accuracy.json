@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21 21:03",
+  "generated_at": "2026-12-22 09:04",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
     "claims": 90,
     "hits": 27,
-    "misses": 46,
-    "pending": 17
+    "misses": 48,
+    "pending": 15
   },
   "channels": {
     "Benjamin Cowen": {
@@ -59,11 +59,11 @@
     },
     "Crypto le Trône": {
       "hits": 0,
-      "misses": 0,
-      "pending": 1,
-      "resolved": 0,
-      "accuracy_pct": null,
-      "display": "待验证（1）"
+      "misses": 1,
+      "pending": 0,
+      "resolved": 1,
+      "accuracy_pct": 0,
+      "display": "0%（0/1）"
     },
     "Gareth Soloway": {
       "hits": 2,
@@ -115,11 +115,11 @@
     },
     "VirtualBacon": {
       "hits": 0,
-      "misses": 1,
-      "pending": 3,
-      "resolved": 1,
+      "misses": 2,
+      "pending": 2,
+      "resolved": 2,
       "accuracy_pct": 0,
-      "display": "0%（0/1）"
+      "display": "0%（0/2）"
     },
     "「鳄鱼」比特币实盘战神": {
       "hits": 2,
