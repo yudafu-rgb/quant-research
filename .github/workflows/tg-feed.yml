@@ -1,0 +1,50 @@
+name: Telegram 群消息抓取
+
+on:
+  schedule:
+    - cron: '17 * * * *'   # 每小时第 17 分（UTC），避开整点
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tg-feed
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch Telegram messages
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python scripts/tg_feed.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in results/tg_feed.jsonl results/tg_feed_state.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "没有新消息，不提交。"
+            exit 0
+          fi
+          git commit -m "Telegram 群消息更新 $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            echo "推送失败，第 $i 次重试"
+            sleep $((i * 10))
+          done
+          exit 1
