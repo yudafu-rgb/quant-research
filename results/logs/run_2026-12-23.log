@@ -1,0 +1,408 @@
+2026-12-23 19:23:49,583 [INFO] main: ========== 本次运行开始 run_id=run_20261223T192349Z_872ab233 started_at=2026-12-23T19:23:49.583251+00:00 ==========
+2026-12-23 19:23:49,594 [INFO] database: 数据库初始化完成，路径: /home/runner/work/quant-research/quant-research/data/quant_research.db
+2026-12-23 19:23:51,223 [ERROR] crypto_data: 加载binance交易市场失败: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:23:52,909 [INFO] crypto_data: vision exchangeInfo 备用映射成功，共541个 USDT 现货对
+2026-12-23 19:23:52,961 [INFO] crypto_data: CoinGecko 获取市值前50币种成功，实际获取50条。
+2026-12-23 19:23:52,962 [WARNING] crypto_data: 币种 tether (usdt) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,962 [WARNING] crypto_data: 币种 figure-heloc (figr_heloc) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,962 [WARNING] crypto_data: 币种 leo-token (leo) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,963 [WARNING] crypto_data: 币种 monero (xmr) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,963 [WARNING] crypto_data: 币种 whitebit (wbt) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,963 [WARNING] crypto_data: 币种 dai (dai) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,963 [WARNING] crypto_data: 币种 canton-network (cc) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,963 [WARNING] crypto_data: 币种 global-dollar (usdg) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,963 [WARNING] crypto_data: 币种 hashnote-usyc (usyc) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,963 [WARNING] crypto_data: 币种 paypal-usd (pyusd) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,963 [WARNING] crypto_data: 币种 spiko-amundi-overnight-swap-fund-eur (eursafo) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,963 [WARNING] crypto_data: 币种 ondo-us-dollar-yield (usdy) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,963 [WARNING] crypto_data: 币种 blackrock-usd-institutional-digital-liquidity-fund (buidl) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,964 [WARNING] crypto_data: 币种 crypto-com-chain (cro) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,964 [WARNING] crypto_data: 币种 okb (okb) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,964 [WARNING] crypto_data: 币种 falcon-finance (usdf) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:52,964 [WARNING] crypto_data: 币种 venice-token (vvv) 在 Binance 无对应 USDT 现货交易对，跳过。
+2026-12-23 19:23:54,656 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:23:57,312 [INFO] crypto_data: BTC/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:23:58,960 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:01,603 [INFO] crypto_data: ETH/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:24:03,279 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:05,901 [INFO] crypto_data: USDC/USDT 历史数据获取成功，共2384条。
+2026-12-23 19:24:07,582 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:10,217 [INFO] crypto_data: BNB/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:24:11,897 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:14,503 [INFO] crypto_data: XRP/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:24:16,463 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:19,040 [INFO] crypto_data: SOL/USDT 历史数据获取成功，共2326条。
+2026-12-23 19:24:20,708 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:23,353 [INFO] crypto_data: TRX/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:24:25,002 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:25,632 [INFO] crypto_data: HYPE/USDT 历史数据获取成功，共91条。
+2026-12-23 19:24:27,587 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:30,250 [INFO] crypto_data: ZEC/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:24:31,936 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:34,535 [INFO] crypto_data: DOGE/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:24:36,547 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:37,188 [INFO] crypto_data: USDS/USDT 历史数据获取成功，共259条。
+2026-12-23 19:24:39,267 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:41,888 [INFO] crypto_data: LINK/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:24:43,546 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:44,371 [INFO] crypto_data: USDE/USDT 历史数据获取成功，共471条。
+2026-12-23 19:24:46,054 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:48,656 [INFO] crypto_data: ADA/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:24:50,293 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:52,893 [INFO] crypto_data: XLM/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:24:54,578 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:24:57,222 [INFO] crypto_data: BCH/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:24:58,934 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:01,956 [INFO] crypto_data: LTC/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:25:03,781 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:04,547 [INFO] crypto_data: RLUSD/USDT 历史数据获取成功，共336条。
+2026-12-23 19:25:06,195 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:06,953 [INFO] crypto_data: XAUT/USDT 历史数据获取成功，共273条。
+2026-12-23 19:25:08,604 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:11,225 [INFO] crypto_data: NEAR/USDT 历史数据获取成功，共2262条。
+2026-12-23 19:25:12,907 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:15,541 [INFO] crypto_data: UNI/USDT 历史数据获取成功，共2289条。
+2026-12-23 19:25:17,213 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:19,833 [INFO] crypto_data: AVAX/USDT 历史数据获取成功，共2284条。
+2026-12-23 19:25:21,483 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:23,172 [INFO] crypto_data: SUI/USDT 历史数据获取成功，共1331条。
+2026-12-23 19:25:24,797 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:25,415 [INFO] crypto_data: GRAM/USDT 历史数据获取成功，共175条。
+2026-12-23 19:25:27,060 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:29,705 [INFO] crypto_data: HBAR/USDT 历史数据获取成功，共2549条。
+2026-12-23 19:25:31,376 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:32,159 [INFO] crypto_data: USD1/USDT 历史数据获取成功，共581条。
+2026-12-23 19:25:33,796 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:34,721 [INFO] crypto_data: TAO/USDT 历史数据获取成功，共987条。
+2026-12-23 19:25:36,463 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:38,932 [INFO] crypto_data: SHIB/USDT 历史数据获取成功，共2054条。
+2026-12-23 19:25:40,630 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:41,414 [INFO] crypto_data: U/USDT 历史数据获取成功，共345条。
+2026-12-23 19:25:43,378 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:44,316 [INFO] crypto_data: ENA/USDT 历史数据获取成功，共996条。
+2026-12-23 19:25:46,000 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:47,842 [INFO] crypto_data: QNT/USDT 历史数据获取成功，共1974条。
+2026-12-23 19:25:49,536 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:51,218 [INFO] crypto_data: PEPE/USDT 历史数据获取成功，共1329条。
+2026-12-23 19:25:52,935 [WARNING] crypto_data: ccxt 加载市场失败，改走 vision 直接 klines 接口: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+2026-12-23 19:25:55,496 [INFO] crypto_data: PAXG/USDT 历史数据获取成功，共2309条。
+2026-12-23 19:25:55,498 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/crypto_universe_snapshot.csv
+2026-12-23 19:25:55,512 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_BTC-USDT.csv
+2026-12-23 19:25:55,525 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_ETH-USDT.csv
+2026-12-23 19:25:55,536 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_USDC-USDT.csv
+2026-12-23 19:25:55,548 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_BNB-USDT.csv
+2026-12-23 19:25:55,561 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_XRP-USDT.csv
+2026-12-23 19:25:55,572 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_SOL-USDT.csv
+2026-12-23 19:25:55,585 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_TRX-USDT.csv
+2026-12-23 19:25:55,586 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_HYPE-USDT.csv
+2026-12-23 19:25:55,598 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_ZEC-USDT.csv
+2026-12-23 19:25:55,610 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_DOGE-USDT.csv
+2026-12-23 19:25:55,612 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_USDS-USDT.csv
+2026-12-23 19:25:55,624 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_LINK-USDT.csv
+2026-12-23 19:25:55,627 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_USDE-USDT.csv
+2026-12-23 19:25:55,639 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_ADA-USDT.csv
+2026-12-23 19:25:55,651 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_XLM-USDT.csv
+2026-12-23 19:25:55,663 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_BCH-USDT.csv
+2026-12-23 19:25:55,675 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_LTC-USDT.csv
+2026-12-23 19:25:55,678 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_RLUSD-USDT.csv
+2026-12-23 19:25:55,680 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_XAUT-USDT.csv
+2026-12-23 19:25:55,690 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_NEAR-USDT.csv
+2026-12-23 19:25:55,701 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_UNI-USDT.csv
+2026-12-23 19:25:55,712 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_AVAX-USDT.csv
+2026-12-23 19:25:55,718 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_SUI-USDT.csv
+2026-12-23 19:25:55,720 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_GRAM-USDT.csv
+2026-12-23 19:25:55,732 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_HBAR-USDT.csv
+2026-12-23 19:25:55,735 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_USD1-USDT.csv
+2026-12-23 19:25:55,740 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_TAO-USDT.csv
+2026-12-23 19:25:55,751 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_SHIB-USDT.csv
+2026-12-23 19:25:55,753 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_U-USDT.csv
+2026-12-23 19:25:55,758 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_ENA-USDT.csv
+2026-12-23 19:25:55,768 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_QNT-USDT.csv
+2026-12-23 19:25:55,774 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_PEPE-USDT.csv
+2026-12-23 19:25:55,786 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/crypto_PAXG-USDT.csv
+2026-12-23 19:25:55,876 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_BTC-USDT.csv
+2026-12-23 19:25:55,876 [INFO] main: [crypto] BTC/USDT 回测完成: 总收益率=-10.82538768282657, 交易数=126, 胜率=36.507936507936506
+2026-12-23 19:25:55,959 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_ETH-USDT.csv
+2026-12-23 19:25:55,959 [INFO] main: [crypto] ETH/USDT 回测完成: 总收益率=-18.910745522892647, 交易数=128, 胜率=28.125
+2026-12-23 19:25:56,037 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_USDC-USDT.csv
+2026-12-23 19:25:56,037 [INFO] main: [crypto] USDC/USDT 回测完成: 总收益率=-8.97371948531378, 交易数=129, 胜率=5.426356589147287
+2026-12-23 19:25:56,121 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_BNB-USDT.csv
+2026-12-23 19:25:56,121 [INFO] main: [crypto] BNB/USDT 回测完成: 总收益率=-18.691318003259262, 交易数=133, 胜率=36.09022556390977
+2026-12-23 19:25:56,202 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_XRP-USDT.csv
+2026-12-23 19:25:56,202 [INFO] main: [crypto] XRP/USDT 回测完成: 总收益率=-13.000233019067874, 交易数=106, 胜率=31.132075471698112
+2026-12-23 19:25:56,318 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_SOL-USDT.csv
+2026-12-23 19:25:56,318 [INFO] main: [crypto] SOL/USDT 回测完成: 总收益率=-11.682553177642474, 交易数=114, 胜率=30.701754385964914
+2026-12-23 19:25:56,402 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_TRX-USDT.csv
+2026-12-23 19:25:56,402 [INFO] main: [crypto] TRX/USDT 回测完成: 总收益率=-13.243522343449133, 交易数=137, 胜率=32.846715328467155
+2026-12-23 19:25:56,411 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_HYPE-USDT.csv
+2026-12-23 19:25:56,411 [INFO] main: [crypto] HYPE/USDT 回测完成: 总收益率=0.0, 交易数=0, 胜率=None
+2026-12-23 19:25:56,495 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_ZEC-USDT.csv
+2026-12-23 19:25:56,496 [INFO] main: [crypto] ZEC/USDT 回测完成: 总收益率=-12.690278017917189, 交易数=132, 胜率=33.33333333333333
+2026-12-23 19:25:56,578 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_DOGE-USDT.csv
+2026-12-23 19:25:56,578 [INFO] main: [crypto] DOGE/USDT 回测完成: 总收益率=-13.734625536827716, 交易数=141, 胜率=31.914893617021278
+2026-12-23 19:25:56,595 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_USDS-USDT.csv
+2026-12-23 19:25:56,595 [INFO] main: [crypto] USDS/USDT 回测完成: 总收益率=-1.922332219149414, 交易数=20, 胜率=5.0
+2026-12-23 19:25:56,676 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_LINK-USDT.csv
+2026-12-23 19:25:56,677 [INFO] main: [crypto] LINK/USDT 回测完成: 总收益率=-22.904154337698024, 交易数=108, 胜率=22.22222222222222
+2026-12-23 19:25:56,699 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_USDE-USDT.csv
+2026-12-23 19:25:56,699 [INFO] main: [crypto] USDE/USDT 回测完成: 总收益率=-1.78846886687144, 交易数=22, 胜率=4.545454545454546
+2026-12-23 19:25:56,781 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_ADA-USDT.csv
+2026-12-23 19:25:56,781 [INFO] main: [crypto] ADA/USDT 回测完成: 总收益率=-16.20217625112611, 交易数=106, 胜率=28.30188679245283
+2026-12-23 19:25:56,864 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_XLM-USDT.csv
+2026-12-23 19:25:56,864 [INFO] main: [crypto] XLM/USDT 回测完成: 总收益率=-20.429266160918978, 交易数=111, 胜率=25.225225225225223
+2026-12-23 19:25:56,945 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_BCH-USDT.csv
+2026-12-23 19:25:56,945 [INFO] main: [crypto] BCH/USDT 回测完成: 总收益率=-14.982905452210693, 交易数=102, 胜率=23.52941176470588
+2026-12-23 19:25:57,025 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_LTC-USDT.csv
+2026-12-23 19:25:57,025 [INFO] main: [crypto] LTC/USDT 回测完成: 总收益率=-23.954769556275537, 交易数=86, 胜率=18.6046511627907
+2026-12-23 19:25:57,042 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_RLUSD-USDT.csv
+2026-12-23 19:25:57,042 [INFO] main: [crypto] RLUSD/USDT 回测完成: 总收益率=-0.42470725946730514, 交易数=5, 胜率=0.0
+2026-12-23 19:25:57,058 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_XAUT-USDT.csv
+2026-12-23 19:25:57,058 [INFO] main: [crypto] XAUT/USDT 回测完成: 总收益率=0.24760376595678313, 交易数=3, 胜率=66.66666666666666
+2026-12-23 19:25:57,133 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_NEAR-USDT.csv
+2026-12-23 19:25:57,133 [INFO] main: [crypto] NEAR/USDT 回测完成: 总收益率=-13.684226049343529, 交易数=126, 胜率=30.952380952380953
+2026-12-23 19:25:57,209 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_UNI-USDT.csv
+2026-12-23 19:25:57,209 [INFO] main: [crypto] UNI/USDT 回测完成: 总收益率=-15.275519604301879, 交易数=114, 胜率=29.82456140350877
+2026-12-23 19:25:57,283 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_AVAX-USDT.csv
+2026-12-23 19:25:57,283 [INFO] main: [crypto] AVAX/USDT 回测完成: 总收益率=-9.449188895394634, 交易数=91, 胜率=38.46153846153847
+2026-12-23 19:25:57,330 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_SUI-USDT.csv
+2026-12-23 19:25:57,330 [INFO] main: [crypto] SUI/USDT 回测完成: 总收益率=-13.96116914270149, 交易数=60, 胜率=20.0
+2026-12-23 19:25:57,343 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_GRAM-USDT.csv
+2026-12-23 19:25:57,343 [INFO] main: [crypto] GRAM/USDT 回测完成: 总收益率=-0.7816458120923575, 交易数=1, 胜率=0.0
+2026-12-23 19:25:57,427 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_HBAR-USDT.csv
+2026-12-23 19:25:57,427 [INFO] main: [crypto] HBAR/USDT 回测完成: 总收益率=-12.35303477060825, 交易数=135, 胜率=31.11111111111111
+2026-12-23 19:25:57,452 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_USD1-USDT.csv
+2026-12-23 19:25:57,452 [INFO] main: [crypto] USD1/USDT 回测完成: 总收益率=-1.798485765152913, 交易数=22, 胜率=4.545454545454546
+2026-12-23 19:25:57,488 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_TAO-USDT.csv
+2026-12-23 19:25:57,488 [INFO] main: [crypto] TAO/USDT 回测完成: 总收益率=-3.9965642485178976, 交易数=33, 胜率=21.21212121212121
+2026-12-23 19:25:57,555 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_SHIB-USDT.csv
+2026-12-23 19:25:57,555 [INFO] main: [crypto] SHIB/USDT 回测完成: 总收益率=-9.943981332667374, 交易数=80, 胜率=23.75
+2026-12-23 19:25:57,573 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_U-USDT.csv
+2026-12-23 19:25:57,573 [INFO] main: [crypto] U/USDT 回测完成: 总收益率=-0.41453884961217824, 交易数=5, 胜率=0.0
+2026-12-23 19:25:57,610 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_ENA-USDT.csv
+2026-12-23 19:25:57,610 [INFO] main: [crypto] ENA/USDT 回测完成: 总收益率=-6.136112492358459, 交易数=38, 胜率=26.31578947368421
+2026-12-23 19:25:57,675 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_QNT-USDT.csv
+2026-12-23 19:25:57,675 [INFO] main: [crypto] QNT/USDT 回测完成: 总收益率=-5.6387267094599185, 交易数=70, 胜率=35.714285714285715
+2026-12-23 19:25:57,722 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_PEPE-USDT.csv
+2026-12-23 19:25:57,722 [INFO] main: [crypto] PEPE/USDT 回测完成: 总收益率=-11.320385784323628, 交易数=63, 胜率=26.984126984126984
+2026-12-23 19:25:57,801 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_crypto_PAXG-USDT.csv
+2026-12-23 19:25:57,801 [INFO] main: [crypto] PAXG/USDT 回测完成: 总收益率=-4.948443854663087, 交易数=112, 胜率=39.285714285714285
+2026-12-23 19:25:57,945 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/trades_crypto.csv
+2026-12-23 19:25:58,004 [INFO] us_stock_data: Wikipedia S&P500候选股票池获取成功，共503条。
+2026-12-23 19:32:07,491 [INFO] us_stock_data: 美股动态市值前20观察池构建完成，实际20条。
+2026-12-23 19:32:07,630 [INFO] us_stock_data: AAPL 历史数据获取成功，共1753条。
+2026-12-23 19:32:07,773 [INFO] us_stock_data: GOOGL 历史数据获取成功，共1753条。
+2026-12-23 19:32:07,872 [INFO] us_stock_data: GOOG 历史数据获取成功，共1753条。
+2026-12-23 19:32:08,011 [INFO] us_stock_data: MSFT 历史数据获取成功，共1753条。
+2026-12-23 19:32:08,185 [INFO] us_stock_data: NVDA 历史数据获取成功，共1753条。
+2026-12-23 19:32:08,297 [INFO] us_stock_data: AMZN 历史数据获取成功，共1753条。
+2026-12-23 19:32:08,420 [INFO] us_stock_data: AVGO 历史数据获取成功，共1753条。
+2026-12-23 19:32:08,532 [INFO] us_stock_data: META 历史数据获取成功，共1753条。
+2026-12-23 19:32:08,643 [INFO] us_stock_data: TSLA 历史数据获取成功，共1753条。
+2026-12-23 19:32:08,740 [INFO] us_stock_data: BRK-B 历史数据获取成功，共1753条。
+2026-12-23 19:32:08,896 [INFO] us_stock_data: LLY 历史数据获取成功，共1753条。
+2026-12-23 19:32:09,083 [INFO] us_stock_data: WMT 历史数据获取成功，共1753条。
+2026-12-23 19:32:09,220 [INFO] us_stock_data: MU 历史数据获取成功，共1753条。
+2026-12-23 19:32:09,364 [INFO] us_stock_data: JPM 历史数据获取成功，共1753条。
+2026-12-23 19:32:09,505 [INFO] us_stock_data: V 历史数据获取成功，共1753条。
+2026-12-23 19:32:09,624 [INFO] us_stock_data: AMD 历史数据获取成功，共1753条。
+2026-12-23 19:32:09,778 [INFO] us_stock_data: XOM 历史数据获取成功，共1753条。
+2026-12-23 19:32:09,922 [INFO] us_stock_data: JNJ 历史数据获取成功，共1753条。
+2026-12-23 19:32:10,079 [INFO] us_stock_data: MA 历史数据获取成功，共1753条。
+2026-12-23 19:32:10,217 [INFO] us_stock_data: CSCO 历史数据获取成功，共1753条。
+2026-12-23 19:32:10,218 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/us_stock_dynamic_top20_snapshot.csv
+2026-12-23 19:32:10,230 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_AAPL.csv
+2026-12-23 19:32:10,241 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_GOOGL.csv
+2026-12-23 19:32:10,252 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_GOOG.csv
+2026-12-23 19:32:10,263 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_MSFT.csv
+2026-12-23 19:32:10,275 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_NVDA.csv
+2026-12-23 19:32:10,286 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_AMZN.csv
+2026-12-23 19:32:10,297 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_AVGO.csv
+2026-12-23 19:32:10,308 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_META.csv
+2026-12-23 19:32:10,318 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_TSLA.csv
+2026-12-23 19:32:10,329 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_BRK-B.csv
+2026-12-23 19:32:10,340 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_LLY.csv
+2026-12-23 19:32:10,351 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_WMT.csv
+2026-12-23 19:32:10,362 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_MU.csv
+2026-12-23 19:32:10,373 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_JPM.csv
+2026-12-23 19:32:10,384 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_V.csv
+2026-12-23 19:32:10,395 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_AMD.csv
+2026-12-23 19:32:10,406 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_XOM.csv
+2026-12-23 19:32:10,417 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_JNJ.csv
+2026-12-23 19:32:10,428 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_MA.csv
+2026-12-23 19:32:10,439 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/data/us_stock_CSCO.csv
+2026-12-23 19:32:10,505 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_AAPL.csv
+2026-12-23 19:32:10,505 [INFO] main: [us_stock] AAPL 回测完成: 总收益率=4.908176803734632, 交易数=88, 胜率=48.86363636363637
+2026-12-23 19:32:10,566 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_GOOGL.csv
+2026-12-23 19:32:10,567 [INFO] main: [us_stock] GOOGL 回测完成: 总收益率=-4.090105584716818, 交易数=68, 胜率=30.88235294117647
+2026-12-23 19:32:10,629 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_GOOG.csv
+2026-12-23 19:32:10,629 [INFO] main: [us_stock] GOOG 回测完成: 总收益率=-2.8083995112901716, 交易数=67, 胜率=29.850746268656714
+2026-12-23 19:32:10,691 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_MSFT.csv
+2026-12-23 19:32:10,691 [INFO] main: [us_stock] MSFT 回测完成: 总收益率=-5.682473652531462, 交易数=72, 胜率=29.166666666666668
+2026-12-23 19:32:10,754 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_NVDA.csv
+2026-12-23 19:32:10,754 [INFO] main: [us_stock] NVDA 回测完成: 总收益率=4.635243110174758, 交易数=90, 胜率=36.666666666666664
+2026-12-23 19:32:10,813 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_AMZN.csv
+2026-12-23 19:32:10,814 [INFO] main: [us_stock] AMZN 回测完成: 总收益率=-4.625174046750457, 交易数=48, 胜率=35.41666666666667
+2026-12-23 19:32:10,877 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_AVGO.csv
+2026-12-23 19:32:10,877 [INFO] main: [us_stock] AVGO 回测完成: 总收益率=9.145569690113886, 交易数=85, 胜率=44.70588235294118
+2026-12-23 19:32:10,938 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_META.csv
+2026-12-23 19:32:10,938 [INFO] main: [us_stock] META 回测完成: 总收益率=10.991652319628177, 交易数=69, 胜率=44.927536231884055
+2026-12-23 19:32:10,999 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_TSLA.csv
+2026-12-23 19:32:10,999 [INFO] main: [us_stock] TSLA 回测完成: 总收益率=-1.0999817813134305, 交易数=86, 胜率=39.53488372093023
+2026-12-23 19:32:11,061 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_BRK-B.csv
+2026-12-23 19:32:11,061 [INFO] main: [us_stock] BRK-B 回测完成: 总收益率=-5.3845934699644165, 交易数=80, 胜率=28.749999999999996
+2026-12-23 19:32:11,126 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_LLY.csv
+2026-12-23 19:32:11,126 [INFO] main: [us_stock] LLY 回测完成: 总收益率=12.452795016025075, 交易数=92, 胜率=41.30434782608695
+2026-12-23 19:32:11,189 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_WMT.csv
+2026-12-23 19:32:11,189 [INFO] main: [us_stock] WMT 回测完成: 总收益率=-7.14723146051589, 交易数=96, 胜率=28.125
+2026-12-23 19:32:11,252 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_MU.csv
+2026-12-23 19:32:11,252 [INFO] main: [us_stock] MU 回测完成: 总收益率=11.7311939455772, 交易数=88, 胜率=44.31818181818182
+2026-12-23 19:32:11,312 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_JPM.csv
+2026-12-23 19:32:11,312 [INFO] main: [us_stock] JPM 回测完成: 总收益率=0.5036116646432998, 交易数=56, 胜率=37.5
+2026-12-23 19:32:11,373 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_V.csv
+2026-12-23 19:32:11,373 [INFO] main: [us_stock] V 回测完成: 总收益率=-2.3916145891775487, 交易数=57, 胜率=40.35087719298245
+2026-12-23 19:32:11,434 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_AMD.csv
+2026-12-23 19:32:11,434 [INFO] main: [us_stock] AMD 回测完成: 总收益率=0.7460827579681695, 交易数=78, 胜率=39.743589743589745
+2026-12-23 19:32:11,495 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_XOM.csv
+2026-12-23 19:32:11,495 [INFO] main: [us_stock] XOM 回测完成: 总收益率=3.3948556494343585, 交易数=76, 胜率=36.84210526315789
+2026-12-23 19:32:11,557 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_JNJ.csv
+2026-12-23 19:32:11,557 [INFO] main: [us_stock] JNJ 回测完成: 总收益率=-1.4413467966733484, 交易数=61, 胜率=36.0655737704918
+2026-12-23 19:32:11,617 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_MA.csv
+2026-12-23 19:32:11,617 [INFO] main: [us_stock] MA 回测完成: 总收益率=2.169030592535881, 交易数=62, 胜率=38.70967741935484
+2026-12-23 19:32:11,679 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/equity_curve_us_stock_CSCO.csv
+2026-12-23 19:32:11,680 [INFO] main: [us_stock] CSCO 回测完成: 总收益率=-2.396782850594137, 交易数=74, 胜率=33.78378378378378
+2026-12-23 19:32:11,759 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/trades_us_stock.csv
+2026-12-23 19:32:12,073 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/csmom_us_stock_equity.csv
+2026-12-23 19:32:12,074 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/csmom_us_stock_weights.csv
+2026-12-23 19:32:12,206 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv，第1次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv，2.0s后重试。
+2026-12-23 19:32:14,283 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv，第2次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv，4.0s后重试。
+2026-12-23 19:32:18,359 [ERROR] ark_holdings: 请求最终失败（已重试3次）: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv，错误: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv
+2026-12-23 19:32:18,359 [ERROR] ark_holdings: ARK基金ARKK持仓获取失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv
+2026-12-23 19:32:18,439 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv，第1次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv，2.0s后重试。
+2026-12-23 19:32:20,508 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv，第2次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv，4.0s后重试。
+2026-12-23 19:32:24,565 [ERROR] ark_holdings: 请求最终失败（已重试3次）: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv，错误: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv
+2026-12-23 19:32:24,565 [ERROR] ark_holdings: ARK基金ARKW持仓获取失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv
+2026-12-23 19:32:24,644 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv，第1次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv，2.0s后重试。
+2026-12-23 19:32:26,721 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv，第2次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv，4.0s后重试。
+2026-12-23 19:32:30,808 [ERROR] ark_holdings: 请求最终失败（已重试3次）: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv，错误: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv
+2026-12-23 19:32:30,808 [ERROR] ark_holdings: ARK基金ARKQ持仓获取失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv
+2026-12-23 19:32:30,877 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv，第1次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv，2.0s后重试。
+2026-12-23 19:32:32,952 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv，第2次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv，4.0s后重试。
+2026-12-23 19:32:37,026 [ERROR] ark_holdings: 请求最终失败（已重试3次）: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv，错误: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv
+2026-12-23 19:32:37,026 [ERROR] ark_holdings: ARK基金ARKF持仓获取失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv
+2026-12-23 19:32:37,091 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv，第1次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv，2.0s后重试。
+2026-12-23 19:32:39,167 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv，第2次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv，4.0s后重试。
+2026-12-23 19:32:43,247 [ERROR] ark_holdings: 请求最终失败（已重试3次）: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv，错误: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv
+2026-12-23 19:32:43,247 [ERROR] ark_holdings: ARK基金ARKG持仓获取失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv
+2026-12-23 19:32:43,299 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_SPACE_EXPLORATION_%26_INNOVATION_ETF_ARKX_HOLDINGS.csv，第1次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_SPACE_EXPLORATION_%26_INNOVATION_ETF_ARKX_HOLDINGS.csv，2.0s后重试。
+2026-12-23 19:32:45,358 [WARNING] ark_holdings: 请求异常: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_SPACE_EXPLORATION_%26_INNOVATION_ETF_ARKX_HOLDINGS.csv，第2次尝试失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_SPACE_EXPLORATION_%26_INNOVATION_ETF_ARKX_HOLDINGS.csv，4.0s后重试。
+2026-12-23 19:32:49,454 [ERROR] ark_holdings: 请求最终失败（已重试3次）: https://ark-funds.com/wp-content/fundsiteliterature/csv/ARK_SPACE_EXPLORATION_%26_INNOVATION_ETF_ARKX_HOLDINGS.csv，错误: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_SPACE_EXPLORATION_%26_INNOVATION_ETF_ARKX_HOLDINGS.csv
+2026-12-23 19:32:49,454 [ERROR] ark_holdings: ARK基金ARKX持仓获取失败: 403 Client Error: Forbidden for url: https://www.ark-funds.com/wp-content/fundsiteliterature/csv/ARK_SPACE_EXPLORATION_%26_INNOVATION_ETF_ARKX_HOLDINGS.csv
+2026-12-23 19:32:49,455 [ERROR] ark_holdings: 所有ARK基金持仓获取均失败，返回空表。这不代表持仓为空，而是数据获取失败，请检查errors字典并人工核实官方链接。
+2026-12-23 19:32:49,455 [WARNING] main: ARK 持仓数据为空（可能是官方CSV URL或格式已变化），请人工检查 ARKConfig 中配置的URL与解析逻辑。本次运行不会伪造ARK持仓数据。
+2026-12-23 19:32:49,455 [WARNING] sec_13f: SEC13FConfig.target_ciks 为空，未配置任何机构CIK，跳过13F季度参考层获取。请参考README和SEC EDGAR官网(https://www.sec.gov/cgi-bin/browse-edgar) 自行查找并配置CIK。
+2026-12-23 19:32:49,455 [INFO] main: SEC 13F 数据为空：可能是因为未配置 CIK 列表（target_ciks为空），或所有申报获取失败。请参阅 README 配置说明。
+2026-12-23 19:32:49,457 [INFO] main: 已保存: /home/runner/work/quant-research/quant-research/results/us_stock_final_watchlist_merged.csv
+2026-12-23 19:32:49,458 [INFO] main: 运行汇总已保存: /home/runner/work/quant-research/quant-research/results/run_summary_run_20261223T192349Z_872ab233.json
+2026-12-23 19:32:49,458 [INFO] main: ========== 本次运行结束 run_id=run_20261223T192349Z_872ab233 status=success finished_at=2026-12-23T19:32:49.457475+00:00 ==========

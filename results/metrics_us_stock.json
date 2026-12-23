@@ -1,3782 +1,3782 @@
 [
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "total_return_pct",
-    "metric_value": 4.90819127579587,
+    "metric_value": 4.908176803734632,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "cagr_pct",
-    "metric_value": 0.6892903425806063,
+    "metric_value": 0.6890167935281966,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 4.58530670187804,
+    "metric_value": 4.585311007830777,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "num_trades",
     "metric_value": 88,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "num_closed_trades",
     "metric_value": 88,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "win_rate_pct",
     "metric_value": 48.86363636363637,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "avg_win",
-    "metric_value": 66.17300120732993,
+    "metric_value": 66.17296512859862,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "avg_loss",
-    "metric_value": -52.324887207457806,
+    "metric_value": -52.32488489236166,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.264656356447881,
+    "metric_value": 1.2646557228883362,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "expectancy_per_trade",
-    "metric_value": 5.577490086131655,
+    "metric_value": 5.577473640607571,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.778999333259123,
+    "metric_value": 2.7789997937923263,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "sharpe_ratio",
-    "metric_value": 0.2480354472673544,
+    "metric_value": 0.24793697180809743,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 379.611735076975,
+    "metric_value": 381.47196402345224,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -374.70354380117914,
+    "metric_value": -376.5637872197176,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "final_equity",
-    "metric_value": 10490.819127579587,
+    "metric_value": 10490.817680373464,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AAPL",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "total_return_pct",
-    "metric_value": -4.090107438089852,
+    "metric_value": -4.090105584716818,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "cagr_pct",
-    "metric_value": -0.5969067898711988,
+    "metric_value": -0.5966728583569059,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 9.21207614759673,
+    "metric_value": 9.212074753167595,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "num_trades",
     "metric_value": 68,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "num_closed_trades",
     "metric_value": 68,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "win_rate_pct",
     "metric_value": 30.88235294117647,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "avg_win",
-    "metric_value": 71.46996058899849,
+    "metric_value": 71.46996997630862,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "avg_loss",
-    "metric_value": -40.63574289740343,
+    "metric_value": -40.63574314838645,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.7587954715001735,
+    "metric_value": 1.75879569164829,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "expectancy_per_trade",
-    "metric_value": -6.014863879544016,
+    "metric_value": -6.014861153995323,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.501238101971233,
+    "metric_value": 2.5012391424254816,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "sharpe_ratio",
-    "metric_value": -0.23864452944354833,
+    "metric_value": -0.2385509039244864,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 333.4935476462408,
+    "metric_value": 333.560271563697,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -337.58365508433064,
+    "metric_value": -337.6503771484138,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "final_equity",
-    "metric_value": 9590.989256191015,
+    "metric_value": 9590.989441528318,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOGL",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "total_return_pct",
-    "metric_value": -2.808420165137593,
+    "metric_value": -2.8083995112901716,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "cagr_pct",
-    "metric_value": -0.40755014589388683,
+    "metric_value": -0.4073874275016376,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 8.72368684742105,
+    "metric_value": 8.723666054392396,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "num_trades",
     "metric_value": 67,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "num_closed_trades",
     "metric_value": 67,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "win_rate_pct",
     "metric_value": 29.850746268656714,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "avg_win",
-    "metric_value": 79.64266688669615,
+    "metric_value": 79.64265775912148,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "avg_loss",
-    "metric_value": -39.86585860101446,
+    "metric_value": -39.86581077258395,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.9977662511618275,
+    "metric_value": 1.997768418995567,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "expectancy_per_trade",
-    "metric_value": -4.191671888265027,
+    "metric_value": -4.191641061627108,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.5059797627567866,
+    "metric_value": 2.505980762125284,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "sharpe_ratio",
-    "metric_value": -0.16263106029457625,
+    "metric_value": -0.1625660634186747,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 329.8737300475209,
+    "metric_value": 329.85111634621927,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -332.6821502126585,
+    "metric_value": -332.65951585750946,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "final_equity",
-    "metric_value": 9719.15798348624,
+    "metric_value": 9719.160048870983,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "GOOG",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "total_return_pct",
-    "metric_value": -5.682418870065176,
+    "metric_value": -5.682473652531462,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "cagr_pct",
-    "metric_value": -0.8351981000263242,
+    "metric_value": -0.8348798123781642,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 6.730103557638806,
+    "metric_value": 6.730168127296669,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "num_trades",
     "metric_value": 72,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "num_closed_trades",
     "metric_value": 72,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "win_rate_pct",
     "metric_value": 29.166666666666668,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "avg_win",
-    "metric_value": 74.11141814107685,
+    "metric_value": 74.11128541875708,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "avg_loss",
-    "metric_value": -41.65846407782616,
+    "metric_value": -41.65851684405989,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.7790242578944395,
+    "metric_value": 1.7790188185570184,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "expectancy_per_trade",
-    "metric_value": -7.89224843064611,
+    "metric_value": -7.892324517404944,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.2608126349796027,
+    "metric_value": 2.260812885487378,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "sharpe_ratio",
-    "metric_value": -0.36942384658685323,
+    "metric_value": -0.36928302104850386,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 205.72290623212282,
+    "metric_value": 206.9133246274364,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -211.405325102188,
+    "metric_value": -212.59579827996785,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "final_equity",
-    "metric_value": 9431.758112993482,
+    "metric_value": 9431.752634746854,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MSFT",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "total_return_pct",
-    "metric_value": 4.635231441104248,
+    "metric_value": 4.635243110174758,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "cagr_pct",
-    "metric_value": 0.6516900176775309,
+    "metric_value": 0.6514349289312937,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 5.682417496091718,
+    "metric_value": 5.6824179041597995,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "num_trades",
     "metric_value": 90,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "num_closed_trades",
     "metric_value": 90,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "win_rate_pct",
     "metric_value": 36.666666666666664,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "avg_win",
-    "metric_value": 98.5336607882167,
+    "metric_value": 98.53368997829399,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "avg_loss",
-    "metric_value": -48.913818629837394,
+    "metric_value": -48.91381505730214,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 2.0144340300618286,
+    "metric_value": 2.014434773956245,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "expectancy_per_trade",
-    "metric_value": 5.150257156782446,
+    "metric_value": 5.150270122416447,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.9034576619612564,
+    "metric_value": 2.9034578775247755,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "sharpe_ratio",
-    "metric_value": 0.22445308096461816,
+    "metric_value": 0.22436520742179594,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 2183.964825948805,
+    "metric_value": 2243.8577568886344,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -2179.3295945077007,
+    "metric_value": -2239.22251377846,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "final_equity",
-    "metric_value": 10463.523144110424,
+    "metric_value": 10463.524311017476,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "NVDA",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "total_return_pct",
     "metric_value": -4.625174046750457,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "cagr_pct",
-    "metric_value": -0.676599558954305,
+    "metric_value": -0.6763348136292202,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "max_drawdown_pct",
     "metric_value": 8.57584212277573,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "num_trades",
     "metric_value": 48,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "num_closed_trades",
     "metric_value": 48,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "win_rate_pct",
     "metric_value": 35.41666666666667,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "avg_win",
     "metric_value": 73.44411914615905,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "avg_loss",
     "metric_value": -55.19572355354031,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "avg_win_loss_ratio",
     "metric_value": 1.3306124898411313,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "expectancy_per_trade",
     "metric_value": -9.635779264063453,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "annualized_volatility_pct",
     "metric_value": 2.1044919623128546,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "sharpe_ratio",
-    "metric_value": -0.3215025626473367,
+    "metric_value": -0.3213767625350883,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 190.25065104166666,
+    "metric_value": 190.4533203125,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -194.87582508841712,
+    "metric_value": -195.07849435925047,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "final_equity",
     "metric_value": 9537.482595324955,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMZN",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "total_return_pct",
-    "metric_value": 10.991656101338766,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "cagr_pct",
-    "metric_value": 1.5062815537085994,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "max_drawdown_pct",
-    "metric_value": 4.469436569317074,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "num_trades",
-    "metric_value": 69,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "num_closed_trades",
-    "metric_value": 69,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "num_open_trades",
-    "metric_value": 0,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "win_rate_pct",
-    "metric_value": 44.927536231884055,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "avg_win",
-    "metric_value": 107.21111912880005,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "avg_loss",
-    "metric_value": -58.53629165418234,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.8315324749674324,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "expectancy_per_trade",
-    "metric_value": 15.929936378751778,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.8636862116378343,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "sharpe_ratio",
-    "metric_value": 0.5259939261456682,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "risk_free_rate_annual",
-    "metric_value": 0.0,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 258.23545847690184,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -247.24380237556306,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "total_trading_costs",
-    "metric_value": 0.0,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "initial_capital",
-    "metric_value": 10000.0,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "final_equity",
-    "metric_value": 11099.165610133876,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "num_bars",
-    "metric_value": 1753,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
-    "market": "us_stock",
-    "symbol": "META",
-    "metric_name": "open_position_at_end",
-    "metric_value": 0.0,
-    "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
-  },
-  {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "total_return_pct",
-    "metric_value": 9.145544958326447,
+    "metric_value": 9.145569690113886,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "cagr_pct",
-    "metric_value": 1.26249490280812,
+    "metric_value": 1.261999397179503,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 4.160585040757672,
+    "metric_value": 4.1605824709422015,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "num_trades",
     "metric_value": 85,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "num_closed_trades",
     "metric_value": 85,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "win_rate_pct",
     "metric_value": 44.70588235294118,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "avg_win",
-    "metric_value": 87.65087331097209,
+    "metric_value": 87.65087063881745,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "avg_loss",
-    "metric_value": -51.40805723370829,
+    "metric_value": -51.40800245241868,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.705002640198964,
+    "metric_value": 1.7050044051010116,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "expectancy_per_trade",
-    "metric_value": 10.759464656854693,
+    "metric_value": 10.759493753075136,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.8993099443395396,
+    "metric_value": 2.8993106144428236,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "sharpe_ratio",
-    "metric_value": 0.4354466845715991,
+    "metric_value": 0.435275679291792,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 1324.3564928093465,
+    "metric_value": 1351.9320890489744,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -1315.2109478510201,
+    "metric_value": -1342.7865193588605,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "final_equity",
-    "metric_value": 10914.554495832645,
+    "metric_value": 10914.556969011388,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AVGO",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "total_return_pct",
+    "metric_value": 10.991652319628177,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "cagr_pct",
+    "metric_value": 1.5056852335908255,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "max_drawdown_pct",
+    "metric_value": 4.46943827817519,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "num_trades",
+    "metric_value": 69,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "num_closed_trades",
+    "metric_value": 69,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "num_open_trades",
+    "metric_value": 0,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "win_rate_pct",
+    "metric_value": 44.927536231884055,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "avg_win",
+    "metric_value": 107.21111397482002,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "avg_loss",
+    "metric_value": -58.536297401489264,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "avg_win_loss_ratio",
+    "metric_value": 1.83153220709331,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "expectancy_per_trade",
+    "metric_value": 15.929930898012021,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "annualized_volatility_pct",
+    "metric_value": 2.8636858327584673,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "sharpe_ratio",
+    "metric_value": 0.5257857605631491,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "risk_free_rate_annual",
+    "metric_value": 0.0,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "buy_and_hold_total_return_pct",
+    "metric_value": 257.0455721861207,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "excess_return_vs_buy_and_hold_pct",
+    "metric_value": -246.05391986649252,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "total_trading_costs",
+    "metric_value": 0.0,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "initial_capital",
+    "metric_value": 10000.0,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "final_equity",
+    "metric_value": 11099.165231962817,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "num_bars",
+    "metric_value": 1753,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
+    "market": "us_stock",
+    "symbol": "META",
+    "metric_name": "open_position_at_end",
+    "metric_value": 0.0,
+    "period_start": "2020-01-02 05:00:00+00:00",
+    "period_end": "2026-12-23 05:00:00+00:00"
+  },
+  {
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "total_return_pct",
     "metric_value": -1.0999817813134305,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "cagr_pct",
-    "metric_value": -0.15844380885234877,
+    "metric_value": -0.15838165012852512,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "max_drawdown_pct",
     "metric_value": 7.198807601976916,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "num_trades",
     "metric_value": 86,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "num_closed_trades",
     "metric_value": 86,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "win_rate_pct",
     "metric_value": 39.53488372093023,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "avg_win",
     "metric_value": 72.61808494265179,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "avg_loss",
     "metric_value": -49.5964051188748,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "avg_win_loss_ratio",
     "metric_value": 1.4641804132496627,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "expectancy_per_trade",
     "metric_value": -1.2790485829224283,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "annualized_volatility_pct",
     "metric_value": 2.724861497192552,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "sharpe_ratio",
-    "metric_value": -0.058147472455240296,
+    "metric_value": -0.05812466075494371,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 1285.2367976761348,
+    "metric_value": 1294.6113018834226,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -1286.336779457448,
+    "metric_value": -1295.711283664736,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "final_equity",
     "metric_value": 9890.001821868656,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "TSLA",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "total_return_pct",
     "metric_value": -5.3845934699644165,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "cagr_pct",
-    "metric_value": -0.7903675093982154,
+    "metric_value": -0.7900584253502263,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "max_drawdown_pct",
     "metric_value": 6.258341882133524,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "num_trades",
     "metric_value": 80,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "num_closed_trades",
     "metric_value": 80,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "win_rate_pct",
     "metric_value": 28.749999999999996,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "avg_win",
     "metric_value": 65.98696440929498,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "avg_loss",
     "metric_value": -36.07297418263555,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "avg_win_loss_ratio",
     "metric_value": 1.829263206166658,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "expectancy_per_trade",
     "metric_value": -6.730741837455517,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "annualized_volatility_pct",
     "metric_value": 1.9149099423054026,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "sharpe_ratio",
-    "metric_value": -0.4127439583120418,
+    "metric_value": -0.4125825491297295,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 156.0041367945677,
+    "metric_value": 157.6853869811024,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -161.38873026453211,
+    "metric_value": -163.0699804510668,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "final_equity",
     "metric_value": 9461.540653003558,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "BRK-B",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "total_return_pct",
-    "metric_value": 12.452808764430422,
+    "metric_value": 12.452795016025075,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "cagr_pct",
-    "metric_value": 1.6967823403733817,
+    "metric_value": 1.6961087520502849,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 5.318573668307719,
+    "metric_value": 5.318608431616685,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "num_trades",
     "metric_value": 92,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "num_closed_trades",
     "metric_value": 92,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "win_rate_pct",
     "metric_value": 41.30434782608695,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "avg_win",
-    "metric_value": 112.10412169291945,
+    "metric_value": 112.10411568277107,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "avg_loss",
-    "metric_value": -55.82732866459068,
+    "metric_value": -55.82734989523687,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 2.0080509738597465,
+    "metric_value": 2.008050102559779,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "expectancy_per_trade",
-    "metric_value": 13.535661700467863,
+    "metric_value": 13.535646756549005,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.9978968428818717,
+    "metric_value": 2.9978988351545075,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "sharpe_ratio",
-    "metric_value": 0.5659909027230798,
+    "metric_value": 0.5657658397812045,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 982.794012083721,
+    "metric_value": 993.0478893479519,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -970.3412033192906,
+    "metric_value": -980.5950943319268,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "final_equity",
-    "metric_value": 11245.280876443043,
+    "metric_value": 11245.279501602508,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "LLY",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "total_return_pct",
-    "metric_value": -7.1472296740853425,
+    "metric_value": -7.14723146051589,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "cagr_pct",
-    "metric_value": -1.0574718483127965,
+    "metric_value": -1.0570591399571172,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 10.84493374595997,
+    "metric_value": 10.844941995801074,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "num_trades",
     "metric_value": 96,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "num_closed_trades",
     "metric_value": 96,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "win_rate_pct",
     "metric_value": 28.125,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "avg_win",
-    "metric_value": 61.907113226665224,
+    "metric_value": 61.9071558943268,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "avg_loss",
-    "metric_value": -34.58282644244193,
+    "metric_value": -34.58284572751343,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.7901114395522468,
+    "metric_value": 1.7901116750804196,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "expectancy_per_trade",
-    "metric_value": -7.445030910505537,
+    "metric_value": -7.445032771370861,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.2612268859800735,
+    "metric_value": 2.2612272403072797,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "sharpe_ratio",
-    "metric_value": -0.4676540221900206,
+    "metric_value": -0.4674714337040592,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 238.9985712123143,
+    "metric_value": 241.34704108039747,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -246.14580088639963,
+    "metric_value": -248.49427254091336,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "final_equity",
-    "metric_value": 9285.277032591466,
+    "metric_value": 9285.276853948411,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "WMT",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "total_return_pct",
-    "metric_value": 11.7312303390404,
+    "metric_value": 11.7311939455772,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "cagr_pct",
-    "metric_value": 1.602971799996622,
+    "metric_value": 1.6023326850975739,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 7.7944111556788735,
+    "metric_value": 7.794417521627373,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "num_trades",
     "metric_value": 88,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "num_closed_trades",
     "metric_value": 88,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "win_rate_pct",
     "metric_value": 44.31818181818182,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "avg_win",
-    "metric_value": 94.75722423224893,
+    "metric_value": 94.7571608998288,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "avg_loss",
-    "metric_value": -51.47772879905452,
+    "metric_value": -51.4777526639919,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.8407421314591743,
+    "metric_value": 1.8407400478092424,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "expectancy_per_trade",
-    "metric_value": 13.330943567091326,
+    "metric_value": 13.330902210883194,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 3.177890854600581,
+    "metric_value": 3.1778912926080802,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "sharpe_ratio",
-    "metric_value": 0.5044137364491376,
+    "metric_value": 0.5042125540369089,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 1337.750770444872,
+    "metric_value": 1338.1657530976127,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -1326.0195401058315,
+    "metric_value": -1326.4345591520355,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "final_equity",
-    "metric_value": 11173.12303390404,
+    "metric_value": 11173.11939455772,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MU",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "total_return_pct",
-    "metric_value": 0.5035981655910904,
+    "metric_value": 0.5036116646432998,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "cagr_pct",
-    "metric_value": 0.07204166348020458,
+    "metric_value": 0.07201529457498967,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 5.169301336201871,
+    "metric_value": 5.169286482425351,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "num_trades",
     "metric_value": 56,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "num_closed_trades",
     "metric_value": 56,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "win_rate_pct",
     "metric_value": 37.5,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "avg_win",
-    "metric_value": 80.28927458728481,
+    "metric_value": 80.28928708323699,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "avg_loss",
-    "metric_value": -46.73471285068222,
+    "metric_value": -46.734681779533,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.7179794137991107,
+    "metric_value": 1.7179808233635796,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "expectancy_per_trade",
-    "metric_value": 0.8992824385554081,
+    "metric_value": 0.8993065440057464,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.0082833491819234,
+    "metric_value": 2.008283184375692,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "sharpe_ratio",
-    "metric_value": 0.035872260510226725,
+    "metric_value": 0.035859133380821896,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 164.46016569783671,
+    "metric_value": 166.12063441339072,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -163.95656753224563,
+    "metric_value": -165.61702274874742,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "final_equity",
-    "metric_value": 10050.359816559108,
+    "metric_value": 10050.36116646433,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JPM",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "total_return_pct",
-    "metric_value": -2.3916229279465684,
+    "metric_value": -2.3916145891775487,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "cagr_pct",
-    "metric_value": -0.3464333276467446,
+    "metric_value": -0.34629632716881575,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 5.197769063493073,
+    "metric_value": 5.197763238880505,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "num_trades",
     "metric_value": 57,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "num_closed_trades",
     "metric_value": 57,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "win_rate_pct",
     "metric_value": 40.35087719298245,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "avg_win",
-    "metric_value": 54.89833976873013,
+    "metric_value": 54.898349175554266,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "avg_loss",
-    "metric_value": -44.17129727868978,
+    "metric_value": -44.171279116338226,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.2428509722583032,
+    "metric_value": 1.2428516962563638,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "expectancy_per_trade",
-    "metric_value": -4.195829698151918,
+    "metric_value": -4.1958150687324896,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 1.848068165797695,
+    "metric_value": 1.8480671121094538,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "sharpe_ratio",
-    "metric_value": -0.1874570072999505,
+    "metric_value": -0.18738298241428042,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 143.30670712220325,
+    "metric_value": 145.18163258010236,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -145.69833005014982,
+    "metric_value": -147.5732471692799,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "final_equity",
-    "metric_value": 9760.837707205343,
+    "metric_value": 9760.838541082245,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "V",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "total_return_pct",
     "metric_value": 0.7460827579681695,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "cagr_pct",
-    "metric_value": 0.1066197852895856,
+    "metric_value": 0.10657790206161089,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "max_drawdown_pct",
     "metric_value": 6.465792794867038,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "num_trades",
     "metric_value": 78,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "num_closed_trades",
     "metric_value": 78,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "win_rate_pct",
     "metric_value": 39.743589743589745,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "avg_win",
     "metric_value": 79.05349564611345,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "avg_loss",
     "metric_value": -50.5542572177173,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "avg_win_loss_ratio",
     "metric_value": 1.563735677208373,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "expectancy_per_trade",
     "metric_value": 0.9565163563692849,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "annualized_volatility_pct",
     "metric_value": 2.7168441703157225,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "sharpe_ratio",
-    "metric_value": 0.039243982578947616,
+    "metric_value": 0.03922856644708686,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 905.9752192840353,
+    "metric_value": 920.9135279941465,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -905.2291365260671,
+    "metric_value": -920.1674452361783,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "final_equity",
     "metric_value": 10074.608275796816,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "AMD",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "total_return_pct",
-    "metric_value": 3.3911949516267192,
+    "metric_value": 3.3948556494343585,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "cagr_pct",
-    "metric_value": 0.4792519950296503,
+    "metric_value": 0.4795731974446271,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 4.790387940669227,
+    "metric_value": 4.790386185475505,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "num_trades",
     "metric_value": 76,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "num_closed_trades",
     "metric_value": 76,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "win_rate_pct",
     "metric_value": 36.84210526315789,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "avg_win",
-    "metric_value": 93.00021903108681,
+    "metric_value": 93.01323723445842,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "avg_loss",
-    "metric_value": -47.18513828557827,
+    "metric_value": -47.1851057837795,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.9709642147962407,
+    "metric_value": 1.971241468879634,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "expectancy_per_trade",
-    "metric_value": 4.462098620561498,
+    "metric_value": 4.466915328202899,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.5007362459161113,
+    "metric_value": 2.5007798430292163,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "sharpe_ratio",
-    "metric_value": 0.1916443590611783,
+    "metric_value": 0.1917694589475401,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 206.70130318112498,
+    "metric_value": 207.74408583217857,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -203.31010822949827,
+    "metric_value": -204.3492301827442,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "final_equity",
-    "metric_value": 10339.119495162671,
+    "metric_value": 10339.485564943436,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "XOM",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "total_return_pct",
-    "metric_value": -1.4413672914434628,
+    "metric_value": -1.4413467966733484,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "cagr_pct",
-    "metric_value": -0.2079247001872786,
+    "metric_value": -0.20784017616433115,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 4.121365000195354,
+    "metric_value": 4.121354323718598,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "num_trades",
     "metric_value": 61,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "num_closed_trades",
     "metric_value": 61,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "win_rate_pct",
     "metric_value": 36.0655737704918,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "avg_win",
-    "metric_value": 62.119206553409114,
+    "metric_value": 62.11925678801152,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "avg_loss",
-    "metric_value": -38.73741726459837,
+    "metric_value": -38.73739305137416,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.603597011362424,
+    "metric_value": 1.6035993105067228,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "expectancy_per_trade",
-    "metric_value": -2.3628971990874805,
+    "metric_value": -2.3628636011039146,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 1.9189947155491092,
+    "metric_value": 1.9189932439752386,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "sharpe_ratio",
-    "metric_value": -0.10835084562897411,
+    "metric_value": -0.10830688269323212,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 111.02127540707829,
+    "metric_value": 111.90391534072349,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -112.46264269852176,
+    "metric_value": -113.34526213739683,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "final_equity",
-    "metric_value": 9855.863270855654,
+    "metric_value": 9855.865320332665,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "JNJ",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "total_return_pct",
-    "metric_value": 2.1690334424276925,
+    "metric_value": 2.169030592535881,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "cagr_pct",
-    "metric_value": 0.30810654642619006,
+    "metric_value": 0.3079849909553234,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 3.7976495654936175,
+    "metric_value": 3.7976434771192253,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "num_trades",
     "metric_value": 62,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "num_closed_trades",
     "metric_value": 62,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "win_rate_pct",
     "metric_value": 38.70967741935484,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "avg_win",
-    "metric_value": 69.09099048915186,
+    "metric_value": 69.09096769833042,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "avg_loss",
-    "metric_value": -37.92843230254919,
+    "metric_value": -37.92842540806156,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.8216147173714907,
+    "metric_value": 1.8216144476075553,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "expectancy_per_trade",
-    "metric_value": 3.4984410361738045,
+    "metric_value": 3.4984364395740437,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 1.982932474536939,
+    "metric_value": 1.9829322663772975,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "sharpe_ratio",
-    "metric_value": 0.1553792428045943,
+    "metric_value": 0.1553179582467505,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 131.29906974106797,
+    "metric_value": 133.3327208469686,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -129.13003629864028,
+    "metric_value": -131.16369025443274,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "final_equity",
-    "metric_value": 10216.90334424277,
+    "metric_value": 10216.90305925359,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "MA",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "total_return_pct",
-    "metric_value": -2.5954469772648703,
+    "metric_value": -2.396782850594137,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "cagr_pct",
-    "metric_value": -0.376292956876878,
+    "metric_value": -0.34705250607339755,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "max_drawdown_pct",
-    "metric_value": 8.0099127710591,
+    "metric_value": 8.009916990573346,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "num_trades",
     "metric_value": 74,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "num_closed_trades",
     "metric_value": 74,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "num_open_trades",
     "metric_value": 0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "win_rate_pct",
     "metric_value": 33.78378378378378,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "avg_win",
-    "metric_value": 75.81132371768933,
+    "metric_value": 76.60589608759783,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "avg_loss",
-    "metric_value": -43.97607736058607,
+    "metric_value": -43.97603443366012,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "avg_win_loss_ratio",
-    "metric_value": 1.7239219200036218,
+    "metric_value": 1.741991907050222,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "expectancy_per_trade",
-    "metric_value": -3.507360780087618,
+    "metric_value": -3.238895744045943,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "annualized_volatility_pct",
-    "metric_value": 2.4876070697785084,
+    "metric_value": 2.4862678185112,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "sharpe_ratio",
-    "metric_value": -0.15126703949686973,
+    "metric_value": -0.13958774010163386,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "risk_free_rate_annual",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "buy_and_hold_total_return_pct",
-    "metric_value": 226.8158719049797,
+    "metric_value": 231.49393843742817,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "excess_return_vs_buy_and_hold_pct",
-    "metric_value": -229.41131888224456,
+    "metric_value": -233.89072128802232,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "total_trading_costs",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "initial_capital",
     "metric_value": 10000.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "final_equity",
-    "metric_value": 9740.455302273513,
+    "metric_value": 9760.321714940586,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "num_bars",
     "metric_value": 1753,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   },
   {
-    "run_id": "run_20261222T194413Z_578d3810",
+    "run_id": "run_20261223T192349Z_872ab233",
     "market": "us_stock",
     "symbol": "CSCO",
     "metric_name": "open_position_at_end",
     "metric_value": 0.0,
     "period_start": "2020-01-02 05:00:00+00:00",
-    "period_end": "2026-12-22 05:00:00+00:00"
+    "period_end": "2026-12-23 05:00:00+00:00"
   }
 ]
