@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22 09:04",
+  "generated_at": "2026-12-23 21:07:29",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
     "claims": 90,
     "hits": 27,
-    "misses": 48,
-    "pending": 15
+    "misses": 51,
+    "pending": 12
   },
   "channels": {
     "Benjamin Cowen": {
@@ -91,11 +91,11 @@
     },
     "The Moon（Carl Runefelt）": {
       "hits": 0,
-      "misses": 0,
-      "pending": 1,
-      "resolved": 0,
-      "accuracy_pct": null,
-      "display": "待验证（1）"
+      "misses": 1,
+      "pending": 0,
+      "resolved": 1,
+      "accuracy_pct": 0,
+      "display": "0%（0/1）"
     },
     "TraderChenge": {
       "hits": 0,
@@ -115,11 +115,11 @@
     },
     "VirtualBacon": {
       "hits": 0,
-      "misses": 2,
-      "pending": 2,
-      "resolved": 2,
+      "misses": 3,
+      "pending": 1,
+      "resolved": 3,
       "accuracy_pct": 0,
-      "display": "0%（0/2）"
+      "display": "0%（0/3）"
     },
     "「鳄鱼」比特币实盘战神": {
       "hits": 2,
@@ -163,11 +163,11 @@
     },
     "比特币米娅老师 Telegram（BTC/ETH）": {
       "hits": 1,
-      "misses": 10,
-      "pending": 4,
-      "resolved": 11,
-      "accuracy_pct": 9,
-      "display": "9%（1/11）"
+      "misses": 11,
+      "pending": 3,
+      "resolved": 12,
+      "accuracy_pct": 8,
+      "display": "8%（1/12）"
     }
   }
 }
