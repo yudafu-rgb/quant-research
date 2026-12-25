@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-24 09:38:50（多伦多时间）",
+  "generated_at": "2026-12-24 20:37:55（多伦多时间）",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次；方向不明的预测只当情绪、不计分；窗口 0 天的事后复述不计分；数据/事件型账号分口径、不参与观点排名",
   "summary": {
     "claims": 52,
-    "hits": 18,
+    "hits": 19,
     "misses": 32,
-    "pending": 2
+    "pending": 1
   },
   "summary_view": {
     "claims": 46,
-    "hits": 16,
+    "hits": 17,
     "misses": 28,
-    "pending": 2
+    "pending": 1
   },
   "summary_data": {
     "claims": 6,
@@ -32,12 +32,12 @@
       "display": "10%（1/10）"
     },
     "Ted Pillows（@TedPillows）": {
-      "hits": 7,
+      "hits": 8,
       "misses": 3,
-      "pending": 1,
-      "resolved": 10,
-      "accuracy_pct": 70,
-      "display": "70%（7/10）"
+      "pending": 0,
+      "resolved": 11,
+      "accuracy_pct": 72.7,
+      "display": "73%（8/11）"
     },
     "Ali Martinez（Ali Charts）": {
       "hits": 1,
@@ -127,8 +127,8 @@
       "channel": "Ted Pillows（@TedPillows）",
       "target_price": "BTC $48,000（收复$45,200–$45,500后快速上看）",
       "target_date": "2026-12-24",
-      "outcome": "pending",
-      "checked_at": "2026-12-17 09:30",
+      "outcome": "hit",
+      "checked_at": "2026-12-24 20:37",
       "scored": true,
       "exclude_reason": ""
     },
