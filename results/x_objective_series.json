@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 20:32:44（多伦多时间）",
+  "generated_at": "2026-12-26 09:37:32（多伦多时间）",
   "note": "每期一行结构化客观数据（Deribit/OKX/Hyperliquid 永续、期权看跌看涨比、基差、稳定币、ETF、宏观）。OKX 与 Hyperliquid 列自 2026-11-15 20:30 期起填值（此前为 null）；Bybit 因 CloudFront 地域屏蔽无法直连，暂空；Binance 期货地域限制、Coinglass 需付费 Key。funding 单位：Deribit/OKX 为 8h 百分比，Hyperliquid 为 1h 百分比。注意：第 24–26 期 Deribit 列存的是小数（小 100 倍，如 0.000065 即 0.0065%），自 2026-11-16 09:30 期起改按百分比存，读数时注意口径断点。ETF 日值为最近已公布交易日（11月18日：BTC -$306.5M、ETH -$39.8M）；7日值为 Farside 口径 7 个交易日合计（bitcoinalmanack/whaleroom 交叉印证约-$14.03亿）。稳定币 DoD/WoW 均按 DefiLlama 图表口径：DoD 为当日 00:00 UTC 总量与前一日 00:00 UTC 总量之差，WoW 为与 7 日前 00:00 UTC 总量之差（自 2026-11-19 09:30 期起按此口径；此前 DoD 按与上一期时间序列总量之差计）。",
   "rows": [
     {
@@ -2629,6 +2629,45 @@
       "etf_eth_partial_usd": null,
       "etf_date": "2026-12-24",
       "etf_status": "24日终值，25日复核，圣诞休市无新交易日"
+    },
+    {
+      "run_toronto": "2026-12-26 09:30",
+      "fetched_at": "2026-12-26 09:35（多伦多时间）",
+      "btc_perp_mark": 49351.87,
+      "btc_perp_oi_usd_deribit": 651552390,
+      "btc_funding_8h_pct_deribit": 0.004583,
+      "eth_perp_mark": 1575.83,
+      "eth_perp_oi_usd_deribit": 221719763,
+      "eth_funding_8h_pct_deribit": 0.0015,
+      "btc_put_call_oi_deribit": 0.7864,
+      "eth_put_call_oi_deribit": 0.7712,
+      "btc_basis_pct": 0.7901,
+      "btc_basis_ann_pct": null,
+      "btc_basis_index_pct": 0.8211,
+      "btc_perp_oi_usd_okx": 1725551488.05,
+      "btc_funding_8h_pct_okx": 0.00054503987693,
+      "eth_perp_oi_usd_okx": 1084547509.95,
+      "eth_funding_8h_pct_okx": -0.00211239287994,
+      "btc_perp_oi_usd_hyperliquid": 2467909450,
+      "btc_funding_1h_pct_hyperliquid": 0.0013,
+      "eth_perp_oi_usd_hyperliquid": 1035719303,
+      "eth_funding_1h_pct_hyperliquid": 0.0009,
+      "stablecoin_total_usd": 278916341152.78,
+      "stablecoin_dod_usd": 103151864.78,
+      "stablecoin_wow_usd": 137753230.78,
+      "etf_btc_daily_usd": 281700000,
+      "etf_eth_daily_usd": 36400000,
+      "etf_btc_7d_usd": -350800000,
+      "etf_btc_2w_usd": null,
+      "ibit_streak_days": 3,
+      "macro_next": "12月25日纽交所圣诞休市，下一常规开盘为多伦多时间12月28日09:30。",
+      "divergence": "Ted认为五万附近阻力有效，Poppe关注突破后空头回补。ETH在OKX费率转负，另两所仍正。",
+      "fear_greed": 15,
+      "extreme_fear_days": 44,
+      "etf_btc_partial_usd": null,
+      "etf_eth_partial_usd": null,
+      "etf_date": "2026-12-24",
+      "etf_status": "12月24日终值，26日复核，无新交易日"
     }
   ]
 }
