@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 09:31:09（多伦多时间）",
+  "generated_at": "2026-12-30 09:30:42（多伦多时间）",
   "note": "每期一行结构化客观数据（Deribit/OKX/Hyperliquid 永续、期权看跌看涨比、基差、稳定币、ETF、宏观）。OKX 与 Hyperliquid 列自 2026-11-15 20:30 期起填值（此前为 null）；Bybit 因 CloudFront 地域屏蔽无法直连，暂空；Binance 期货地域限制、Coinglass 需付费 Key。funding 单位：Deribit/OKX 为 8h 百分比，Hyperliquid 为 1h 百分比。注意：第 24–26 期 Deribit 列存的是小数（小 100 倍，如 0.000065 即 0.0065%），自 2026-11-16 09:30 期起改按百分比存，读数时注意口径断点。ETF 日值为最近已公布交易日（11月18日：BTC -$306.5M、ETH -$39.8M）；7日值为 Farside 口径 7 个交易日合计（bitcoinalmanack/whaleroom 交叉印证约-$14.03亿）。稳定币 DoD/WoW 均按 DefiLlama 图表口径：DoD 为当日 00:00 UTC 总量与前一日 00:00 UTC 总量之差，WoW 为与 7 日前 00:00 UTC 总量之差（自 2026-11-19 09:30 期起按此口径；此前 DoD 按与上一期时间序列总量之差计）。",
   "rows": [
     {
@@ -2902,6 +2902,45 @@
       "etf_eth_partial_usd": null,
       "etf_date": "2026-12-28",
       "etf_status": "12月28日终值，29日分项尚空"
+    },
+    {
+      "btc_perp_mark": 48886.61,
+      "btc_perp_oi_usd_deribit": 608603240,
+      "btc_funding_8h_pct_deribit": 0.007601,
+      "btc_put_call_oi_deribit": 0.7909,
+      "btc_perp_oi_usd_okx": 1620456003.7638366,
+      "btc_funding_8h_pct_okx": 0.004105393346010001,
+      "btc_perp_oi_usd_hyperliquid": 2647748346,
+      "btc_funding_1h_pct_hyperliquid": 0.00125,
+      "eth_perp_mark": 1585.81,
+      "eth_perp_oi_usd_deribit": 190405743,
+      "eth_funding_8h_pct_deribit": 0.0051,
+      "eth_put_call_oi_deribit": 0.7895,
+      "eth_perp_oi_usd_okx": 1108468735.684992,
+      "eth_funding_8h_pct_okx": 0.00546087325789,
+      "eth_perp_oi_usd_hyperliquid": 1015775763,
+      "eth_funding_1h_pct_hyperliquid": 0.00125,
+      "btc_basis_pct": 0.8926,
+      "btc_basis_index_pct": 0.9136,
+      "stablecoin_total_usd": 278667439434,
+      "stablecoin_dod_usd": -79414036,
+      "stablecoin_wow_usd": 156484476,
+      "run_toronto": "2026-12-30 09:30",
+      "fetched_at": "2026-12-30 09:30（多伦多时间）",
+      "btc_basis_ann_pct": null,
+      "etf_btc_daily_usd": -12700000,
+      "etf_eth_daily_usd": -20000000,
+      "etf_btc_7d_usd": 155300000,
+      "etf_btc_2w_usd": null,
+      "ibit_streak_days": 0,
+      "macro_next": "美联储12月8日至9日会议纪要定于12月30日多伦多时间14:00公布。",
+      "divergence": "8名观点型0多0空，未核实本档新增方向，无法确认共识及最大分歧。资金面上，两类ETF流出与永续正费率并存。",
+      "fear_greed": 10,
+      "extreme_fear_days": 48,
+      "etf_btc_partial_usd": null,
+      "etf_eth_partial_usd": null,
+      "etf_date": "2026-12-29",
+      "etf_status": "12月29日终值，30日分项尚空"
     }
   ]
 }
