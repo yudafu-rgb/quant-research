@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31 09:03:33",
+  "generated_at": "2026-12-31 21:00:44",
   "price_source": "Binance US 日线（UTC）最高/最低价；窗口为原帖发布后 7 天",
   "rule": "只验带明确价位+方向+短期的预测；复述、提问、模型估值、长期目标不验；同一原帖只计一次",
   "summary": {
     "claims": 90,
     "hits": 28,
-    "misses": 58,
-    "pending": 4
+    "misses": 59,
+    "pending": 3
   },
   "channels": {
     "Benjamin Cowen": {
@@ -67,11 +67,11 @@
     },
     "Gareth Soloway": {
       "hits": 2,
-      "misses": 2,
-      "pending": 2,
-      "resolved": 4,
-      "accuracy_pct": 50,
-      "display": "50%（2/4）"
+      "misses": 3,
+      "pending": 1,
+      "resolved": 5,
+      "accuracy_pct": 40,
+      "display": "40%（2/5）"
     },
     "Jason Pizzino": {
       "hits": 0,
